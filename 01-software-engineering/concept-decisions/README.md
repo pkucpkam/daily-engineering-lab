@@ -11,9 +11,9 @@ Loại: **Concept decision** · Template: [concept-decision-template.md](templat
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| CD-01 | [Chọn Isolation Level: READ COMMITTED vs REPEATABLE READ vs SERIALIZABLE](isolation-level-choice.md) | Năm 1 · Q2 | 🔲 |
-| CD-02 | [Pool sizing: nhỏ vs lớn](connection-pool-sizing.md) | Năm 1 · Q2 | 🔲 |
-| CD-03 | [Virtual Threads vs Platform Thread Pool](virtual-vs-platform-threads.md) | Năm 1 · Q2 | 🔲 |
+| CD-01 | [Chọn Isolation Level: READ COMMITTED vs REPEATABLE READ vs SERIALIZABLE](isolation-level-choice.md) | Năm 1 · Q2 | ✍️ |
+| CD-02 | [Pool sizing: nhỏ vs lớn](connection-pool-sizing.md) | Năm 1 · Q2 | ✍️ |
+| CD-03 | [Virtual Threads vs Platform Thread Pool](virtual-vs-platform-threads.md) | Năm 1 · Q2 | ✍️ |
 | CD-04 | [Distributed lock: Redis vs Database vs etcd](redis-lock-vs-db-lock.md) | Năm 1 · Q4 | 🔲 |
 | CD-05 | [Kafka vs RabbitMQ](kafka-vs-rabbitmq.md) | Năm 1 · Q4 | 🔲 |
 | CD-06 | [Saga: Orchestration vs Choreography](saga-orchestration-vs-choreography.md) | Năm 1 · Q4 | 🔲 |
