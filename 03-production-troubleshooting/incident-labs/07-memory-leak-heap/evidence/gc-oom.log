@@ -1,0 +1,46 @@
+[0.007s][info][gc] Using G1
+Starting order-dispatch-service | mode=buggy | maxHeap=64.0 MB | targetRequests=1500
+req= 100 | usedHeap= 12 MB | freeHeap= 51 MB | status=OK
+req= 200 | usedHeap= 21 MB | freeHeap= 42 MB | status=OK
+[0.423s][info][gc] GC(0) Pause Young (Normal) (G1 Evacuation Pause) 22M->21M(64M) 9.454ms
+req= 300 | usedHeap= 30 MB | freeHeap= 33 MB | status=OK
+[0.633s][info][gc] GC(1) Pause Young (Normal) (G1 Evacuation Pause) 33M->33M(64M) 3.989ms
+req= 400 | usedHeap= 40 MB | freeHeap= 23 MB | status=OK
+[0.768s][info][gc] GC(2) Pause Young (Concurrent Start) (G1 Evacuation Pause) 41M->41M(64M) 2.329ms
+[0.768s][info][gc] GC(3) Concurrent Mark Cycle
+[0.769s][info][gc] GC(3) Pause Remark 42M->42M(64M) 0.371ms
+[0.770s][info][gc] GC(3) Pause Cleanup 42M->42M(64M) 0.032ms
+[0.770s][info][gc] GC(3) Concurrent Mark Cycle 2.116ms
+[0.855s][info][gc] GC(4) Pause Young (Normal) (G1 Evacuation Pause) 47M->47M(64M) 1.674ms
+req= 500 | usedHeap= 50 MB | freeHeap= 13 MB | status=OK
+[0.919s][info][gc] GC(5) Pause Young (Concurrent Start) (G1 Evacuation Pause) 51M->51M(64M) 1.334ms
+[0.919s][info][gc] GC(6) Concurrent Mark Cycle
+[0.921s][info][gc] GC(6) Pause Remark 52M->52M(64M) 0.612ms
+[0.921s][info][gc] GC(6) Pause Cleanup 52M->52M(64M) 0.007ms
+[0.921s][info][gc] GC(6) Concurrent Mark Cycle 2.632ms
+[0.968s][info][gc] GC(7) Pause Young (Normal) (G1 Evacuation Pause) 54M->54M(64M) 1.089ms
+[1.000s][info][gc] GC(8) Pause Young (Concurrent Start) (G1 Evacuation Pause) 56M->56M(64M) 1.248ms
+[1.000s][info][gc] GC(9) Concurrent Mark Cycle
+[1.002s][info][gc] GC(9) Pause Remark 56M->56M(64M) 0.483ms
+[1.003s][info][gc] GC(9) Pause Cleanup 57M->57M(64M) 0.011ms
+[1.003s][info][gc] GC(9) Concurrent Mark Cycle 2.738ms
+[1.034s][info][gc] GC(10) Pause Young (Normal) (G1 Evacuation Pause) 58M->58M(64M) 0.585ms
+req= 600 | usedHeap= 59 MB | freeHeap=  4 MB | status=OK
+[1.062s][info][gc] GC(11) Pause Young (Concurrent Start) (G1 Evacuation Pause) 60M->60M(64M) 0.586ms
+[1.062s][info][gc] GC(12) Concurrent Mark Cycle
+[1.063s][info][gc] GC(12) Pause Remark 60M->60M(64M) 0.264ms
+[1.064s][info][gc] GC(12) Pause Cleanup 61M->61M(64M) 0.032ms
+[1.064s][info][gc] GC(12) Concurrent Mark Cycle 1.641ms
+[1.089s][info][gc] GC(13) Pause Young (Normal) (G1 Evacuation Pause) (Evacuation Failure) 62M->63M(64M) 0.657ms
+[1.094s][info][gc] GC(14) Pause Full (G1 Compaction Pause) 63M->61M(64M) 5.503ms
+[1.108s][info][gc] GC(15) Pause Young (Concurrent Start) (G1 Evacuation Pause) (Evacuation Failure) 62M->62M(64M) 0.764ms
+[1.108s][info][gc] GC(17) Concurrent Mark Cycle
+[1.112s][info][gc] GC(16) Pause Full (G1 Compaction Pause) 62M->61M(64M) 4.210ms
+[1.117s][info][gc] GC(18) Pause Full (G1 Compaction Pause) 61M->61M(64M) 4.978ms
+[1.117s][info][gc] GC(17) Concurrent Mark Cycle 9.271ms
+[1.117s][info][gc] GC(19) Pause Young (Normal) (G1 Evacuation Pause) 61M->61M(64M) 0.267ms
+[1.120s][info][gc] GC(20) Pause Full (G1 Compaction Pause) 61M->0M(8M) 2.350ms
+Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+	at lab.incident.heapleak.OrderDispatchEngine.processOrderRequest(OrderDispatchEngine.java:60)
+	at lab.incident.heapleak.OrderDispatchServiceApp.main(OrderDispatchServiceApp.java:33)
+

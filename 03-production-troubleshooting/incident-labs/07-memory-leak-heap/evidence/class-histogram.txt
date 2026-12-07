@@ -1,0 +1,26 @@
+# jcmd <pid> GC.class_histogram (captured during buggy run on -Xmx64m around ~324 requests)
+ num     #instances         #bytes  class name (module)
+-------------------------------------------------------
+   1:          6674       32107752  [B (java.base@21.0.10)
+   2:           149         787464  [Ljdk.internal.vm.FillerElement; (java.base@21.0.10)
+   3:          5943         142632  java.lang.String (java.base@21.0.10)
+   4:           981         121184  java.lang.Class (java.base@21.0.10)
+   5:          1213          97040  [Ljava.lang.Object; (java.base@21.0.10)
+   6:          2427          77664  java.util.HashMap$Node (java.base@21.0.10)
+   7:           220          61000  [C (java.base@21.0.10)
+   8:          1589          50848  java.util.concurrent.ConcurrentHashMap$Node (java.base@21.0.10)
+   9:           276          35616  [Ljava.util.HashMap$Node; (java.base@21.0.10)
+  10:            44          19712  [Ljava.util.concurrent.ConcurrentHashMap$Node; (java.base@21.0.10)
+  11:           280          13440  java.util.HashMap (java.base@21.0.10)
+  12:           154          11704  [Ljava.lang.ref.SoftReference; (java.base@21.0.10)
+  13:             7          11152  [J (java.base@21.0.10)
+  14:           170          10792  [I (java.base@21.0.10)
+  15:           190           9120  java.lang.invoke.MemberName (java.base@21.0.10)
+  16:           367           8808  java.lang.module.ModuleDescriptor$Exports (java.base@21.0.10)
+  17:           248           7936  java.lang.invoke.MethodType$ConcurrentWeakInternSet$WeakEntry (java.base@21.0.10)
+  18:           324           7776  lab.incident.heapleak.OrderDispatchEngine$$Lambda/0x000001e619004000
+  19:           324           7776  lab.incident.heapleak.OrderDispatchEngine$OrderSnapshot
+  20:           145           7656  [Ljava.lang.String; (java.base@21.0.10)
+  21:           190           7600  java.lang.invoke.MethodType (java.base@21.0.10)
+  22:           203           6496  java.lang.invoke.LambdaForm$Name (java.base@21.0.10)
+
