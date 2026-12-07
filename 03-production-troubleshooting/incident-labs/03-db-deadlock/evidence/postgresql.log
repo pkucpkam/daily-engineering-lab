@@ -1,0 +1,28 @@
+# fulfillment-db (PostgreSQL 16) — trích log 14:02–14:06 ngày 04/12
+# log_line_prefix = '%m [%p] %q%u@%d/%a '  ·  log_lock_waits = on  ·  deadlock_timeout = 1s
+# Nội dung DETAIL/CONTEXT lấy từ lỗi thật của lab tái hiện; số PID/xid và câu lệnh khớp với lab/.
+2026-12-04 14:02:11.482 +07 [19968] fulfill@fulfillment/restock-job LOG:  process 19968 still waiting for ShareLock on transaction 1253 after 1000.184 ms
+2026-12-04 14:02:11.482 +07 [19968] fulfill@fulfillment/restock-job DETAIL:  Process holding the lock: 23124. Wait queue: 19968.
+2026-12-04 14:02:11.482 +07 [19968] fulfill@fulfillment/restock-job CONTEXT:  while updating tuple (0,7) in relation "order_line"
+2026-12-04 14:02:11.482 +07 [19968] fulfill@fulfillment/restock-job STATEMENT:  UPDATE order_line SET status = 'READY_TO_SHIP', updated_at = now() WHERE sku = $1 AND status <> 'SHIPPED'
+2026-12-04 14:02:11.483 +07 [23124] fulfill@fulfillment/order-api ERROR:  deadlock detected
+2026-12-04 14:02:11.483 +07 [23124] fulfill@fulfillment/order-api DETAIL:  Process 23124 waits for ShareLock on transaction 1249; blocked by process 19968.
+	Process 19968 waits for ShareLock on transaction 1253; blocked by process 23124.
+	Process 23124: UPDATE inventory SET reserved = reserved - 1 WHERE sku = $1
+	Process 19968: UPDATE order_line SET status = 'READY_TO_SHIP', updated_at = now() WHERE sku = $1 AND status <> 'SHIPPED'
+2026-12-04 14:02:11.483 +07 [23124] fulfill@fulfillment/order-api HINT:  See server log for query details.
+2026-12-04 14:02:11.483 +07 [23124] fulfill@fulfillment/order-api CONTEXT:  while updating tuple (0,39) in relation "inventory"
+2026-12-04 14:02:11.483 +07 [23124] fulfill@fulfillment/order-api STATEMENT:  UPDATE inventory SET reserved = reserved - 1 WHERE sku = $1
+2026-12-04 14:02:14.906 +07 [25064] fulfill@fulfillment/order-api LOG:  process 25064 still waiting for ShareLock on transaction 925 after 1000.097 ms
+2026-12-04 14:02:14.906 +07 [25064] fulfill@fulfillment/order-api DETAIL:  Process holding the lock: 23032. Wait queue: 25064, 26180, 24412.
+2026-12-04 14:02:14.906 +07 [25064] fulfill@fulfillment/order-api CONTEXT:  while updating tuple (0,3) in relation "inventory"
+2026-12-04 14:02:14.906 +07 [25064] fulfill@fulfillment/order-api STATEMENT:  UPDATE inventory SET reserved = reserved - 1 WHERE sku = $1
+2026-12-04 14:02:14.907 +07 [23032] fulfill@fulfillment/restock-job ERROR:  deadlock detected
+2026-12-04 14:02:14.907 +07 [23032] fulfill@fulfillment/restock-job DETAIL:  Process 23032 waits for ShareLock on transaction 927; blocked by process 25064.
+	Process 25064 waits for ShareLock on transaction 925; blocked by process 23032.
+	Process 23032: UPDATE order_line SET status = 'READY_TO_SHIP', updated_at = now() WHERE sku = $1 AND status <> 'SHIPPED'
+	Process 25064: UPDATE inventory SET reserved = reserved - 1 WHERE sku = $1
+2026-12-04 14:02:14.907 +07 [23032] fulfill@fulfillment/restock-job HINT:  See server log for query details.
+2026-12-04 14:02:14.907 +07 [23032] fulfill@fulfillment/restock-job CONTEXT:  while updating tuple (0,94) in relation "order_line"
+2026-12-04 14:02:14.907 +07 [23032] fulfill@fulfillment/restock-job STATEMENT:  UPDATE order_line SET status = 'READY_TO_SHIP', updated_at = now() WHERE sku = $1 AND status <> 'SHIPPED'
+# ... 14:02–14:06: 61 dòng "deadlock detected", 412 dòng "still waiting for ShareLock"
