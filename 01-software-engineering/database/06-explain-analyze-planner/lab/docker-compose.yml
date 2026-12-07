@@ -1,0 +1,12 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: db-06-postgres
+    environment:
+      POSTGRES_USER: lab
+      POSTGRES_PASSWORD: lab
+      POSTGRES_DB: planner_lab
+    ports:
+      - "5437:5432"
+    volumes:
+      - ./scripts/five-slow-queries.sql:/docker-entrypoint-initdb.d/01-planner.sql:ro
