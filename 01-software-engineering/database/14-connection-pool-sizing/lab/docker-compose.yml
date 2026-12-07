@@ -1,0 +1,30 @@
+# DB-14 · PostgreSQL + PgBouncer (tùy chọn — phần tự động của lab KHÔNG cần file này)
+# ⚠️ Chưa chạy kiểm chứng trong môi trường soạn (máy soạn không kéo được image).
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: db-14-postgres
+    environment:
+      POSTGRES_USER: lab
+      POSTGRES_PASSWORD: lab
+      POSTGRES_DB: pool_lab
+      # scram mặc định ở PG 14+; PgBouncer bên dưới dùng auth_type=scram-sha-256
+    command: ["postgres", "-c", "max_connections=50"]
+    ports:
+      - "5445:5432"
+
+  pgbouncer:
+    image: edoburu/pgbouncer:latest
+    container_name: db-14-pgbouncer
+    depends_on: [postgres]
+    environment:
+      DB_HOST: postgres
+      DB_USER: lab
+      DB_PASSWORD: lab
+      DB_NAME: pool_lab
+      AUTH_TYPE: scram-sha-256
+      POOL_MODE: transaction        # session | transaction | statement
+      MAX_CLIENT_CONN: "1000"       # client được phép kết nối tới PgBouncer
+      DEFAULT_POOL_SIZE: "10"       # connection THẬT tới PG cho mỗi cặp (user, db)
+    ports:
+      - "6432:5432"
