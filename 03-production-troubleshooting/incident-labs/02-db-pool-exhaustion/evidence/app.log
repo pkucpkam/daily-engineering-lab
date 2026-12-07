@@ -1,0 +1,14 @@
+# checkout-service — trích log 20:38–20:42 ngày 05/12 (2 trong 6 pod; định dạng logback mặc định)
+2026-12-05T20:38:02.114+07:00  INFO [http-nio-8080-exec-12] c.s.checkout.web.AccessLog : POST /api/checkout 201 641ms
+2026-12-05T20:38:02.530+07:00  INFO [http-nio-8080-exec-31] c.s.checkout.web.AccessLog : GET /api/orders/88231 200 1ms
+2026-12-05T20:39:47.902+07:00  WARN [http-nio-8080-exec-84] o.h.engine.jdbc.spi.SqlExceptionHelper : SQL Error: 0, SQLState: null
+2026-12-05T20:39:47.902+07:00 ERROR [http-nio-8080-exec-84] o.h.engine.jdbc.spi.SqlExceptionHelper : checkout-pool - Connection is not available, request timed out after 1003ms (total=10, active=10, idle=0, waiting=188)
+2026-12-05T20:39:47.905+07:00 ERROR [http-nio-8080-exec-84] c.s.checkout.web.ApiExceptionHandler : GET /api/orders/91552 -> 503
+org.springframework.dao.DataAccessResourceFailureException: Unable to acquire JDBC Connection
+Caused by: java.sql.SQLTransientConnectionException: checkout-pool - Connection is not available, request timed out after 1003ms (total=10, active=10, idle=0, waiting=188)
+	at com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:686)
+	at com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:179)
+2026-12-05T20:39:48.011+07:00  INFO [http-nio-8080-exec-19] c.s.checkout.web.AccessLog : POST /api/checkout 201 2081ms
+2026-12-05T20:39:48.240+07:00 ERROR [http-nio-8080-exec-77] c.s.checkout.web.ApiExceptionHandler : POST /api/checkout -> 503 (Unable to acquire JDBC Connection)
+2026-12-05T20:41:05.660+07:00  WARN [http-nio-8080-exec-140] c.s.checkout.health.DbHealthIndicator : DB health check timed out (1000ms)
+2026-12-05T20:41:05.661+07:00  WARN [k8s] readiness probe failed: HTTP probe failed with statuscode: 503

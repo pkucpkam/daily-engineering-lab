@@ -1,0 +1,71 @@
+# jstack (rút gọn) checkout-service pod checkout-6b8c-qz7lm lúc 2026-12-05T20:41:12+07:00
+# Chụp từ lab tái hiện (ThreadMXBean), nhóm theo khung ứng dụng đầu tiên. Số dòng mã nguồn ứng với lab/.
+
+Full thread dump (rút gọn: chỉ thread http-nio-8080-exec-*, gom theo khung ứng dụng đầu tiên)
+
+=== 146 threads @ lab.incident.pool.CheckoutApp.getOrder | TIMED_WAITING
+"http-nio-8080-exec-1" TIMED_WAITING
+    at java.base@21.0.10/jdk.internal.misc.Unsafe.park(Native Method)
+    at java.base@21.0.10/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:410)
+    at java.base@21.0.10/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452)
+    at java.base@21.0.10/java.util.concurrent.LinkedTransferQueue.xfer(LinkedTransferQueue.java:613)
+    at java.base@21.0.10/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235)
+    at java.base@21.0.10/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338)
+    at com.zaxxer.hikari.util.ConcurrentBag.borrow(ConcurrentBag.java:151)
+    at com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:162)
+    at com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:144)
+    at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:99)
+    at lab.incident.pool.CheckoutApp.getOrder(CheckoutApp.java:170)
+    at lab.incident.pool.CheckoutApp.lambda$load$2(CheckoutApp.java:250)
+    at lab.incident.pool.CheckoutApp$$Lambda/0x000001aaca452ef0.run(Unknown Source)
+    at java.base@21.0.10/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+    at java.base@21.0.10/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+    at java.base@21.0.10/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+    at java.base@21.0.10/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+    at java.base@21.0.10/java.lang.Thread.runWith(Thread.java:1596)
+    at java.base@21.0.10/java.lang.Thread.run(Thread.java:1583)
+
+=== 44 threads @ lab.incident.pool.CheckoutApp.placeOrder | TIMED_WAITING
+"http-nio-8080-exec-19" TIMED_WAITING
+    at java.base@21.0.10/jdk.internal.misc.Unsafe.park(Native Method)
+    at java.base@21.0.10/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:410)
+    at java.base@21.0.10/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452)
+    at java.base@21.0.10/java.util.concurrent.LinkedTransferQueue.xfer(LinkedTransferQueue.java:613)
+    at java.base@21.0.10/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235)
+    at java.base@21.0.10/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338)
+    at com.zaxxer.hikari.util.ConcurrentBag.borrow(ConcurrentBag.java:151)
+    at com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:162)
+    at com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:144)
+    at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:99)
+    at lab.incident.pool.CheckoutApp.placeOrder(CheckoutApp.java:119)
+    at lab.incident.pool.CheckoutApp.lambda$load$1(CheckoutApp.java:235)
+    at lab.incident.pool.CheckoutApp$$Lambda/0x000001aaca452cd0.run(Unknown Source)
+    at java.base@21.0.10/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+    at java.base@21.0.10/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+    at java.base@21.0.10/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+    at java.base@21.0.10/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+    at java.base@21.0.10/java.lang.Thread.runWith(Thread.java:1596)
+    at java.base@21.0.10/java.lang.Thread.run(Thread.java:1583)
+
+=== 10 threads @ lab.incident.pool.CheckoutApp.charge | WAITING
+"http-nio-8080-exec-6" WAITING
+    at java.base@21.0.10/jdk.internal.misc.Unsafe.park(Native Method)
+    at java.base@21.0.10/java.util.concurrent.locks.LockSupport.park(LockSupport.java:221)
+    at java.base@21.0.10/java.util.concurrent.CompletableFuture$Signaller.block(CompletableFuture.java:1864)
+    at java.base@21.0.10/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
+    at java.base@21.0.10/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
+    at java.base@21.0.10/java.util.concurrent.CompletableFuture.waitingGet(CompletableFuture.java:1898)
+    at java.base@21.0.10/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2072)
+    at platform/java.net.http@21.0.10/jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:934)
+    at platform/java.net.http@21.0.10/jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133)
+    at lab.incident.pool.CheckoutApp.charge(CheckoutApp.java:113)
+    at lab.incident.pool.CheckoutApp.placeOrder(CheckoutApp.java:123)
+    at lab.incident.pool.CheckoutApp.lambda$load$1(CheckoutApp.java:235)
+    at lab.incident.pool.CheckoutApp$$Lambda/0x000001aaca452cd0.run(Unknown Source)
+    at java.base@21.0.10/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+    at java.base@21.0.10/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+    at java.base@21.0.10/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+    at java.base@21.0.10/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+    at java.base@21.0.10/java.lang.Thread.runWith(Thread.java:1596)
+    at java.base@21.0.10/java.lang.Thread.run(Thread.java:1583)
+
