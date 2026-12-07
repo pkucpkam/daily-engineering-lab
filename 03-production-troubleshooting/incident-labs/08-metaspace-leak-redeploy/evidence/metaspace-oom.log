@@ -1,0 +1,44 @@
+[0.016s][info][gc,metaspace] CDS archive(s) mapped at: [0x000001da20000000-0x000001da20c90000-0x000001da20c90000), size 13172736, SharedBaseAddress: 0x000001da20000000, ArchiveRelocationMode: 1.
+[0.016s][info][gc,metaspace] Compressed class space mapped at: [0x000001da21000000-0x000001da22000000, reserved size: 16777216
+[0.016s][info][gc,metaspace] Narrow klass base: 0x000001da20000000, Narrow klass shift: 0, Narrow klass range: 0x100000000
+Starting app-server hot-redeploy simulator | mode=buggy | targetRedeploys=1500
+[0.531s][info][gc,metaspace] GC(0) Metaspace: 2645K(3136K)->2645K(3136K) NonClass: 2185K(2496K)->2185K(2496K) Class: 460K(640K)->460K(640K)
+[0.708s][info][gc,metaspace] GC(1) Metaspace: 3512K(4096K)->3334K(4096K) NonClass: 2829K(3264K)->2698K(3264K) Class: 683K(832K)->636K(832K)
+deploy= 100 | metaspaceUsed= 3.60 MB | totalLoaded= 2299 | unloaded=   96
+[1.057s][info][gc,metaspace] GC(2) Metaspace: 4974K(5632K)->4974K(5632K) NonClass: 3918K(4416K)->3918K(4416K) Class: 1056K(1216K)->1056K(1216K)
+[1.247s][info][gc,metaspace] GC(3) Metaspace: 5658K(6400K)->5658K(6400K) NonClass: 4398K(4992K)->4398K(4992K) Class: 1259K(1408K)->1259K(1408K)
+deploy= 200 | metaspaceUsed= 5.53 MB | totalLoaded= 3402 | unloaded=   96
+[1.376s][info][gc,metaspace] GC(4) Metaspace: 6247K(7104K)->6247K(7104K) NonClass: 4815K(5504K)->4815K(5504K) Class: 1431K(1600K)->1431K(1600K)
+[1.676s][info][gc,metaspace] GC(7) Metaspace: 7635K(8704K)->7635K(8704K) NonClass: 5805K(6656K)->5805K(6656K) Class: 1829K(2048K)->1829K(2048K)
+deploy= 300 | metaspaceUsed= 7.46 MB | totalLoaded= 4502 | unloaded=   96
+[2.120s][info][gc,metaspace] GC(11) Metaspace: 9586K(10944K)->9586K(10944K) NonClass: 7187K(8320K)->7187K(8320K) Class: 2399K(2624K)->2399K(2624K)
+deploy= 400 | metaspaceUsed= 9.36 MB | totalLoaded= 5602 | unloaded=   96
+[2.547s][info][gc,metaspace] GC(13) Metaspace: 11503K(13120K)->11503K(13120K) NonClass: 8534K(9920K)->8534K(9920K) Class: 2969K(3200K)->2969K(3200K)
+deploy= 500 | metaspaceUsed=11.23 MB | totalLoaded= 6702 | unloaded=   96
+[2.952s][info][gc,metaspace] GC(15) Metaspace: 13418K(15360K)->13418K(15360K) NonClass: 9879K(11520K)->9879K(11520K) Class: 3539K(3840K)->3539K(3840K)
+deploy= 600 | metaspaceUsed=13.11 MB | totalLoaded= 7802 | unloaded=   96
+[3.395s][info][gc,metaspace] GC(18) Metaspace: 15337K(17536K)->15337K(17536K) NonClass: 11227K(13120K)->11227K(13120K) Class: 4109K(4416K)->4109K(4416K)
+deploy= 700 | metaspaceUsed=14.98 MB | totalLoaded= 8903 | unloaded=   96
+[3.806s][info][gc,metaspace] GC(21) Metaspace: 17250K(19776K)->17250K(19776K) NonClass: 12571K(14720K)->12571K(14720K) Class: 4679K(5056K)->4679K(5056K)
+deploy= 800 | metaspaceUsed=16.85 MB | totalLoaded=10003 | unloaded=   96
+[3.941s][info][gc,metaspace] GC(22) Metaspace: 17892K(20480K)->17892K(20480K) NonClass: 13022K(15232K)->13022K(15232K) Class: 4870K(5248K)->4870K(5248K)
+[4.166s][info][gc,metaspace,freelist,oom] Metaspace (data) allocation failed for size 230
+[4.166s][info][gc,metaspace,freelist,oom] Usage:
+[4.166s][info][gc,metaspace,freelist,oom]   Non-class:     12.73 MB used.
+[4.166s][info][gc,metaspace,freelist,oom]       Class:      4.75 MB used.
+[4.166s][info][gc,metaspace,freelist,oom]        Both:     17.49 MB used.
+[4.166s][info][gc,metaspace,freelist,oom] Virtual space:
+[4.166s][info][gc,metaspace,freelist,oom]   Non-class space:       64.00 MB reserved,      14.88 MB ( 23%) committed,  1 nodes.
+[4.166s][info][gc,metaspace,freelist,oom]       Class space:       16.00 MB reserved,       5.12 MB ( 32%) committed,  1 nodes.
+[4.166s][info][gc,metaspace,freelist,oom]              Both:       80.00 MB reserved,      20.00 MB ( 25%) committed.
+[4.166s][info][gc,metaspace,freelist,oom] MaxMetaspaceSize: 20.00 MB
+...
+[4.525s][info][gc,metaspace             ] GC(97) Metaspace: 17923K(20480K)->17923K(20480K) NonClass: 13051K(15232K)->13051K(15232K) Class: 4871K(5248K)->4871K(5248K)
+[4.546s][info][gc,metaspace             ] GC(98) Metaspace: 17923K(20480K)->17909K(20480K) NonClass: 13051K(15232K)->13041K(15232K) Class: 4871K(5248K)->4867K(5248K)
+Exception in thread "main" java.util.concurrent.ExecutionException: java.lang.OutOfMemoryError: Metaspace
+	at java.base/java.util.concurrent.FutureTask.report(FutureTask.java:122)
+	at java.base/java.util.concurrent.FutureTask.get(FutureTask.java:191)
+	at lab.incident.metaspace.WarContainerSimulator.runRedeploys(WarContainerSimulator.java:53)
+	at lab.incident.metaspace.AppServerSimulatorApp.main(AppServerSimulatorApp.java:29)
+Caused by: java.lang.OutOfMemoryError: Metaspace
+
