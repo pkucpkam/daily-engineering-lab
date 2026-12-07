@@ -1,0 +1,12 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: db-01-postgres
+    environment:
+      POSTGRES_USER: lab
+      POSTGRES_PASSWORD: lab
+      POSTGRES_DB: storage_lab
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./scripts/inspect-storage.sql:/docker-entrypoint-initdb.d/01-inspect.sql:ro
