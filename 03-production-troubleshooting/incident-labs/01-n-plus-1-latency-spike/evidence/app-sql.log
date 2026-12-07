@@ -1,0 +1,54 @@
+# Trích log DEBUG org.hibernate.SQL của MỘT request GET /api/orders?page=0&size=50 (order-query-service v3.8.0, pod order-query-7d9f-x2k4p)
+# Câu SQL lấy nguyên văn từ lab (Hibernate 6.6.22); timestamp/thread minh họa.
+2026-12-03T09:14:07.120+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select po1_0.id,po1_0.createdOn,po1_0.customer_id,po1_0.status,po1_0.total from purchase_order po1_0 order by po1_0.id desc offset ? rows fetch first ? rows only
+2026-12-03T09:14:07.121+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.122+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.123+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.124+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.125+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.126+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.127+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.128+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.129+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.130+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.131+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.132+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.133+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.134+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.135+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.136+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.137+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.138+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.139+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.140+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.141+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.142+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.143+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.144+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.145+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.146+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.147+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.148+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.149+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.150+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.151+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.152+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.153+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.154+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.155+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.156+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.157+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.158+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.159+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.160+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.161+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.162+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.163+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.164+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.165+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.166+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.167+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.168+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.169+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.170+07:00 [http-nio-8080-exec-17] DEBUG org.hibernate.SQL - select c1_0.id,c1_0.name,c1_0.tier from customer c1_0 where c1_0.id=?
+2026-12-03T09:14:07.183+07:00 [http-nio-8080-exec-17] INFO  c.a.o.web.AccessLog - GET /api/orders?page=0&size=50 200 63ms
