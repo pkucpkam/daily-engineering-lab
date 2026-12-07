@@ -4,11 +4,11 @@ title: "Thread pool starvation"
 domain: 03-production-troubleshooting/incident-labs
 phase: Y1Q2
 kind: incident
-status: todo
+status: draft
 prerequisites: []
 related_lessons: [CONC-04, CONC-05]
 related_existing: []
-last_updated: 2026-11-27
+last_updated: 2026-12-07
 ---
 
 # INC-05 · Thread pool starvation — BRIEF (dành cho người soạn)
@@ -39,11 +39,11 @@ last_updated: 2026-11-27
 - danluu/post-mortems (GitHub)
 
 **Gói đầu ra**
-- [ ] `README.md` — đề bài (ticket, tín hiệu, cách tái hiện) — **không lộ root cause**
-- [ ] `hints.md` — gợi ý 3 tầng
-- [ ] `solution.md` — root cause & phân tích
-- [ ] `evidence/` — log/dump/dashboard mẫu
-- [ ] `lab/` — tái hiện ổn định + bản đã sửa
+- [x] `README.md` — đề bài (ticket, tín hiệu, cách tái hiện) — **không lộ root cause**
+- [x] `hints.md` — gợi ý 3 tầng
+- [x] `solution.md` — root cause & phân tích
+- [x] `evidence/` — log/dump/dashboard mẫu
+- [x] `lab/` — tái hiện ổn định + bản đã sửa
 - [ ] _(người học)_ bug-case của riêng mình trong `bug-cases/content/` — **agent không tạo**
 
 ---

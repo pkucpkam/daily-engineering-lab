@@ -1,0 +1,22 @@
+# jstack (rút gọn) quote-service pod quote-5f7d-k9w2c — 2026-12-02T11:07:31+07:00, lúc 100% request /api/quotes timeout
+# Chụp từ lab tái hiện (ThreadMXBean); số dòng ứng với lab/.
+
+Thread dump (rút gọn — chỉ thread quote-*)
+
+=== 8 threads WAITING @ QuoteApp.buildQuote  [quote-worker-1, quote-worker-2, quote-worker-3, quote-worker-4, quote-worker-5, quote-worker-6, quote-worker-7, quote-worker-8]
+"quote-worker-1" WAITING
+    at java.base@21.0.10/jdk.internal.misc.Unsafe.park(Native Method)
+    at java.base@21.0.10/java.util.concurrent.locks.LockSupport.park(LockSupport.java:221)
+    at java.base@21.0.10/java.util.concurrent.CompletableFuture$Signaller.block(CompletableFuture.java:1864)
+    at java.base@21.0.10/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3778)
+    at java.base@21.0.10/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3723)
+    at java.base@21.0.10/java.util.concurrent.CompletableFuture.waitingGet(CompletableFuture.java:1898)
+    at java.base@21.0.10/java.util.concurrent.CompletableFuture.join(CompletableFuture.java:2117)
+    at lab.incident.starvation.QuoteApp.buildQuote(QuoteApp.java:64)
+    at lab.incident.starvation.QuoteApp.lambda$handle$7(QuoteApp.java:77)
+    at lab.incident.starvation.QuoteApp$$Lambda/0x000001d7cd360c30.get(Unknown Source)
+    at java.base@21.0.10/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768)
+    at java.base@21.0.10/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+    at java.base@21.0.10/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+    at java.base@21.0.10/java.lang.Thread.runWith(Thread.java:1596)
+    at java.base@21.0.10/java.lang.Thread.run(Thread.java:1583)
