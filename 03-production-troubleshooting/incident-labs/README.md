@@ -13,14 +13,14 @@ Loại: **Incident lab** · Template: [incident-lab-template.md](../../docs/temp
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| INC-01 | [N+1 query gây latency spike](01-n-plus-1-latency-spike) | Năm 1 · Q2 | 🔲 |
-| INC-02 | [Cạn connection pool](02-db-pool-exhaustion) | Năm 1 · Q2 | 🔲 |
-| INC-03 | [Deadlock trong database](03-db-deadlock) | Năm 1 · Q2 | 🔲 |
-| INC-04 | [Lost update do race condition](04-lost-update-race) | Năm 1 · Q2 | 🔲 |
-| INC-05 | [Thread pool starvation](05-thread-pool-starvation) | Năm 1 · Q2 | 🔲 |
-| INC-06 | [Query chậm đột ngột do statistics cũ / plan đổi](06-slow-query-stale-stats) | Năm 1 · Q2 | 🔲 |
-| INC-07 | [Memory leak trên heap](07-memory-leak-heap) | Năm 1 · Q1 | 🔲 |
-| INC-08 | [OOM Metaspace sau nhiều lần redeploy](08-metaspace-leak-redeploy) | Năm 1 · Q1 | 🔲 |
+| INC-01 | [N+1 query gây latency spike](01-n-plus-1-latency-spike) | Năm 1 · Q2 | ✍️ |
+| INC-02 | [Cạn connection pool](02-db-pool-exhaustion) | Năm 1 · Q2 | ✍️ |
+| INC-03 | [Deadlock trong database](03-db-deadlock) | Năm 1 · Q2 | ✍️ |
+| INC-04 | [Lost update do race condition](04-lost-update-race) | Năm 1 · Q2 | ✍️ |
+| INC-05 | [Thread pool starvation](05-thread-pool-starvation) | Năm 1 · Q2 | ✍️ |
+| INC-06 | [Query chậm đột ngột do statistics cũ / plan đổi](06-slow-query-stale-stats) | Năm 1 · Q2 | ✍️ |
+| INC-07 | [Memory leak trên heap](07-memory-leak-heap) | Năm 1 · Q1 | ✍️ |
+| INC-08 | [OOM Metaspace sau nhiều lần redeploy](08-metaspace-leak-redeploy) | Năm 1 · Q1 | ✍️ |
 | INC-09 | [@Transactional không có tác dụng (self-invocation)](09-transactional-self-invocation) | Năm 1 · Q3 | 🔲 |
 | INC-10 | [Cache stampede làm sập DB](10-cache-stampede) | Năm 1 · Q3 | 🔲 |
 | INC-11 | [Retry storm gây cascading failure](11-retry-storm) | Năm 1 · Q3 | 🔲 |

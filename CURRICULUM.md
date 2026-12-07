@@ -16,17 +16,17 @@
 | Incident lab | 18 |
 | **Tổng** | **234** |
 
-### Tiến độ tổng hợp (cập nhật 2026-11-27)
+### Tiến độ tổng hợp (cập nhật 2026-11-28)
 
-> **Tổng tiến độ:** `43 / 234` (**18.4%**) đã soạn giáo trình (`✍️ draft`) · `0` đang học (`👀 review`) · `0` hoàn thành explain-back (`✅ done`) · `191` chưa soạn (`🔲 todo`).
+> **Tổng tiến độ:** `84 / 234` (**35.9%**) đã soạn giáo trình (`✍️ draft`) · `0` đang học (`👀 review`) · `0` hoàn thành explain-back (`✅ done`) · `150` chưa soạn (`🔲 todo`).
 
 #### Theo giai đoạn
 
 | Giai đoạn | Tổng | ✍️ Draft | 👀 Review | ✅ Done | 🔲 Todo | % Đã soạn | Trạng thái |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
 | **Quý 0 · Bridge** | 9 | 9 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`GIT-01..04`, `READ-01..03`, `JVM-01..02`) |
-| **Năm 1 · Q1** | 41 | 34 | 0 | 0 | 7 | 82.9% | Đã soạn `JVM-03..10`, `CQ-01..08`, `AI-01`, `LNX-01..15`, `DSA-01..02`; còn `DSA-03..07`, `INC-07..08` |
-| **Năm 1 · Q2** | 40 | 0 | 0 | 0 | 40 | 0.0% | Chờ soạn (`CONC`, `DB`, `PERF`, `CD-01..03`, `INC-01..06`) |
+| **Năm 1 · Q1** | 41 | 41 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`JVM-03..10`, `CQ-01..08`, `AI-01`, `LNX-01..15`, `DSA-01..07`, `INC-07..08`) |
+| **Năm 1 · Q2** | 40 | 34 | 0 | 0 | 6 | 85.0% | Đang soạn (đủ `CONC-01..10`, `DB-01..15`, `CD-01..03`, `INC-01..06`; chờ `PERF-01..06`) |
 | **Năm 1 · Q3** | 46 | 0 | 0 | 0 | 46 | 0.0% | Chờ soạn (`ARCH`, `PAT`, `CD-07..08`, `CTR-01..06`, `CICD-01..02`, `INC-09..13`) |
 | **Năm 1 · Q4** | 42 | 0 | 0 | 0 | 42 | 0.0% | Chờ soạn (`DIST`, `SEC`, `AI-02..04`, `SD-01..07`, `CD-04..06`, `AWS-01..08`, `INC-14..15`) |
 | **Năm 2 · Q1** | 13 | 0 | 0 | 0 | 13 | 0.0% | Chờ soạn (`AI-05..06`, `CD-09`, `AWS-09`, `IAC-01..09`) |
@@ -34,7 +34,7 @@
 | **Năm 2 · Q3** | 16 | 0 | 0 | 0 | 16 | 0.0% | Chờ soạn (`CD-10`, `CTR-07..11,13..18`, `CICD-11`, `INC-16..18`) |
 | **Năm 2 · Q4** | 15 | 0 | 0 | 0 | 15 | 0.0% | Chờ soạn (`AI-08`, `CTR-12`, `CICD-06`, `OBS-01..12`) |
 | **Năm 3 · Q1** | 3 | 0 | 0 | 0 | 3 | 0.0% | Chờ soạn (`SEC-06`, `AI-09`, `CTR-19`) |
-| **Tổng cộng** | **234** | **43** | **0** | **0** | **191** | **18.4%** | — |
+| **Tổng cộng** | **234** | **70** | **0** | **0** | **164** | **29.9%** | — |
 
 #### Theo chủ đề (Domain)
 
@@ -42,11 +42,11 @@
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
 | **GIT** | [Git nâng cao](00-foundations/git-workflow/README.md) | 4 | 4 | 0 | 0 | 0 |
 | **READ** | [Đọc code không cần AI](00-foundations/code-reading/README.md) | 3 | 3 | 0 | 0 | 0 |
-| **DSA** | [DSA thực dụng](00-foundations/dsa/README.md) | 7 | 2 | 0 | 0 | 5 |
+| **DSA** | [DSA thực dụng](00-foundations/dsa/README.md) | 7 | 7 | 0 | 0 | 0 |
 | **JVM** | [Java hiện đại & JVM Internals](01-software-engineering/java-jvm/README.md) | 10 | 10 | 0 | 0 | 0 |
 | **CQ** | [Code Quality, Refactoring & Testing](01-software-engineering/code-quality/README.md) | 8 | 8 | 0 | 0 | 0 |
-| **CONC** | [Concurrency](01-software-engineering/concurrency/README.md) | 10 | 0 | 0 | 0 | 10 |
-| **DB** | [Database Internals (PostgreSQL)](01-software-engineering/database/README.md) | 15 | 0 | 0 | 0 | 15 |
+| **CONC** | [Concurrency](01-software-engineering/concurrency/README.md) | 10 | 10 | 0 | 0 | 0 |
+| **DB** | [Database Internals (PostgreSQL)](01-software-engineering/database/README.md) | 15 | 10 | 0 | 0 | 5 |
 | **PERF** | [Performance Optimization](01-software-engineering/performance/README.md) | 6 | 0 | 0 | 0 | 6 |
 | **ARCH** | [Backend Architecture](01-software-engineering/backend-architecture/README.md) | 11 | 0 | 0 | 0 | 11 |
 | **DIST** | [Distributed Systems](01-software-engineering/distributed-systems/README.md) | 14 | 0 | 0 | 0 | 14 |
@@ -61,8 +61,8 @@
 | **IAC** | [Infrastructure as Code](02-devops-and-cloud/iac-terraform/README.md) | 9 | 0 | 0 | 0 | 9 |
 | **CICD** | [CI/CD & Delivery](02-devops-and-cloud/ci-cd-pipelines/README.md) | 11 | 0 | 0 | 0 | 11 |
 | **OBS** | [Observability & SRE](02-devops-and-cloud/observability-sre/README.md) | 12 | 0 | 0 | 0 | 12 |
-| **INC** | [Incident Labs](03-production-troubleshooting/incident-labs/README.md) | 18 | 0 | 0 | 0 | 18 |
-| **Tổng** | **22 chủ đề** | **234** | **43** | **0** | **0** | **191** |
+| **INC** | [Incident Labs](03-production-troubleshooting/incident-labs/README.md) | 18 | 2 | 0 | 0 | 16 |
+| **Tổng** | **22 chủ đề** | **234** | **70** | **0** | **0** | **164** |
 
 ## 1. Thứ tự học theo giai đoạn
 
@@ -88,11 +88,11 @@
 | :--- | :--- | :--- | :---: |
 | DSA-01 | [Độ phức tạp & Big-O thực dụng](00-foundations/dsa/01-complexity-analysis/README.md) | Bài học | ✍️ |
 | DSA-02 | [HashMap internals](00-foundations/dsa/02-hash-map-internals/README.md) | Bài học | ✍️ |
-| DSA-03 | [Cây, BST, B-tree](00-foundations/dsa/03-trees-btree/README.md) | Bài học | 🔲 |
-| DSA-04 | [Heap & Priority Queue](00-foundations/dsa/04-heap-priority-queue/README.md) | Bài học | 🔲 |
-| DSA-05 | [Graph, BFS, DFS, Topological sort](00-foundations/dsa/05-graph-bfs-dfs/README.md) | Bài học | 🔲 |
-| DSA-06 | [LRU Cache](00-foundations/dsa/06-lru-cache/README.md) | Bài học | 🔲 |
-| DSA-07 | [Sorting & Binary search thực dụng](00-foundations/dsa/07-sorting-searching/README.md) | Bài học | 🔲 |
+| DSA-03 | [Cây, BST, B-tree](00-foundations/dsa/03-trees-btree/README.md) | Bài học | ✍️ |
+| DSA-04 | [Heap & Priority Queue](00-foundations/dsa/04-heap-priority-queue/README.md) | Bài học | ✍️ |
+| DSA-05 | [Graph, BFS, DFS, Topological sort](00-foundations/dsa/05-graph-bfs-dfs/README.md) | Bài học | ✍️ |
+| DSA-06 | [LRU Cache](00-foundations/dsa/06-lru-cache/README.md) | Bài học | ✍️ |
+| DSA-07 | [Sorting & Binary search thực dụng](00-foundations/dsa/07-sorting-searching/README.md) | Bài học | ✍️ |
 | JVM-03 | [Class loading & ClassLoader hierarchy](01-software-engineering/java-jvm/03-class-loading/README.md) | Bài học | ✍️ |
 | JVM-04 | [JVM Memory: Heap, Stack, Metaspace, Direct memory](01-software-engineering/java-jvm/04-jvm-memory-areas/README.md) | Bài học | ✍️ |
 | JVM-05 | [JIT: Interpreter, C1, C2, tiered compilation](01-software-engineering/java-jvm/05-jit-compilation/README.md) | Bài học | ✍️ |
@@ -125,53 +125,53 @@
 | LNX-13 | [Load balancer L4 vs L7 & Nginx reverse proxy](02-devops-and-cloud/linux-networking/13-load-balancer-nginx/README.md) | Bài học | ✍️ |
 | LNX-14 | [Bắt gói tin: tcpdump & Wireshark](02-devops-and-cloud/linux-networking/14-tcpdump-wireshark/README.md) | Bài học | ✍️ |
 | LNX-15 | [iptables/nftables & network namespace](02-devops-and-cloud/linux-networking/15-iptables-netns/README.md) | Bài học | ✍️ |
-| INC-07 | [Memory leak trên heap](03-production-troubleshooting/incident-labs/07-memory-leak-heap/) | Incident lab | 🔲 |
-| INC-08 | [OOM Metaspace sau nhiều lần redeploy](03-production-troubleshooting/incident-labs/08-metaspace-leak-redeploy/) | Incident lab | 🔲 |
+| INC-07 | [Memory leak trên heap](03-production-troubleshooting/incident-labs/07-memory-leak-heap/) | Incident lab | ✍️ |
+| INC-08 | [OOM Metaspace sau nhiều lần redeploy](03-production-troubleshooting/incident-labs/08-metaspace-leak-redeploy/) | Incident lab | ✍️ |
 
 ### Năm 1 · Q2 — 40 mục
 
 | ID | Bài | Loại | Status |
 | :--- | :--- | :--- | :---: |
-| CONC-01 | [Java Memory Model & happens-before](01-software-engineering/concurrency/01-jmm-happens-before/README.md) | Bài học | 🔲 |
-| CONC-02 | [volatile, synchronized & monitor](01-software-engineering/concurrency/02-volatile-synchronized/README.md) | Bài học | 🔲 |
-| CONC-03 | [CAS, Atomic* & LongAdder](01-software-engineering/concurrency/03-cas-atomics/README.md) | Bài học | 🔲 |
-| CONC-04 | [Thread Pool Internals](01-software-engineering/concurrency/04-thread-pool-internals/README.md) | Bài học | 🔲 |
-| CONC-05 | [CompletableFuture & async composition](01-software-engineering/concurrency/05-completablefuture/README.md) | Bài học | 🔲 |
-| CONC-06 | [ConcurrentHashMap internals](01-software-engineering/concurrency/06-concurrenthashmap-internals/README.md) | Bài học | 🔲 |
-| CONC-07 | [ReentrantLock, ReadWriteLock, StampedLock](01-software-engineering/concurrency/07-locks-reentrant-stamped/README.md) | Bài học | 🔲 |
-| CONC-08 | [Virtual Threads vs Platform Threads](01-software-engineering/concurrency/08-virtual-threads/README.md) | Bài học | 🔲 |
-| CONC-09 | [Deadlock, Livelock, Starvation](01-software-engineering/concurrency/09-deadlock-livelock-starvation/README.md) | Bài học | 🔲 |
-| CONC-10 | [Đọc Thread dump](01-software-engineering/concurrency/10-thread-dump-analysis/README.md) | Bài học | 🔲 |
-| DB-01 | [Storage: page, heap tuple, TOAST](01-software-engineering/database/01-storage-page-heap-toast/README.md) | Bài học | 🔲 |
-| DB-02 | [WAL, checkpoint & durability](01-software-engineering/database/02-wal-durability/README.md) | Bài học | 🔲 |
-| DB-03 | [B-tree index internals](01-software-engineering/database/03-btree-index-internals/README.md) | Bài học | 🔲 |
-| DB-04 | [Hash, GIN, GiST, BRIN, partial & expression index](01-software-engineering/database/04-index-types/README.md) | Bài học | 🔲 |
-| DB-05 | [Composite & covering index](01-software-engineering/database/05-composite-covering-index/README.md) | Bài học | 🔲 |
-| DB-06 | [EXPLAIN ANALYZE & Query planner](01-software-engineering/database/06-explain-analyze-planner/README.md) | Bài học | 🔲 |
-| DB-07 | [Statistics & bad plans](01-software-engineering/database/07-statistics-bad-plans/README.md) | Bài học | 🔲 |
-| DB-08 | [MVCC: xmin, xmax, snapshot](01-software-engineering/database/08-mvcc/README.md) | Bài học | 🔲 |
-| DB-09 | [VACUUM, autovacuum & bloat](01-software-engineering/database/09-vacuum-bloat/README.md) | Bài học | 🔲 |
-| DB-10 | [Isolation levels & anomalies](01-software-engineering/database/10-isolation-levels-anomalies/README.md) | Bài học | 🔲 |
-| DB-11 | [Write skew & SERIALIZABLE (SSI)](01-software-engineering/database/11-write-skew-serializable/README.md) | Bài học | 🔲 |
-| DB-12 | [Row locks, FOR UPDATE, SKIP LOCKED](01-software-engineering/database/12-row-locks-skip-locked/README.md) | Bài học | 🔲 |
-| DB-13 | [Advisory locks & lock contention](01-software-engineering/database/13-advisory-locks-contention/README.md) | Bài học | 🔲 |
-| DB-14 | [Connection pool: HikariCP sizing & exhaustion](01-software-engineering/database/14-connection-pool-sizing/README.md) | Bài học | 🔲 |
-| DB-15 | [Timeout chain: client → app → pool → DB](01-software-engineering/database/15-timeout-chain/README.md) | Bài học | 🔲 |
+| CONC-01 | [Java Memory Model & happens-before](01-software-engineering/concurrency/01-jmm-happens-before/README.md) | Bài học | ✍️ |
+| CONC-02 | [volatile, synchronized & monitor](01-software-engineering/concurrency/02-volatile-synchronized/README.md) | Bài học | ✍️ |
+| CONC-03 | [CAS, Atomic* & LongAdder](01-software-engineering/concurrency/03-cas-atomics/README.md) | Bài học | ✍️ |
+| CONC-04 | [Thread Pool Internals](01-software-engineering/concurrency/04-thread-pool-internals/README.md) | Bài học | ✍️ |
+| CONC-05 | [CompletableFuture & async composition](01-software-engineering/concurrency/05-completablefuture/README.md) | Bài học | ✍️ |
+| CONC-06 | [ConcurrentHashMap internals](01-software-engineering/concurrency/06-concurrenthashmap-internals/README.md) | Bài học | ✍️ |
+| CONC-07 | [ReentrantLock, ReadWriteLock, StampedLock](01-software-engineering/concurrency/07-locks-reentrant-stamped/README.md) | Bài học | ✍️ |
+| CONC-08 | [Virtual Threads vs Platform Threads](01-software-engineering/concurrency/08-virtual-threads/README.md) | Bài học | ✍️ |
+| CONC-09 | [Deadlock, Livelock, Starvation](01-software-engineering/concurrency/09-deadlock-livelock-starvation/README.md) | Bài học | ✍️ |
+| CONC-10 | [Đọc Thread dump](01-software-engineering/concurrency/10-thread-dump-analysis/README.md) | Bài học | ✍️ |
+| DB-01 | [Storage: page, heap tuple, TOAST](01-software-engineering/database/01-storage-page-heap-toast/README.md) | Bài học | ✍️ |
+| DB-02 | [WAL, checkpoint & durability](01-software-engineering/database/02-wal-durability/README.md) | Bài học | ✍️ |
+| DB-03 | [B-tree index internals](01-software-engineering/database/03-btree-index-internals/README.md) | Bài học | ✍️ |
+| DB-04 | [Hash, GIN, GiST, BRIN, partial & expression index](01-software-engineering/database/04-index-types/README.md) | Bài học | ✍️ |
+| DB-05 | [Composite & covering index](01-software-engineering/database/05-composite-covering-index/README.md) | Bài học | ✍️ |
+| DB-06 | [EXPLAIN ANALYZE & Query planner](01-software-engineering/database/06-explain-analyze-planner/README.md) | Bài học | ✍️ |
+| DB-07 | [Statistics & bad plans](01-software-engineering/database/07-statistics-bad-plans/README.md) | Bài học | ✍️ |
+| DB-08 | [MVCC: xmin, xmax, snapshot](01-software-engineering/database/08-mvcc/README.md) | Bài học | ✍️ |
+| DB-09 | [VACUUM, autovacuum & bloat](01-software-engineering/database/09-vacuum-bloat/README.md) | Bài học | ✍️ |
+| DB-10 | [Isolation levels & anomalies](01-software-engineering/database/10-isolation-levels-anomalies/README.md) | Bài học | ✍️ |
+| DB-11 | [Write skew & SERIALIZABLE (SSI)](01-software-engineering/database/11-write-skew-serializable/README.md) | Bài học | ✍️ |
+| DB-12 | [Row locks, FOR UPDATE, SKIP LOCKED](01-software-engineering/database/12-row-locks-skip-locked/README.md) | Bài học | ✍️ |
+| DB-13 | [Advisory locks & lock contention](01-software-engineering/database/13-advisory-locks-contention/README.md) | Bài học | ✍️ |
+| DB-14 | [Connection pool: HikariCP sizing & exhaustion](01-software-engineering/database/14-connection-pool-sizing/README.md) | Bài học | ✍️ |
+| DB-15 | [Timeout chain: client → app → pool → DB](01-software-engineering/database/15-timeout-chain/README.md) | Bài học | ✍️ |
 | PERF-01 | [Phương pháp: đo trước, tối ưu sau](01-software-engineering/performance/01-measure-first/README.md) | Bài học | 🔲 |
 | PERF-02 | [Latency percentiles & coordinated omission](01-software-engineering/performance/02-latency-percentiles/README.md) | Bài học | 🔲 |
 | PERF-03 | [Little's Law & queueing theory cơ bản](01-software-engineering/performance/03-littles-law-queueing/README.md) | Bài học | 🔲 |
 | PERF-04 | [Micro-benchmark với JMH](01-software-engineering/performance/04-jmh-microbenchmark/README.md) | Bài học | 🔲 |
 | PERF-05 | [Load testing với k6 / Gatling](01-software-engineering/performance/05-load-testing/README.md) | Bài học | 🔲 |
 | PERF-06 | [Profiling: async-profiler & flame graph](01-software-engineering/performance/06-profiling-flame-graph/README.md) | Bài học | 🔲 |
-| CD-01 | [Chọn Isolation Level: READ COMMITTED vs REPEATABLE READ vs SERIALIZABLE](01-software-engineering/concept-decisions/isolation-level-choice.md) | Concept decision | 🔲 |
-| CD-02 | [Pool sizing: nhỏ vs lớn](01-software-engineering/concept-decisions/connection-pool-sizing.md) | Concept decision | 🔲 |
-| CD-03 | [Virtual Threads vs Platform Thread Pool](01-software-engineering/concept-decisions/virtual-vs-platform-threads.md) | Concept decision | 🔲 |
-| INC-01 | [N+1 query gây latency spike](03-production-troubleshooting/incident-labs/01-n-plus-1-latency-spike/) | Incident lab | 🔲 |
-| INC-02 | [Cạn connection pool](03-production-troubleshooting/incident-labs/02-db-pool-exhaustion/) | Incident lab | 🔲 |
-| INC-03 | [Deadlock trong database](03-production-troubleshooting/incident-labs/03-db-deadlock/) | Incident lab | 🔲 |
-| INC-04 | [Lost update do race condition](03-production-troubleshooting/incident-labs/04-lost-update-race/) | Incident lab | 🔲 |
-| INC-05 | [Thread pool starvation](03-production-troubleshooting/incident-labs/05-thread-pool-starvation/) | Incident lab | 🔲 |
-| INC-06 | [Query chậm đột ngột do statistics cũ / plan đổi](03-production-troubleshooting/incident-labs/06-slow-query-stale-stats/) | Incident lab | 🔲 |
+| CD-01 | [Chọn Isolation Level: READ COMMITTED vs REPEATABLE READ vs SERIALIZABLE](01-software-engineering/concept-decisions/isolation-level-choice.md) | Concept decision | ✍️ |
+| CD-02 | [Pool sizing: nhỏ vs lớn](01-software-engineering/concept-decisions/connection-pool-sizing.md) | Concept decision | ✍️ |
+| CD-03 | [Virtual Threads vs Platform Thread Pool](01-software-engineering/concept-decisions/virtual-vs-platform-threads.md) | Concept decision | ✍️ |
+| INC-01 | [N+1 query gây latency spike](03-production-troubleshooting/incident-labs/01-n-plus-1-latency-spike/) | Incident lab | ✍️ |
+| INC-02 | [Cạn connection pool](03-production-troubleshooting/incident-labs/02-db-pool-exhaustion/) | Incident lab | ✍️ |
+| INC-03 | [Deadlock trong database](03-production-troubleshooting/incident-labs/03-db-deadlock/) | Incident lab | ✍️ |
+| INC-04 | [Lost update do race condition](03-production-troubleshooting/incident-labs/04-lost-update-race/) | Incident lab | ✍️ |
+| INC-05 | [Thread pool starvation](03-production-troubleshooting/incident-labs/05-thread-pool-starvation/) | Incident lab | ✍️ |
+| INC-06 | [Query chậm đột ngột do statistics cũ / plan đổi](03-production-troubleshooting/incident-labs/06-slow-query-stale-stats/) | Incident lab | ✍️ |
 
 ### Năm 1 · Q3 — 46 mục
 
@@ -377,11 +377,11 @@
 | :--- | :--- | :--- | :---: |
 | DSA-01 | [Độ phức tạp & Big-O thực dụng](00-foundations/dsa/01-complexity-analysis/README.md) | Năm 1 · Q1 | ✍️ |
 | DSA-02 | [HashMap internals](00-foundations/dsa/02-hash-map-internals/README.md) | Năm 1 · Q1 | ✍️ |
-| DSA-03 | [Cây, BST, B-tree](00-foundations/dsa/03-trees-btree/README.md) | Năm 1 · Q1 | 🔲 |
-| DSA-04 | [Heap & Priority Queue](00-foundations/dsa/04-heap-priority-queue/README.md) | Năm 1 · Q1 | 🔲 |
-| DSA-05 | [Graph, BFS, DFS, Topological sort](00-foundations/dsa/05-graph-bfs-dfs/README.md) | Năm 1 · Q1 | 🔲 |
-| DSA-06 | [LRU Cache](00-foundations/dsa/06-lru-cache/README.md) | Năm 1 · Q1 | 🔲 |
-| DSA-07 | [Sorting & Binary search thực dụng](00-foundations/dsa/07-sorting-searching/README.md) | Năm 1 · Q1 | 🔲 |
+| DSA-03 | [Cây, BST, B-tree](00-foundations/dsa/03-trees-btree/README.md) | Năm 1 · Q1 | ✍️ |
+| DSA-04 | [Heap & Priority Queue](00-foundations/dsa/04-heap-priority-queue/README.md) | Năm 1 · Q1 | ✍️ |
+| DSA-05 | [Graph, BFS, DFS, Topological sort](00-foundations/dsa/05-graph-bfs-dfs/README.md) | Năm 1 · Q1 | ✍️ |
+| DSA-06 | [LRU Cache](00-foundations/dsa/06-lru-cache/README.md) | Năm 1 · Q1 | ✍️ |
+| DSA-07 | [Sorting & Binary search thực dụng](00-foundations/dsa/07-sorting-searching/README.md) | Năm 1 · Q1 | ✍️ |
 
 ### JVM — Java hiện đại & JVM Internals · [`01-software-engineering/java-jvm/`](01-software-engineering/java-jvm/README.md)
 
@@ -415,36 +415,36 @@
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| CONC-01 | [Java Memory Model & happens-before](01-software-engineering/concurrency/01-jmm-happens-before/README.md) | Năm 1 · Q2 | 🔲 |
-| CONC-02 | [volatile, synchronized & monitor](01-software-engineering/concurrency/02-volatile-synchronized/README.md) | Năm 1 · Q2 | 🔲 |
-| CONC-03 | [CAS, Atomic* & LongAdder](01-software-engineering/concurrency/03-cas-atomics/README.md) | Năm 1 · Q2 | 🔲 |
-| CONC-04 | [Thread Pool Internals](01-software-engineering/concurrency/04-thread-pool-internals/README.md) | Năm 1 · Q2 | 🔲 |
-| CONC-05 | [CompletableFuture & async composition](01-software-engineering/concurrency/05-completablefuture/README.md) | Năm 1 · Q2 | 🔲 |
-| CONC-06 | [ConcurrentHashMap internals](01-software-engineering/concurrency/06-concurrenthashmap-internals/README.md) | Năm 1 · Q2 | 🔲 |
-| CONC-07 | [ReentrantLock, ReadWriteLock, StampedLock](01-software-engineering/concurrency/07-locks-reentrant-stamped/README.md) | Năm 1 · Q2 | 🔲 |
-| CONC-08 | [Virtual Threads vs Platform Threads](01-software-engineering/concurrency/08-virtual-threads/README.md) | Năm 1 · Q2 | 🔲 |
-| CONC-09 | [Deadlock, Livelock, Starvation](01-software-engineering/concurrency/09-deadlock-livelock-starvation/README.md) | Năm 1 · Q2 | 🔲 |
-| CONC-10 | [Đọc Thread dump](01-software-engineering/concurrency/10-thread-dump-analysis/README.md) | Năm 1 · Q2 | 🔲 |
+| CONC-01 | [Java Memory Model & happens-before](01-software-engineering/concurrency/01-jmm-happens-before/README.md) | Năm 1 · Q2 | ✍️ |
+| CONC-02 | [volatile, synchronized & monitor](01-software-engineering/concurrency/02-volatile-synchronized/README.md) | Năm 1 · Q2 | ✍️ |
+| CONC-03 | [CAS, Atomic* & LongAdder](01-software-engineering/concurrency/03-cas-atomics/README.md) | Năm 1 · Q2 | ✍️ |
+| CONC-04 | [Thread Pool Internals](01-software-engineering/concurrency/04-thread-pool-internals/README.md) | Năm 1 · Q2 | ✍️ |
+| CONC-05 | [CompletableFuture & async composition](01-software-engineering/concurrency/05-completablefuture/README.md) | Năm 1 · Q2 | ✍️ |
+| CONC-06 | [ConcurrentHashMap internals](01-software-engineering/concurrency/06-concurrenthashmap-internals/README.md) | Năm 1 · Q2 | ✍️ |
+| CONC-07 | [ReentrantLock, ReadWriteLock, StampedLock](01-software-engineering/concurrency/07-locks-reentrant-stamped/README.md) | Năm 1 · Q2 | ✍️ |
+| CONC-08 | [Virtual Threads vs Platform Threads](01-software-engineering/concurrency/08-virtual-threads/README.md) | Năm 1 · Q2 | ✍️ |
+| CONC-09 | [Deadlock, Livelock, Starvation](01-software-engineering/concurrency/09-deadlock-livelock-starvation/README.md) | Năm 1 · Q2 | ✍️ |
+| CONC-10 | [Đọc Thread dump](01-software-engineering/concurrency/10-thread-dump-analysis/README.md) | Năm 1 · Q2 | ✍️ |
 
 ### DB — Database Internals (PostgreSQL) · [`01-software-engineering/database/`](01-software-engineering/database/README.md)
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| DB-01 | [Storage: page, heap tuple, TOAST](01-software-engineering/database/01-storage-page-heap-toast/README.md) | Năm 1 · Q2 | 🔲 |
-| DB-02 | [WAL, checkpoint & durability](01-software-engineering/database/02-wal-durability/README.md) | Năm 1 · Q2 | 🔲 |
-| DB-03 | [B-tree index internals](01-software-engineering/database/03-btree-index-internals/README.md) | Năm 1 · Q2 | 🔲 |
-| DB-04 | [Hash, GIN, GiST, BRIN, partial & expression index](01-software-engineering/database/04-index-types/README.md) | Năm 1 · Q2 | 🔲 |
-| DB-05 | [Composite & covering index](01-software-engineering/database/05-composite-covering-index/README.md) | Năm 1 · Q2 | 🔲 |
-| DB-06 | [EXPLAIN ANALYZE & Query planner](01-software-engineering/database/06-explain-analyze-planner/README.md) | Năm 1 · Q2 | 🔲 |
-| DB-07 | [Statistics & bad plans](01-software-engineering/database/07-statistics-bad-plans/README.md) | Năm 1 · Q2 | 🔲 |
-| DB-08 | [MVCC: xmin, xmax, snapshot](01-software-engineering/database/08-mvcc/README.md) | Năm 1 · Q2 | 🔲 |
-| DB-09 | [VACUUM, autovacuum & bloat](01-software-engineering/database/09-vacuum-bloat/README.md) | Năm 1 · Q2 | 🔲 |
-| DB-10 | [Isolation levels & anomalies](01-software-engineering/database/10-isolation-levels-anomalies/README.md) | Năm 1 · Q2 | 🔲 |
-| DB-11 | [Write skew & SERIALIZABLE (SSI)](01-software-engineering/database/11-write-skew-serializable/README.md) | Năm 1 · Q2 | 🔲 |
-| DB-12 | [Row locks, FOR UPDATE, SKIP LOCKED](01-software-engineering/database/12-row-locks-skip-locked/README.md) | Năm 1 · Q2 | 🔲 |
-| DB-13 | [Advisory locks & lock contention](01-software-engineering/database/13-advisory-locks-contention/README.md) | Năm 1 · Q2 | 🔲 |
-| DB-14 | [Connection pool: HikariCP sizing & exhaustion](01-software-engineering/database/14-connection-pool-sizing/README.md) | Năm 1 · Q2 | 🔲 |
-| DB-15 | [Timeout chain: client → app → pool → DB](01-software-engineering/database/15-timeout-chain/README.md) | Năm 1 · Q2 | 🔲 |
+| DB-01 | [Storage: page, heap tuple, TOAST](01-software-engineering/database/01-storage-page-heap-toast/README.md) | Năm 1 · Q2 | ✍️ |
+| DB-02 | [WAL, checkpoint & durability](01-software-engineering/database/02-wal-durability/README.md) | Năm 1 · Q2 | ✍️ |
+| DB-03 | [B-tree index internals](01-software-engineering/database/03-btree-index-internals/README.md) | Năm 1 · Q2 | ✍️ |
+| DB-04 | [Hash, GIN, GiST, BRIN, partial & expression index](01-software-engineering/database/04-index-types/README.md) | Năm 1 · Q2 | ✍️ |
+| DB-05 | [Composite & covering index](01-software-engineering/database/05-composite-covering-index/README.md) | Năm 1 · Q2 | ✍️ |
+| DB-06 | [EXPLAIN ANALYZE & Query planner](01-software-engineering/database/06-explain-analyze-planner/README.md) | Năm 1 · Q2 | ✍️ |
+| DB-07 | [Statistics & bad plans](01-software-engineering/database/07-statistics-bad-plans/README.md) | Năm 1 · Q2 | ✍️ |
+| DB-08 | [MVCC: xmin, xmax, snapshot](01-software-engineering/database/08-mvcc/README.md) | Năm 1 · Q2 | ✍️ |
+| DB-09 | [VACUUM, autovacuum & bloat](01-software-engineering/database/09-vacuum-bloat/README.md) | Năm 1 · Q2 | ✍️ |
+| DB-10 | [Isolation levels & anomalies](01-software-engineering/database/10-isolation-levels-anomalies/README.md) | Năm 1 · Q2 | ✍️ |
+| DB-11 | [Write skew & SERIALIZABLE (SSI)](01-software-engineering/database/11-write-skew-serializable/README.md) | Năm 1 · Q2 | ✍️ |
+| DB-12 | [Row locks, FOR UPDATE, SKIP LOCKED](01-software-engineering/database/12-row-locks-skip-locked/README.md) | Năm 1 · Q2 | ✍️ |
+| DB-13 | [Advisory locks & lock contention](01-software-engineering/database/13-advisory-locks-contention/README.md) | Năm 1 · Q2 | ✍️ |
+| DB-14 | [Connection pool: HikariCP sizing & exhaustion](01-software-engineering/database/14-connection-pool-sizing/README.md) | Năm 1 · Q2 | ✍️ |
+| DB-15 | [Timeout chain: client → app → pool → DB](01-software-engineering/database/15-timeout-chain/README.md) | Năm 1 · Q2 | ✍️ |
 
 ### PERF — Performance Optimization · [`01-software-engineering/performance/`](01-software-engineering/performance/README.md)
 
@@ -558,9 +558,9 @@
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| CD-01 | [Chọn Isolation Level: READ COMMITTED vs REPEATABLE READ vs SERIALIZABLE](01-software-engineering/concept-decisions/isolation-level-choice.md) | Năm 1 · Q2 | 🔲 |
-| CD-02 | [Pool sizing: nhỏ vs lớn](01-software-engineering/concept-decisions/connection-pool-sizing.md) | Năm 1 · Q2 | 🔲 |
-| CD-03 | [Virtual Threads vs Platform Thread Pool](01-software-engineering/concept-decisions/virtual-vs-platform-threads.md) | Năm 1 · Q2 | 🔲 |
+| CD-01 | [Chọn Isolation Level: READ COMMITTED vs REPEATABLE READ vs SERIALIZABLE](01-software-engineering/concept-decisions/isolation-level-choice.md) | Năm 1 · Q2 | ✍️ |
+| CD-02 | [Pool sizing: nhỏ vs lớn](01-software-engineering/concept-decisions/connection-pool-sizing.md) | Năm 1 · Q2 | ✍️ |
+| CD-03 | [Virtual Threads vs Platform Thread Pool](01-software-engineering/concept-decisions/virtual-vs-platform-threads.md) | Năm 1 · Q2 | ✍️ |
 | CD-04 | [Distributed lock: Redis vs Database vs etcd](01-software-engineering/concept-decisions/redis-lock-vs-db-lock.md) | Năm 1 · Q4 | 🔲 |
 | CD-05 | [Kafka vs RabbitMQ](01-software-engineering/concept-decisions/kafka-vs-rabbitmq.md) | Năm 1 · Q4 | 🔲 |
 | CD-06 | [Saga: Orchestration vs Choreography](01-software-engineering/concept-decisions/saga-orchestration-vs-choreography.md) | Năm 1 · Q4 | 🔲 |
@@ -679,14 +679,14 @@
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| INC-01 | [N+1 query gây latency spike](03-production-troubleshooting/incident-labs/01-n-plus-1-latency-spike) | Năm 1 · Q2 | 🔲 |
-| INC-02 | [Cạn connection pool](03-production-troubleshooting/incident-labs/02-db-pool-exhaustion) | Năm 1 · Q2 | 🔲 |
-| INC-03 | [Deadlock trong database](03-production-troubleshooting/incident-labs/03-db-deadlock) | Năm 1 · Q2 | 🔲 |
-| INC-04 | [Lost update do race condition](03-production-troubleshooting/incident-labs/04-lost-update-race) | Năm 1 · Q2 | 🔲 |
-| INC-05 | [Thread pool starvation](03-production-troubleshooting/incident-labs/05-thread-pool-starvation) | Năm 1 · Q2 | 🔲 |
-| INC-06 | [Query chậm đột ngột do statistics cũ / plan đổi](03-production-troubleshooting/incident-labs/06-slow-query-stale-stats) | Năm 1 · Q2 | 🔲 |
-| INC-07 | [Memory leak trên heap](03-production-troubleshooting/incident-labs/07-memory-leak-heap) | Năm 1 · Q1 | 🔲 |
-| INC-08 | [OOM Metaspace sau nhiều lần redeploy](03-production-troubleshooting/incident-labs/08-metaspace-leak-redeploy) | Năm 1 · Q1 | 🔲 |
+| INC-01 | [N+1 query gây latency spike](03-production-troubleshooting/incident-labs/01-n-plus-1-latency-spike) | Năm 1 · Q2 | ✍️ |
+| INC-02 | [Cạn connection pool](03-production-troubleshooting/incident-labs/02-db-pool-exhaustion) | Năm 1 · Q2 | ✍️ |
+| INC-03 | [Deadlock trong database](03-production-troubleshooting/incident-labs/03-db-deadlock) | Năm 1 · Q2 | ✍️ |
+| INC-04 | [Lost update do race condition](03-production-troubleshooting/incident-labs/04-lost-update-race) | Năm 1 · Q2 | ✍️ |
+| INC-05 | [Thread pool starvation](03-production-troubleshooting/incident-labs/05-thread-pool-starvation) | Năm 1 · Q2 | ✍️ |
+| INC-06 | [Query chậm đột ngột do statistics cũ / plan đổi](03-production-troubleshooting/incident-labs/06-slow-query-stale-stats) | Năm 1 · Q2 | ✍️ |
+| INC-07 | [Memory leak trên heap](03-production-troubleshooting/incident-labs/07-memory-leak-heap) | Năm 1 · Q1 | ✍️ |
+| INC-08 | [OOM Metaspace sau nhiều lần redeploy](03-production-troubleshooting/incident-labs/08-metaspace-leak-redeploy) | Năm 1 · Q1 | ✍️ |
 | INC-09 | [@Transactional không có tác dụng (self-invocation)](03-production-troubleshooting/incident-labs/09-transactional-self-invocation) | Năm 1 · Q3 | 🔲 |
 | INC-10 | [Cache stampede làm sập DB](03-production-troubleshooting/incident-labs/10-cache-stampede) | Năm 1 · Q3 | 🔲 |
 | INC-11 | [Retry storm gây cascading failure](03-production-troubleshooting/incident-labs/11-retry-storm) | Năm 1 · Q3 | 🔲 |

@@ -37,15 +37,16 @@ flowchart LR
 
 ---
 
-## 📊 Tiến độ hiện tại (2026-11-27)
+## 📊 Tiến độ hiện tại (2026-11-28)
 
 > Xem bảng đầy đủ 234 mục tại [CURRICULUM.md](./CURRICULUM.md). Trạng thái: 🔲 todo · ✍️ draft (đã soạn) · 👀 review (đang học) · ✅ done (qua explain-back).
 
-- **Giáo trình đã soạn (`✍️ draft`):** **`43 / 234` (`18.4%`)** · **Đang học (`👀`):** `0` · **Hoàn thành (`✅`):** `0` · **Chờ soạn (`🔲`):** `191`
+- **Giáo trình đã soạn (`✍️ draft`):** **`70 / 234` (`29.9%`)** · **Đang học (`👀`):** `0` · **Hoàn thành (`✅`):** `0` · **Chờ soạn (`🔲`):** `164`
 - **Các giai đoạn đã/đang triển khai:**
   - **Quý 0 · Bridge (`9 / 9` — `100%`):** [GIT-01..04](./00-foundations/git-workflow/README.md) · [READ-01..03](./00-foundations/code-reading/README.md) · [JVM-01..02](./01-software-engineering/java-jvm/README.md)
-  - **Năm 1 · Q1 (`34 / 41` — `82.9%`):** [JVM-03..10](./01-software-engineering/java-jvm/README.md) · [CQ-01..08](./01-software-engineering/code-quality/README.md) · [AI-01](./01-software-engineering/ai-engineering/README.md) · [LNX-01..15](./02-devops-and-cloud/linux-networking/README.md) · [DSA-01..02](./00-foundations/dsa/README.md)
-- **Mục tiêu kế tiếp (hoàn thành Năm 1 · Q1):** `DSA-03..07`, `INC-07..08`.
+  - **Năm 1 · Q1 (`41 / 41` — `100%`):** [JVM-03..10](./01-software-engineering/java-jvm/README.md) · [CQ-01..08](./01-software-engineering/code-quality/README.md) · [AI-01](./01-software-engineering/ai-engineering/README.md) · [LNX-01..15](./02-devops-and-cloud/linux-networking/README.md) · [DSA-01..07](./00-foundations/dsa/README.md) · [INC-07..08](./03-production-troubleshooting/incident-labs/README.md)
+  - **Năm 1 · Q2 (`20 / 40` — `50.0%`, đang triển khai):** [CONC-01..10](./01-software-engineering/concurrency/README.md) (đủ 10/10) · [DB-01..10](./01-software-engineering/database/README.md) (10/15 Database Internals)
+- **Mục tiêu kế tiếp (tiếp tục Năm 1 · Q2):** `DB-11..15`, `PERF-01..06`, `CD-01..03`, `INC-01..06`.
 
 ---
 
