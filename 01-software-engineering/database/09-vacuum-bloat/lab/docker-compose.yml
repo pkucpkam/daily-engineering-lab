@@ -1,0 +1,12 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: db-09-postgres
+    environment:
+      POSTGRES_USER: lab
+      POSTGRES_PASSWORD: lab
+      POSTGRES_DB: vacuum_lab
+    ports:
+      - "5440:5432"
+    volumes:
+      - ./scripts/bloat-reclaim.sql:/docker-entrypoint-initdb.d/01-vacuum.sql:ro
