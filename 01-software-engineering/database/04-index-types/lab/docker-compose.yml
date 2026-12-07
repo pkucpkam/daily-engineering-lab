@@ -1,0 +1,12 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: db-04-postgres
+    environment:
+      POSTGRES_USER: lab
+      POSTGRES_PASSWORD: lab
+      POSTGRES_DB: index_types_lab
+    ports:
+      - "5435:5432"
+    volumes:
+      - ./scripts/index-types.sql:/docker-entrypoint-initdb.d/01-types.sql:ro
