@@ -1,0 +1,16 @@
+-- EXPLAIN (ANALYZE, BUFFERS) câu dashboard, 08:22 ngày 07/12
+EXPLAIN (ANALYZE, BUFFERS) SELECT id, carrier_id, created_at FROM shipment WHERE status = 'PENDING' ORDER BY created_at LIMIT 50;
+
+Limit  (cost=0.42..9.48 rows=50 width=20) (actual time=328.718..328.752 rows=50 loops=1)
+  Buffers: shared hit=185814 read=37983
+  I/O Timings: read=188.074
+  ->  Index Scan using shipment_created_at_idx on shipment  (cost=0.42..71982.43 rows=397533 width=20) (actual time=328.716..328.748 rows=50 loops=1)
+        Filter: (status = 'PENDING'::text)
+        Rows Removed by Filter: 998822
+        Buffers: shared hit=185814 read=37983
+        I/O Timings: read=188.074
+Planning:
+  Buffers: shared hit=106 read=24
+  I/O Timings: read=1.517
+Planning Time: 3.388 ms
+Execution Time: 328.816 ms

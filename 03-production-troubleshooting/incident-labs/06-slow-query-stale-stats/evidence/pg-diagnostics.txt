@@ -1,0 +1,34 @@
+# dispatch-db (PostgreSQL 16) — DBA chạy lúc 08:20 ngày 07/12. Số liệu thật từ lab tái hiện (tỉ lệ 1/40 so với prod).
+
+-- Top câu theo tổng thời gian
+SELECT calls, round(total_exec_time::numeric, 0) AS total_ms, round(mean_exec_time::numeric, 2) AS mean_ms, shared_blks_hit + shared_blks_read AS blks, rows, left(query, 70) AS query FROM pg_stat_statements WHERE query LIKE '%FROM shipment%' ORDER BY total_exec_time DESC LIMIT 3;
+ calls | total_ms | mean_ms | blks | rows | query
+---------------------------------------------------
+ 53 | 16532 | 311.93 | 11861241 | 2650 | SELECT id, carrier_id, created_at FROM shipment WHERE status = $1 ORDE
+ 1 | 359 | 358.75 | 223933 | 0 | EXPLAIN (ANALYZE, BUFFERS) SELECT id, carrier_id, created_at FROM ship
+
+-- Planner nghĩ gì về cột status
+SELECT attname, most_common_vals, most_common_freqs FROM pg_stats WHERE tablename = 'shipment' AND attname = 'status';
+ attname | most_common_vals | most_common_freqs
+-------------------------------------------------
+ status | {DELIVERED,PENDING} | {0.60216665,0.39783335}
+
+-- Thực tế
+SELECT status, count(*) FROM shipment GROUP BY status ORDER BY status;
+ status | count
+-----------------
+ DELIVERED | 999500
+ PENDING | 500
+
+-- Lần ANALYZE gần nhất & số thay đổi từ đó
+SELECT relname, n_live_tup, n_mod_since_analyze, last_analyze IS NOT NULL AS analyzed_manually_once, last_autoanalyze, last_autovacuum FROM pg_stat_user_tables WHERE relname = 'shipment';
+ relname | n_live_tup | n_mod_since_analyze | analyzed_manually_once | last_autoanalyze | last_autovacuum
+-----------------------------------------------------------------------------------------------------------
+ shipment | 1000000 | 399500 | t | null | null
+
+-- Tùy chọn của bảng
+SELECT relname, reloptions FROM pg_class WHERE relname = 'shipment';
+ relname | reloptions
+-----------------------
+ shipment | {autovacuum_enabled=false}
+
