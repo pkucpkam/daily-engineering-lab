@@ -34,7 +34,7 @@
 | **Năm 2 · Q3** | 16 | 0 | 0 | 0 | 16 | 0.0% | Chờ soạn (`CD-10`, `CTR-07..11,13..18`, `CICD-11`, `INC-16..18`) |
 | **Năm 2 · Q4** | 15 | 0 | 0 | 0 | 15 | 0.0% | Chờ soạn (`AI-08`, `CTR-12`, `CICD-06`, `OBS-01..12`) |
 | **Năm 3 · Q1** | 3 | 0 | 0 | 0 | 3 | 0.0% | Chờ soạn (`SEC-06`, `AI-09`, `CTR-19`) |
-| **Tổng cộng** | **234** | **70** | **0** | **0** | **164** | **29.9%** | — |
+| **Tổng cộng** | **234** | **84** | **0** | **0** | **150** | **35.9%** | — |
 
 #### Theo chủ đề (Domain)
 
@@ -46,7 +46,7 @@
 | **JVM** | [Java hiện đại & JVM Internals](01-software-engineering/java-jvm/README.md) | 10 | 10 | 0 | 0 | 0 |
 | **CQ** | [Code Quality, Refactoring & Testing](01-software-engineering/code-quality/README.md) | 8 | 8 | 0 | 0 | 0 |
 | **CONC** | [Concurrency](01-software-engineering/concurrency/README.md) | 10 | 10 | 0 | 0 | 0 |
-| **DB** | [Database Internals (PostgreSQL)](01-software-engineering/database/README.md) | 15 | 10 | 0 | 0 | 5 |
+| **DB** | [Database Internals (PostgreSQL)](01-software-engineering/database/README.md) | 15 | 15 | 0 | 0 | 0 |
 | **PERF** | [Performance Optimization](01-software-engineering/performance/README.md) | 6 | 0 | 0 | 0 | 6 |
 | **ARCH** | [Backend Architecture](01-software-engineering/backend-architecture/README.md) | 11 | 0 | 0 | 0 | 11 |
 | **DIST** | [Distributed Systems](01-software-engineering/distributed-systems/README.md) | 14 | 0 | 0 | 0 | 14 |
@@ -54,14 +54,14 @@
 | **AI** | [AI Engineering](01-software-engineering/ai-engineering/README.md) | 9 | 1 | 0 | 0 | 8 |
 | **SD** | [System Design](01-software-engineering/system-design/README.md) | 7 | 0 | 0 | 0 | 7 |
 | **PAT** | [Patterns](01-software-engineering/patterns/README.md) | 20 | 0 | 0 | 0 | 20 |
-| **CD** | [Concept Decisions](01-software-engineering/concept-decisions/README.md) | 11 | 0 | 0 | 0 | 11 |
+| **CD** | [Concept Decisions](01-software-engineering/concept-decisions/README.md) | 11 | 3 | 0 | 0 | 8 |
 | **LNX** | [Linux & Networking](02-devops-and-cloud/linux-networking/README.md) | 15 | 15 | 0 | 0 | 0 |
 | **CTR** | [Containers & Kubernetes](02-devops-and-cloud/containers-k8s/README.md) | 19 | 0 | 0 | 0 | 19 |
 | **AWS** | [AWS Cloud cơ bản](02-devops-and-cloud/aws-cloud/README.md) | 9 | 0 | 0 | 0 | 9 |
 | **IAC** | [Infrastructure as Code](02-devops-and-cloud/iac-terraform/README.md) | 9 | 0 | 0 | 0 | 9 |
 | **CICD** | [CI/CD & Delivery](02-devops-and-cloud/ci-cd-pipelines/README.md) | 11 | 0 | 0 | 0 | 11 |
 | **OBS** | [Observability & SRE](02-devops-and-cloud/observability-sre/README.md) | 12 | 0 | 0 | 0 | 12 |
-| **INC** | [Incident Labs](03-production-troubleshooting/incident-labs/README.md) | 18 | 2 | 0 | 0 | 16 |
+| **INC** | [Incident Labs](03-production-troubleshooting/incident-labs/README.md) | 18 | 8 | 0 | 0 | 10 |
 | **Tổng** | **22 chủ đề** | **234** | **70** | **0** | **0** | **164** |
 
 ## 1. Thứ tự học theo giai đoạn
