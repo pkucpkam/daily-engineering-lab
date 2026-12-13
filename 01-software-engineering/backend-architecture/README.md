@@ -13,9 +13,9 @@ Loại: **Bài học** · Template: [lesson-template.md](../../docs/templates/le
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| ARCH-01 | [Spring Boot auto-configuration](01-spring-boot-autoconfiguration/README.md) | Năm 1 · Q3 | 🔲 |
-| ARCH-02 | [Bean lifecycle & proxies (JDK vs CGLIB)](02-bean-lifecycle-proxies/README.md) | Năm 1 · Q3 | 🔲 |
-| ARCH-03 | [@Transactional: proxy & cạm bẫy](03-transactional-pitfalls/README.md) | Năm 1 · Q3 | 🔲 |
+| ARCH-01 | [Spring Boot auto-configuration](01-spring-boot-autoconfiguration/README.md) | Năm 1 · Q3 | ✍️ |
+| ARCH-02 | [Bean lifecycle & proxies (JDK vs CGLIB)](02-bean-lifecycle-proxies/README.md) | Năm 1 · Q3 | ✍️ |
+| ARCH-03 | [@Transactional: proxy & cạm bẫy](03-transactional-pitfalls/README.md) | Năm 1 · Q3 | ✍️ |
 | ARCH-04 | [REST API design](04-rest-api-design/README.md) | Năm 1 · Q3 | 🔲 |
 | ARCH-05 | [Error model, validation & versioning](05-error-model-versioning/README.md) | Năm 1 · Q3 | 🔲 |
 | ARCH-06 | [Redis & caching strategies](06-redis-caching-strategies/README.md) | Năm 1 · Q3 | 🔲 |
