@@ -16,9 +16,9 @@
 | Incident lab | 18 |
 | **Tổng** | **234** |
 
-### Tiến độ tổng hợp (cập nhật 2026-11-28)
+### Tiến độ tổng hợp (cập nhật 2026-12-13)
 
-> **Tổng tiến độ:** `84 / 234` (**35.9%**) đã soạn giáo trình (`✍️ draft`) · `0` đang học (`👀 review`) · `0` hoàn thành explain-back (`✅ done`) · `150` chưa soạn (`🔲 todo`).
+> **Tổng tiến độ:** `90 / 234` (**38.5%**) đã soạn giáo trình (`✍️ draft`) · `0` đang học (`👀 review`) · `0` hoàn thành explain-back (`✅ done`) · `144` chưa soạn (`🔲 todo`).
 
 #### Theo giai đoạn
 
@@ -26,7 +26,7 @@
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
 | **Quý 0 · Bridge** | 9 | 9 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`GIT-01..04`, `READ-01..03`, `JVM-01..02`) |
 | **Năm 1 · Q1** | 41 | 41 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`JVM-03..10`, `CQ-01..08`, `AI-01`, `LNX-01..15`, `DSA-01..07`, `INC-07..08`) |
-| **Năm 1 · Q2** | 40 | 34 | 0 | 0 | 6 | 85.0% | Đang soạn (đủ `CONC-01..10`, `DB-01..15`, `CD-01..03`, `INC-01..06`; chờ `PERF-01..06`) |
+| **Năm 1 · Q2** | 40 | 40 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`CONC-01..10`, `DB-01..15`, `PERF-01..06`, `CD-01..03`, `INC-01..06`) |
 | **Năm 1 · Q3** | 46 | 0 | 0 | 0 | 46 | 0.0% | Chờ soạn (`ARCH`, `PAT`, `CD-07..08`, `CTR-01..06`, `CICD-01..02`, `INC-09..13`) |
 | **Năm 1 · Q4** | 42 | 0 | 0 | 0 | 42 | 0.0% | Chờ soạn (`DIST`, `SEC`, `AI-02..04`, `SD-01..07`, `CD-04..06`, `AWS-01..08`, `INC-14..15`) |
 | **Năm 2 · Q1** | 13 | 0 | 0 | 0 | 13 | 0.0% | Chờ soạn (`AI-05..06`, `CD-09`, `AWS-09`, `IAC-01..09`) |
@@ -34,7 +34,7 @@
 | **Năm 2 · Q3** | 16 | 0 | 0 | 0 | 16 | 0.0% | Chờ soạn (`CD-10`, `CTR-07..11,13..18`, `CICD-11`, `INC-16..18`) |
 | **Năm 2 · Q4** | 15 | 0 | 0 | 0 | 15 | 0.0% | Chờ soạn (`AI-08`, `CTR-12`, `CICD-06`, `OBS-01..12`) |
 | **Năm 3 · Q1** | 3 | 0 | 0 | 0 | 3 | 0.0% | Chờ soạn (`SEC-06`, `AI-09`, `CTR-19`) |
-| **Tổng cộng** | **234** | **84** | **0** | **0** | **150** | **35.9%** | — |
+| **Tổng cộng** | **234** | **90** | **0** | **0** | **144** | **38.5%** | — |
 
 #### Theo chủ đề (Domain)
 
@@ -47,7 +47,7 @@
 | **CQ** | [Code Quality, Refactoring & Testing](01-software-engineering/code-quality/README.md) | 8 | 8 | 0 | 0 | 0 |
 | **CONC** | [Concurrency](01-software-engineering/concurrency/README.md) | 10 | 10 | 0 | 0 | 0 |
 | **DB** | [Database Internals (PostgreSQL)](01-software-engineering/database/README.md) | 15 | 15 | 0 | 0 | 0 |
-| **PERF** | [Performance Optimization](01-software-engineering/performance/README.md) | 6 | 0 | 0 | 0 | 6 |
+| **PERF** | [Performance Optimization](01-software-engineering/performance/README.md) | 6 | 6 | 0 | 0 | 0 |
 | **ARCH** | [Backend Architecture](01-software-engineering/backend-architecture/README.md) | 11 | 0 | 0 | 0 | 11 |
 | **DIST** | [Distributed Systems](01-software-engineering/distributed-systems/README.md) | 14 | 0 | 0 | 0 | 14 |
 | **SEC** | [Application Security](01-software-engineering/security/README.md) | 6 | 0 | 0 | 0 | 6 |
@@ -62,7 +62,7 @@
 | **CICD** | [CI/CD & Delivery](02-devops-and-cloud/ci-cd-pipelines/README.md) | 11 | 0 | 0 | 0 | 11 |
 | **OBS** | [Observability & SRE](02-devops-and-cloud/observability-sre/README.md) | 12 | 0 | 0 | 0 | 12 |
 | **INC** | [Incident Labs](03-production-troubleshooting/incident-labs/README.md) | 18 | 8 | 0 | 0 | 10 |
-| **Tổng** | **22 chủ đề** | **234** | **70** | **0** | **0** | **164** |
+| **Tổng** | **22 chủ đề** | **234** | **90** | **0** | **0** | **144** |
 
 ## 1. Thứ tự học theo giai đoạn
 
@@ -157,12 +157,12 @@
 | DB-13 | [Advisory locks & lock contention](01-software-engineering/database/13-advisory-locks-contention/README.md) | Bài học | ✍️ |
 | DB-14 | [Connection pool: HikariCP sizing & exhaustion](01-software-engineering/database/14-connection-pool-sizing/README.md) | Bài học | ✍️ |
 | DB-15 | [Timeout chain: client → app → pool → DB](01-software-engineering/database/15-timeout-chain/README.md) | Bài học | ✍️ |
-| PERF-01 | [Phương pháp: đo trước, tối ưu sau](01-software-engineering/performance/01-measure-first/README.md) | Bài học | 🔲 |
-| PERF-02 | [Latency percentiles & coordinated omission](01-software-engineering/performance/02-latency-percentiles/README.md) | Bài học | 🔲 |
-| PERF-03 | [Little's Law & queueing theory cơ bản](01-software-engineering/performance/03-littles-law-queueing/README.md) | Bài học | 🔲 |
-| PERF-04 | [Micro-benchmark với JMH](01-software-engineering/performance/04-jmh-microbenchmark/README.md) | Bài học | 🔲 |
-| PERF-05 | [Load testing với k6 / Gatling](01-software-engineering/performance/05-load-testing/README.md) | Bài học | 🔲 |
-| PERF-06 | [Profiling: async-profiler & flame graph](01-software-engineering/performance/06-profiling-flame-graph/README.md) | Bài học | 🔲 |
+| PERF-01 | [Phương pháp: đo trước, tối ưu sau](01-software-engineering/performance/01-measure-first/README.md) | Bài học | ✍️ |
+| PERF-02 | [Latency percentiles & coordinated omission](01-software-engineering/performance/02-latency-percentiles/README.md) | Bài học | ✍️ |
+| PERF-03 | [Little's Law & queueing theory cơ bản](01-software-engineering/performance/03-littles-law-queueing/README.md) | Bài học | ✍️ |
+| PERF-04 | [Micro-benchmark với JMH](01-software-engineering/performance/04-jmh-microbenchmark/README.md) | Bài học | ✍️ |
+| PERF-05 | [Load testing với k6 / Gatling](01-software-engineering/performance/05-load-testing/README.md) | Bài học | ✍️ |
+| PERF-06 | [Profiling: async-profiler & flame graph](01-software-engineering/performance/06-profiling-flame-graph/README.md) | Bài học | ✍️ |
 | CD-01 | [Chọn Isolation Level: READ COMMITTED vs REPEATABLE READ vs SERIALIZABLE](01-software-engineering/concept-decisions/isolation-level-choice.md) | Concept decision | ✍️ |
 | CD-02 | [Pool sizing: nhỏ vs lớn](01-software-engineering/concept-decisions/connection-pool-sizing.md) | Concept decision | ✍️ |
 | CD-03 | [Virtual Threads vs Platform Thread Pool](01-software-engineering/concept-decisions/virtual-vs-platform-threads.md) | Concept decision | ✍️ |
@@ -450,12 +450,12 @@
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| PERF-01 | [Phương pháp: đo trước, tối ưu sau](01-software-engineering/performance/01-measure-first/README.md) | Năm 1 · Q2 | 🔲 |
-| PERF-02 | [Latency percentiles & coordinated omission](01-software-engineering/performance/02-latency-percentiles/README.md) | Năm 1 · Q2 | 🔲 |
-| PERF-03 | [Little's Law & queueing theory cơ bản](01-software-engineering/performance/03-littles-law-queueing/README.md) | Năm 1 · Q2 | 🔲 |
-| PERF-04 | [Micro-benchmark với JMH](01-software-engineering/performance/04-jmh-microbenchmark/README.md) | Năm 1 · Q2 | 🔲 |
-| PERF-05 | [Load testing với k6 / Gatling](01-software-engineering/performance/05-load-testing/README.md) | Năm 1 · Q2 | 🔲 |
-| PERF-06 | [Profiling: async-profiler & flame graph](01-software-engineering/performance/06-profiling-flame-graph/README.md) | Năm 1 · Q2 | 🔲 |
+| PERF-01 | [Phương pháp: đo trước, tối ưu sau](01-software-engineering/performance/01-measure-first/README.md) | Năm 1 · Q2 | ✍️ |
+| PERF-02 | [Latency percentiles & coordinated omission](01-software-engineering/performance/02-latency-percentiles/README.md) | Năm 1 · Q2 | ✍️ |
+| PERF-03 | [Little's Law & queueing theory cơ bản](01-software-engineering/performance/03-littles-law-queueing/README.md) | Năm 1 · Q2 | ✍️ |
+| PERF-04 | [Micro-benchmark với JMH](01-software-engineering/performance/04-jmh-microbenchmark/README.md) | Năm 1 · Q2 | ✍️ |
+| PERF-05 | [Load testing với k6 / Gatling](01-software-engineering/performance/05-load-testing/README.md) | Năm 1 · Q2 | ✍️ |
+| PERF-06 | [Profiling: async-profiler & flame graph](01-software-engineering/performance/06-profiling-flame-graph/README.md) | Năm 1 · Q2 | ✍️ |
 
 ### ARCH — Backend Architecture (Spring Boot & API) · [`01-software-engineering/backend-architecture/`](01-software-engineering/backend-architecture/README.md)
 
