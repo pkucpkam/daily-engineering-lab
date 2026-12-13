@@ -18,7 +18,7 @@
 
 ### Tiến độ tổng hợp (cập nhật 2026-12-13)
 
-> **Tổng tiến độ:** `93 / 234` (**39.7%**) đã soạn giáo trình (`✍️ draft`) · `0` đang học (`👀 review`) · `0` hoàn thành explain-back (`✅ done`) · `141` chưa soạn (`🔲 todo`).
+> **Tổng tiến độ:** `94 / 234` (**40.2%**) đã soạn giáo trình (`✍️ draft`) · `0` đang học (`👀 review`) · `0` hoàn thành explain-back (`✅ done`) · `140` chưa soạn (`🔲 todo`).
 
 #### Theo giai đoạn
 
@@ -27,14 +27,14 @@
 | **Quý 0 · Bridge** | 9 | 9 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`GIT-01..04`, `READ-01..03`, `JVM-01..02`) |
 | **Năm 1 · Q1** | 41 | 41 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`JVM-03..10`, `CQ-01..08`, `AI-01`, `LNX-01..15`, `DSA-01..07`, `INC-07..08`) |
 | **Năm 1 · Q2** | 40 | 40 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`CONC-01..10`, `DB-01..15`, `PERF-01..06`, `CD-01..03`, `INC-01..06`) |
-| **Năm 1 · Q3** | 46 | 3 | 0 | 0 | 43 | 6.5% | Đang soạn (đủ `ARCH-01..03`; chờ `ARCH-04..11`, `PAT`, `CD-07..08`, `CTR-01..06`, `CICD-01..02`, `INC-09..13`) |
+| **Năm 1 · Q3** | 46 | 4 | 0 | 0 | 42 | 8.7% | Đang soạn (đủ `ARCH-01..04`; chờ `ARCH-05..11`, `PAT`, `CD-07..08`, `CTR-01..06`, `CICD-01..02`, `INC-09..13`) |
 | **Năm 1 · Q4** | 42 | 0 | 0 | 0 | 42 | 0.0% | Chờ soạn (`DIST`, `SEC`, `AI-02..04`, `SD-01..07`, `CD-04..06`, `AWS-01..08`, `INC-14..15`) |
 | **Năm 2 · Q1** | 13 | 0 | 0 | 0 | 13 | 0.0% | Chờ soạn (`AI-05..06`, `CD-09`, `AWS-09`, `IAC-01..09`) |
 | **Năm 2 · Q2** | 9 | 0 | 0 | 0 | 9 | 0.0% | Chờ soạn (`AI-07`, `CD-11`, `CICD-03..05`, `CICD-07..10`) |
 | **Năm 2 · Q3** | 16 | 0 | 0 | 0 | 16 | 0.0% | Chờ soạn (`CD-10`, `CTR-07..11,13..18`, `CICD-11`, `INC-16..18`) |
 | **Năm 2 · Q4** | 15 | 0 | 0 | 0 | 15 | 0.0% | Chờ soạn (`AI-08`, `CTR-12`, `CICD-06`, `OBS-01..12`) |
 | **Năm 3 · Q1** | 3 | 0 | 0 | 0 | 3 | 0.0% | Chờ soạn (`SEC-06`, `AI-09`, `CTR-19`) |
-| **Tổng cộng** | **234** | **93** | **0** | **0** | **141** | **39.7%** | — |
+| **Tổng cộng** | **234** | **94** | **0** | **0** | **140** | **40.2%** | — |
 
 #### Theo chủ đề (Domain)
 
@@ -48,7 +48,7 @@
 | **CONC** | [Concurrency](01-software-engineering/concurrency/README.md) | 10 | 10 | 0 | 0 | 0 |
 | **DB** | [Database Internals (PostgreSQL)](01-software-engineering/database/README.md) | 15 | 15 | 0 | 0 | 0 |
 | **PERF** | [Performance Optimization](01-software-engineering/performance/README.md) | 6 | 6 | 0 | 0 | 0 |
-| **ARCH** | [Backend Architecture](01-software-engineering/backend-architecture/README.md) | 11 | 3 | 0 | 0 | 8 |
+| **ARCH** | [Backend Architecture](01-software-engineering/backend-architecture/README.md) | 11 | 4 | 0 | 0 | 7 |
 | **DIST** | [Distributed Systems](01-software-engineering/distributed-systems/README.md) | 14 | 0 | 0 | 0 | 14 |
 | **SEC** | [Application Security](01-software-engineering/security/README.md) | 6 | 0 | 0 | 0 | 6 |
 | **AI** | [AI Engineering](01-software-engineering/ai-engineering/README.md) | 9 | 1 | 0 | 0 | 8 |
@@ -62,7 +62,7 @@
 | **CICD** | [CI/CD & Delivery](02-devops-and-cloud/ci-cd-pipelines/README.md) | 11 | 0 | 0 | 0 | 11 |
 | **OBS** | [Observability & SRE](02-devops-and-cloud/observability-sre/README.md) | 12 | 0 | 0 | 0 | 12 |
 | **INC** | [Incident Labs](03-production-troubleshooting/incident-labs/README.md) | 18 | 8 | 0 | 0 | 10 |
-| **Tổng** | **22 chủ đề** | **234** | **93** | **0** | **0** | **141** |
+| **Tổng** | **22 chủ đề** | **234** | **94** | **0** | **0** | **140** |
 
 ## 1. Thứ tự học theo giai đoạn
 
@@ -180,7 +180,7 @@
 | ARCH-01 | [Spring Boot auto-configuration](01-software-engineering/backend-architecture/01-spring-boot-autoconfiguration/README.md) | Bài học | ✍️ |
 | ARCH-02 | [Bean lifecycle & proxies (JDK vs CGLIB)](01-software-engineering/backend-architecture/02-bean-lifecycle-proxies/README.md) | Bài học | ✍️ |
 | ARCH-03 | [@Transactional: proxy & cạm bẫy](01-software-engineering/backend-architecture/03-transactional-pitfalls/README.md) | Bài học | ✍️ |
-| ARCH-04 | [REST API design](01-software-engineering/backend-architecture/04-rest-api-design/README.md) | Bài học | 🔲 |
+| ARCH-04 | [REST API design](01-software-engineering/backend-architecture/04-rest-api-design/README.md) | Bài học | ✍️ |
 | ARCH-05 | [Error model, validation & versioning](01-software-engineering/backend-architecture/05-error-model-versioning/README.md) | Bài học | 🔲 |
 | ARCH-06 | [Redis & caching strategies](01-software-engineering/backend-architecture/06-redis-caching-strategies/README.md) | Bài học | 🔲 |
 | ARCH-07 | [Cache stampede, hot key, penetration, avalanche](01-software-engineering/backend-architecture/07-cache-stampede-hot-key/README.md) | Bài học | 🔲 |
@@ -464,7 +464,7 @@
 | ARCH-01 | [Spring Boot auto-configuration](01-software-engineering/backend-architecture/01-spring-boot-autoconfiguration/README.md) | Năm 1 · Q3 | ✍️ |
 | ARCH-02 | [Bean lifecycle & proxies (JDK vs CGLIB)](01-software-engineering/backend-architecture/02-bean-lifecycle-proxies/README.md) | Năm 1 · Q3 | ✍️ |
 | ARCH-03 | [@Transactional: proxy & cạm bẫy](01-software-engineering/backend-architecture/03-transactional-pitfalls/README.md) | Năm 1 · Q3 | ✍️ |
-| ARCH-04 | [REST API design](01-software-engineering/backend-architecture/04-rest-api-design/README.md) | Năm 1 · Q3 | 🔲 |
+| ARCH-04 | [REST API design](01-software-engineering/backend-architecture/04-rest-api-design/README.md) | Năm 1 · Q3 | ✍️ |
 | ARCH-05 | [Error model, validation & versioning](01-software-engineering/backend-architecture/05-error-model-versioning/README.md) | Năm 1 · Q3 | 🔲 |
 | ARCH-06 | [Redis & caching strategies](01-software-engineering/backend-architecture/06-redis-caching-strategies/README.md) | Năm 1 · Q3 | 🔲 |
 | ARCH-07 | [Cache stampede, hot key, penetration, avalanche](01-software-engineering/backend-architecture/07-cache-stampede-hot-key/README.md) | Năm 1 · Q3 | 🔲 |
