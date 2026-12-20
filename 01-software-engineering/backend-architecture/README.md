@@ -17,7 +17,7 @@ Loại: **Bài học** · Template: [lesson-template.md](../../docs/templates/le
 | ARCH-02 | [Bean lifecycle & proxies (JDK vs CGLIB)](02-bean-lifecycle-proxies/README.md) | Năm 1 · Q3 | ✍️ |
 | ARCH-03 | [@Transactional: proxy & cạm bẫy](03-transactional-pitfalls/README.md) | Năm 1 · Q3 | ✍️ |
 | ARCH-04 | [REST API design](04-rest-api-design/README.md) | Năm 1 · Q3 | ✍️ |
-| ARCH-05 | [Error model, validation & versioning](05-error-model-versioning/README.md) | Năm 1 · Q3 | 🔲 |
+| ARCH-05 | [Error model, validation & versioning](05-error-model-versioning/README.md) | Năm 1 · Q3 | ✍️ |
 | ARCH-06 | [Redis & caching strategies](06-redis-caching-strategies/README.md) | Năm 1 · Q3 | 🔲 |
 | ARCH-07 | [Cache stampede, hot key, penetration, avalanche](07-cache-stampede-hot-key/README.md) | Năm 1 · Q3 | 🔲 |
 | ARCH-08 | [Timeout, Retry, Backoff & Jitter](08-timeout-retry-backoff/README.md) | Năm 1 · Q3 | 🔲 |
