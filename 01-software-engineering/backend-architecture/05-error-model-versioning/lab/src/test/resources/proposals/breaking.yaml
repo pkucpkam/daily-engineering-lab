@@ -1,0 +1,178 @@
+# Đề xuất "v2.1" — mỗi thay đổi đánh số (1)…(6) trông vô hại nhưng làm vỡ client đã tích hợp.
+# Detector phải bắt được tất cả.
+openapi: 3.0.3
+info:
+  title: Orders API
+  version: "2.0"
+paths:
+  # (5) GET /v1/orders/{id} bị xóa TRƯỚC ngày Sunset
+  /v1/orders:
+    post:
+      deprecated: true
+      summary: Tạo đơn (v1)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/CreateOrderRequest" }
+      responses:
+        "201":
+          description: Đã tạo
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/OrderV1" }
+        "400": { $ref: "#/components/responses/Problem" }
+        "422": { $ref: "#/components/responses/Problem" }
+  /v2/orders/{id}:
+    get:
+      summary: Lấy đơn
+      parameters:
+        - $ref: "#/components/parameters/OrderId"
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/OrderV2" }
+        "404": { $ref: "#/components/responses/Problem" }
+  /v2/orders:
+    get:
+      summary: Danh sách đơn
+      parameters:
+        - name: limit
+          in: query
+          required: false
+          schema: { type: integer, format: int32, minimum: 1, maximum: 50, default: 20 }    # (4) siết limit 100 → 50
+        - name: cursor
+          in: query
+          required: false
+          schema: { type: string }
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/OrderPage" }
+        "400": { $ref: "#/components/responses/Problem" }
+    post:
+      summary: Tạo đơn
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/CreateOrderRequest" }
+      responses:
+        "201":
+          description: Đã tạo
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/OrderV2" }
+        "400": { $ref: "#/components/responses/Problem" }
+        "422": { $ref: "#/components/responses/Problem" }
+        "503": { $ref: "#/components/responses/Problem" }
+  /orders/{id}:
+    get:
+      summary: Lấy đơn, phiên bản chọn bằng header API-Version
+      parameters:
+        - $ref: "#/components/parameters/OrderId"
+        - name: API-Version
+          in: header
+          required: false
+          schema: { type: string, default: "1" }
+      responses:
+        "200":
+          description: OrderV1 hoặc OrderV2 tùy API-Version
+          content:
+            application/json:
+              schema: { type: object }
+        "400": { $ref: "#/components/responses/Problem" }
+        "404": { $ref: "#/components/responses/Problem" }
+
+components:
+  parameters:
+    OrderId:
+      name: id
+      in: path
+      required: true
+      schema: { type: string }
+  responses:
+    Problem:
+      description: Lỗi theo RFC 9457
+      content:
+        application/problem+json:
+          schema: { $ref: "#/components/schemas/Problem" }
+  schemas:
+    OrderStatus:
+      type: string
+      enum: [PLACED, PAID, ON_HOLD, SHIPPED, CANCELLED]    # (6) thêm giá trị enum ở response
+    Money:
+      type: object
+      required: [amount, currency]
+      properties:
+        amount: { type: integer, format: int64, description: "đơn vị nhỏ nhất của tiền tệ" }
+        currency: { type: string, description: "ISO 4217" }
+    OrderLine:
+      type: object
+      required: [sku, quantity]
+      properties:
+        sku: { type: string, minLength: 1 }
+        quantity: { type: integer, format: int32, minimum: 1, maximum: 100 }
+    CreateOrderRequest:
+      type: object
+      required: [customerId, lines, channel]
+      properties:
+        customerId: { type: string, minLength: 1, maxLength: 40 }
+        lines:
+          type: array
+          minItems: 1
+          maxItems: 50
+          items: { $ref: "#/components/schemas/OrderLine" }
+        couponCode: { type: string, pattern: "[A-Z0-9]{4,12}" }
+        channel: { type: string, enum: [WEB, APP] }    # (3) thêm trường BẮT BUỘC
+    OrderV1:
+      type: object
+      required: [id, customerId, amount, status]
+      properties:
+        id: { type: string }
+        customerId: { type: string }
+        amount: { $ref: "#/components/schemas/Money" }    # (1) đổi kiểu tại chỗ thay vì ra v2
+        status: { $ref: "#/components/schemas/OrderStatus" }
+    OrderV2:
+      type: object
+      required: [id, customerId, total, lines, state]
+      properties:
+        id: { type: string }
+        customerId: { type: string }
+        total: { $ref: "#/components/schemas/Money" }
+        lines:
+          type: array
+          items: { $ref: "#/components/schemas/OrderLine" }
+        state: { $ref: "#/components/schemas/OrderStatus" }    # (2) đổi tên status → state
+    OrderPage:
+      type: object
+      required: [items]
+      properties:
+        items:
+          type: array
+          items: { $ref: "#/components/schemas/OrderV2" }
+        nextCursor: { type: string, nullable: true }
+    Problem:
+      type: object
+      required: [type, title, status]
+      properties:
+        type: { type: string, format: uri }
+        title: { type: string }
+        status: { type: integer }
+        detail: { type: string }
+        instance: { type: string, format: uri-reference }
+        traceId: { type: string }
+        errors:
+          type: array
+          items:
+            type: object
+            required: [code, detail]
+            properties:
+              pointer: { type: string, description: "JSON Pointer dạng fragment, vd. #/lines/0/quantity" }
+              parameter: { type: string }
+              code: { type: string, description: "tên constraint — ổn định, client dựa vào đây" }
+              detail: { type: string }
