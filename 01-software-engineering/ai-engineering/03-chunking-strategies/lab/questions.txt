@@ -1,0 +1,20 @@
+Vì sao thêm một node cache mới lại làm database sập? | 01-software-engineering/distributed-systems/05-partitioning-consistent-hashing/README.md
+khách bấm lưu xong tải lại vẫn thấy dữ liệu cũ | 01-software-engineering/distributed-systems/04-replication-lag/README.md
+consumer bị đuổi khỏi group dù heartbeat vẫn đều | 01-software-engineering/distributed-systems/09-kafka-consumer-groups/README.md
+max.poll.interval.ms | 01-software-engineering/distributed-systems/09-kafka-consumer-groups/README.md
+min.insync.replicas nên đặt bao nhiêu | 01-software-engineering/distributed-systems/08-kafka-architecture/README.md
+ghi database rồi gửi Kafka thì mất sự kiện khi nào | 01-software-engineering/distributed-systems/11-outbox-pattern/README.md
+bước bù thất bại thì làm gì | 01-software-engineering/distributed-systems/12-saga-pattern/README.md
+GC pause làm mất khóa Redis | 01-software-engineering/distributed-systems/14-distributed-lock-fencing/README.md
+đồng hồ hai máy lệch nhau thì bản ghi nào mới hơn | 01-software-engineering/distributed-systems/07-time-clocks-ordering/README.md
+vì sao cụm etcd nên có số node lẻ | 01-software-engineering/distributed-systems/06-raft-consensus/README.md
+đổi id trên URL xem được hóa đơn của người khác | 01-software-engineering/security/01-owasp-top10-backend/README.md
+alg none | 01-software-engineering/security/03-jwt-pitfalls/README.md
+lỡ đẩy mật khẩu lên GitHub | 01-software-engineering/security/05-secret-handling/README.md
+ORDER BY động có bị SQL injection không | 01-software-engineering/security/04-injection-xss-csrf/README.md
+PKCE dùng để chống gì | 01-software-engineering/security/02-authn-authz-oauth2-oidc/README.md
+container bị OOMKilled dù heap còn trống | 02-devops-and-cloud/containers-k8s/04-jvm-in-containers/README.md
+làm sao cho image Docker nhỏ và build nhanh | 02-devops-and-cloud/containers-k8s/03-dockerfile-best-practices/README.md
+hai container không gọi được nhau bằng localhost | 02-devops-and-cloud/containers-k8s/05-docker-networking/README.md
+retry làm hệ thống chết nhanh hơn | 01-software-engineering/backend-architecture/08-timeout-retry-backoff/README.md
+nhiều request cùng lúc khi cache hết hạn | 01-software-engineering/backend-architecture/07-cache-stampede-hot-key/README.md
