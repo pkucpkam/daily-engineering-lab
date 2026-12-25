@@ -18,12 +18,12 @@ Loại: **Bài học** · Template: [lesson-template.md](../../docs/templates/le
 | ARCH-03 | [@Transactional: proxy & cạm bẫy](03-transactional-pitfalls/README.md) | Năm 1 · Q3 | ✍️ |
 | ARCH-04 | [REST API design](04-rest-api-design/README.md) | Năm 1 · Q3 | ✍️ |
 | ARCH-05 | [Error model, validation & versioning](05-error-model-versioning/README.md) | Năm 1 · Q3 | ✍️ |
-| ARCH-06 | [Redis & caching strategies](06-redis-caching-strategies/README.md) | Năm 1 · Q3 | 🔲 |
-| ARCH-07 | [Cache stampede, hot key, penetration, avalanche](07-cache-stampede-hot-key/README.md) | Năm 1 · Q3 | 🔲 |
-| ARCH-08 | [Timeout, Retry, Backoff & Jitter](08-timeout-retry-backoff/README.md) | Năm 1 · Q3 | 🔲 |
-| ARCH-09 | [Circuit Breaker, Bulkhead, Rate limiter (Resilience4j)](09-circuit-breaker-bulkhead/README.md) | Năm 1 · Q3 | 🔲 |
-| ARCH-10 | [Layered, Hexagonal, Clean Architecture](10-layered-hexagonal-clean/README.md) | Năm 1 · Q3 | 🔲 |
-| ARCH-11 | [Modular monolith vs Microservices](11-modular-monolith-vs-microservices/README.md) | Năm 1 · Q3 | 🔲 |
+| ARCH-06 | [Redis & caching strategies](06-redis-caching-strategies/README.md) | Năm 1 · Q3 | ✍️ |
+| ARCH-07 | [Cache stampede, hot key, penetration, avalanche](07-cache-stampede-hot-key/README.md) | Năm 1 · Q3 | ✍️ |
+| ARCH-08 | [Timeout, Retry, Backoff & Jitter](08-timeout-retry-backoff/README.md) | Năm 1 · Q3 | ✍️ |
+| ARCH-09 | [Circuit Breaker, Bulkhead, Rate limiter (Resilience4j)](09-circuit-breaker-bulkhead/README.md) | Năm 1 · Q3 | ✍️ |
+| ARCH-10 | [Layered, Hexagonal, Clean Architecture](10-layered-hexagonal-clean/README.md) | Năm 1 · Q3 | ✍️ |
+| ARCH-11 | [Modular monolith vs Microservices](11-modular-monolith-vs-microservices/README.md) | Năm 1 · Q3 | ✍️ |
 
 **Tài liệu gốc của chủ đề:** Spring Framework Reference · Release It! · Microsoft REST API Guidelines · Resilience4j docs
 
