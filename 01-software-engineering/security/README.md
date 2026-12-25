@@ -13,12 +13,12 @@ Loại: **Bài học** · Template: [lesson-template.md](../../docs/templates/le
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| SEC-01 | [OWASP Top 10 cho backend](01-owasp-top10-backend/README.md) | Năm 1 · Q4 | 🔲 |
-| SEC-02 | [AuthN/AuthZ: OAuth2 & OIDC](02-authn-authz-oauth2-oidc/README.md) | Năm 1 · Q4 | 🔲 |
-| SEC-03 | [JWT pitfalls](03-jwt-pitfalls/README.md) | Năm 1 · Q4 | 🔲 |
-| SEC-04 | [Injection, XSS, CSRF](04-injection-xss-csrf/README.md) | Năm 1 · Q4 | 🔲 |
-| SEC-05 | [Quản lý secret & cấu hình an toàn](05-secret-handling/README.md) | Năm 1 · Q4 | 🔲 |
-| SEC-06 | [Threat modeling (STRIDE)](06-threat-modeling/README.md) | Năm 3 · Q1 | 🔲 |
+| SEC-01 | [OWASP Top 10 cho backend](01-owasp-top10-backend/README.md) | Năm 1 · Q4 | ✍️ |
+| SEC-02 | [AuthN/AuthZ: OAuth2 & OIDC](02-authn-authz-oauth2-oidc/README.md) | Năm 1 · Q4 | ✍️ |
+| SEC-03 | [JWT pitfalls](03-jwt-pitfalls/README.md) | Năm 1 · Q4 | ✍️ |
+| SEC-04 | [Injection, XSS, CSRF](04-injection-xss-csrf/README.md) | Năm 1 · Q4 | ✍️ |
+| SEC-05 | [Quản lý secret & cấu hình an toàn](05-secret-handling/README.md) | Năm 1 · Q4 | ✍️ |
+| SEC-06 | [Threat modeling (STRIDE)](06-threat-modeling/README.md) | Năm 3 · Q1 | ✍️ |
 
 **Tài liệu gốc của chủ đề:** OWASP Top 10 · OWASP Cheat Sheet Series · RFC 6749, OIDC Core · Threat Modeling (Shostack)
 
