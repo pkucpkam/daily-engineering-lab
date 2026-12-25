@@ -11,13 +11,13 @@ Loại: **System design** · Template: [system-design-template.md](templates/sys
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| SD-01 | [Framework & Back-of-envelope estimation](framework-estimation.md) | Năm 1 · Q4 | 🔲 |
-| SD-02 | [URL Shortener](url-shortener.md) | Năm 1 · Q4 | 🔲 |
-| SD-03 | [Rate Limiter](rate-limiter.md) | Năm 1 · Q4 | 🔲 |
-| SD-04 | [Notification System](notification-system.md) | Năm 1 · Q4 | 🔲 |
-| SD-05 | [Ticket Booking](ticket-booking.md) | Năm 1 · Q4 | 🔲 |
-| SD-06 | [News Feed](news-feed.md) | Năm 1 · Q4 | 🔲 |
-| SD-07 | [Payment System](payment-system.md) | Năm 1 · Q4 | 🔲 |
+| SD-01 | [Framework & Back-of-envelope estimation](framework-estimation.md) | Năm 1 · Q4 | ✍️ |
+| SD-02 | [URL Shortener](url-shortener.md) | Năm 1 · Q4 | ✍️ |
+| SD-03 | [Rate Limiter](rate-limiter.md) | Năm 1 · Q4 | ✍️ |
+| SD-04 | [Notification System](notification-system.md) | Năm 1 · Q4 | ✍️ |
+| SD-05 | [Ticket Booking](ticket-booking.md) | Năm 1 · Q4 | ✍️ |
+| SD-06 | [News Feed](news-feed.md) | Năm 1 · Q4 | ✍️ |
+| SD-07 | [Payment System](payment-system.md) | Năm 1 · Q4 | ✍️ |
 
 **Tài liệu gốc của chủ đề:** System Design Interview (Alex Xu) vol 1-2 · DDIA · ByteByteGo · High Scalability blog
 
