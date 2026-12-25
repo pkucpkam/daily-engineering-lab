@@ -1,0 +1,15 @@
+t=   0s [app] Starting CatalogApplication using Java 21
+t=  15s [app] CatalogCache loaded 500000 rows
+t=  31s [app] CatalogCache loaded 1000000 rows
+t=  54s [app] Starting CatalogApplication using Java 21
+t=  70s [app] CatalogCache loaded 500000 rows
+t=  85s [app] CatalogCache loaded 1000000 rows
+t= 116s [app] Starting CatalogApplication using Java 21
+t= 131s [app] CatalogCache loaded 500000 rows
+t= 147s [app] CatalogCache loaded 1000000 rows
+t= 197s [app] Starting CatalogApplication using Java 21
+t= 213s [app] CatalogCache loaded 500000 rows
+t= 228s [app] CatalogCache loaded 1000000 rows
+t= 319s [app] Starting CatalogApplication using Java 21
+t= 334s [app] CatalogCache loaded 500000 rows
+t= 350s [app] CatalogCache loaded 1000000 rows

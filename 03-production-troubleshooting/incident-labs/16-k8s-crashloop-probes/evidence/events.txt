@@ -1,0 +1,30 @@
+t=   0s [kubelet] Started container app (restartCount=0)
+t=  32s [kubelet] Liveness probe failed (1/3): connect: connection refused
+t=  38s [kubelet] Liveness probe failed (2/3): connect: connection refused
+t=  43s [kubelet] Liveness probe failed (3/3): connect: connection refused
+t=  43s [kubelet] Container app failed liveness probe, will be restarted (exitCode=143)
+t=  43s [kubelet] Back-off restarting failed container, waiting 10s
+t=  54s [kubelet] Started container app (restartCount=1)
+t=  85s [kubelet] Liveness probe failed (1/3): connect: connection refused
+t=  90s [kubelet] Liveness probe failed (2/3): connect: connection refused
+t=  96s [kubelet] Liveness probe failed (3/3): connect: connection refused
+t=  96s [kubelet] Container app failed liveness probe, will be restarted (exitCode=143)
+t=  96s [kubelet] Back-off restarting failed container, waiting 20s
+t= 116s [kubelet] Started container app (restartCount=2)
+t= 146s [kubelet] Liveness probe failed (1/3): connect: connection refused
+t= 152s [kubelet] Liveness probe failed (2/3): connect: connection refused
+t= 157s [kubelet] Liveness probe failed (3/3): connect: connection refused
+t= 157s [kubelet] Container app failed liveness probe, will be restarted (exitCode=143)
+t= 157s [kubelet] Back-off restarting failed container, waiting 40s
+t= 197s [kubelet] Started container app (restartCount=3)
+t= 228s [kubelet] Liveness probe failed (1/3): connect: connection refused
+t= 233s [kubelet] Liveness probe failed (2/3): connect: connection refused
+t= 239s [kubelet] Liveness probe failed (3/3): connect: connection refused
+t= 239s [kubelet] Container app failed liveness probe, will be restarted (exitCode=143)
+t= 239s [kubelet] Back-off restarting failed container, waiting 80s
+t= 319s [kubelet] Started container app (restartCount=4)
+t= 349s [kubelet] Liveness probe failed (1/3): connect: connection refused
+t= 355s [kubelet] Liveness probe failed (2/3): connect: connection refused
+t= 360s [kubelet] Liveness probe failed (3/3): connect: connection refused
+t= 360s [kubelet] Container app failed liveness probe, will be restarted (exitCode=143)
+t= 360s [kubelet] Back-off restarting failed container, waiting 160s

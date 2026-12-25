@@ -1,0 +1,15 @@
+== API POST /orders (một đơn, hết hàng)
+TX  BEGIN
+SQL INSERT INTO orders VALUES ('WEB-1') [trong transaction]
+TX  ROLLBACK
+HTTP 409 violates check constraint "stock_non_negative" sku=SKU-2
+== Job nhập file đêm
+SQL INSERT INTO orders VALUES ('F-1') [autocommit]
+SQL UPDATE stock SET quantity=8 WHERE sku='SKU-1' [autocommit]
+SQL INSERT INTO orders VALUES ('F-2') [autocommit]
+WARN bỏ qua đơn F-2: violates check constraint "stock_non_negative" sku=SKU-2
+SQL INSERT INTO orders VALUES ('F-3') [autocommit]
+SQL UPDATE stock SET quantity=9 WHERE sku='SKU-3' [autocommit]
+== Đối soát
+orders = [F-1, F-2, F-3]
+stock  = {SKU-1=8, SKU-2=1, SKU-3=9}

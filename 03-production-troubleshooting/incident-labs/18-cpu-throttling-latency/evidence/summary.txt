@@ -1,0 +1,4 @@
+limit=0.5 gcThreads=8 requests=400
+cpu usage avg = 0.21 core (42% of limit)
+latency ms: p50=8 p90=55 p95=98 p99=159 max=162
+cpu.stat: nr_periods=200 nr_throttled=20 (10%)

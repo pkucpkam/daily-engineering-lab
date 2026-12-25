@@ -1,0 +1,18 @@
+t= 1s users=50 ok= 48 failed=  0 | ->pricing= 50 ->tax=  50 | tax xong=  49, hàng đợi tax=   0
+t= 2s users=50 ok= 50 failed=  0 | ->pricing= 50 ->tax=  50 | tax xong=  49, hàng đợi tax=   0
+--- tax chậm lên 1500 ms (DB của tax đang vacuum)
+t= 3s users=50 ok=  2 failed=  0 | ->pricing= 71 ->tax= 155 | tax xong=   4, hàng đợi tax= 133
+t= 4s users=50 ok=  0 failed= 10 | ->pricing=139 ->tax= 385 | tax xong=  21, hàng đợi tax= 497
+t= 5s users=50 ok=  0 failed= 50 | ->pricing=150 ->tax= 450 | tax xong=  21, hàng đợi tax= 926
+t= 6s users=50 ok=  0 failed= 50 | ->pricing=150 ->tax= 450 | tax xong=  22, hàng đợi tax=1354
+--- tax trở lại 50 ms
+t= 7s users=50 ok=  5 failed= 50 | ->pricing=150 ->tax= 450 | tax xong= 335, hàng đợi tax=1469
+t= 8s users=50 ok= 41 failed= 41 | ->pricing=137 ->tax= 395 | tax xong= 500, hàng đợi tax=1364
+t= 9s users=50 ok= 46 failed= 11 | ->pricing= 90 ->tax= 240 | tax xong= 500, hàng đợi tax=1104
+t=10s users=50 ok= 24 failed= 15 | ->pricing=119 ->tax= 312 | tax xong= 500, hàng đợi tax= 916
+t=11s users=50 ok= 48 failed= 14 | ->pricing= 93 ->tax= 254 | tax xong= 500, hàng đợi tax= 670
+t=12s users=50 ok=  4 failed= 18 | ->pricing=119 ->tax= 325 | tax xong= 500, hàng đợi tax= 495
+t=13s users=50 ok= 39 failed= 26 | ->pricing=123 ->tax= 346 | tax xong= 500, hàng đợi tax= 341
+t=14s users=50 ok= 12 failed= 27 | ->pricing=119 ->tax= 329 | tax xong= 500, hàng đợi tax= 170
+t=15s users=50 ok= 19 failed= 29 | ->pricing=133 ->tax= 381 | tax xong= 500, hàng đợi tax=  51
+t=16s users=50 ok=119 failed=  0 | ->pricing= 50 ->tax=  50 | tax xong= 119, hàng đợi tax=   0

@@ -1,0 +1,2 @@
+lookups=2000 dns_queries=20043 queries_per_lookup=10.0 resolver_timeouts=43
+lookup latency ms: p50=154 p90=157 p99=5164 max=5172  over_5s=43

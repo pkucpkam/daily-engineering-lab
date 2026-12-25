@@ -1,0 +1,88 @@
+Native Memory Tracking:
+
+(Omitting categories weighting less than 1KB)
+
+Total: reserved=2350746KB, committed=344770KB
+       malloc: 235026KB #63350
+       mmap:   reserved=2115720KB, committed=109744KB
+
+-                 Java Heap (reserved=262144KB, committed=14336KB)
+                            (mmap: reserved=262144KB, committed=14336KB)
+
+-                     Class (reserved=1048991KB, committed=1759KB)
+                            (classes #3080)
+                            (  instance classes #2783, array classes #297)
+                            (malloc=415KB #9434) (at peak)
+                            (mmap: reserved=1048576KB, committed=1344KB)
+                            (  Metadata:   )
+                            (    reserved=65536KB, committed=9728KB)
+                            (    used=9575KB)
+                            (    waste=153KB =1.57%)
+                            (  Class space:)
+                            (    reserved=1048576KB, committed=1344KB)
+                            (    used=1269KB)
+                            (    waste=75KB =5.60%)
+
+-                    Thread (reserved=438533KB, committed=31373KB)
+                            (thread #427)
+                            (stack: reserved=437248KB, committed=30088KB)
+                            (malloc=787KB #2592) (peak=798KB #2595)
+                            (arena=498KB #852) (peak=818KB #34)
+
+-                      Code (reserved=248091KB, committed=8475KB)
+                            (malloc=347KB #2794) (peak=394KB #2956)
+                            (mmap: reserved=247744KB, committed=8128KB)
+
+-                        GC (reserved=59620KB, committed=54788KB)
+                            (malloc=21604KB #3238) (peak=40192KB #3120)
+                            (mmap: reserved=38016KB, committed=33184KB)
+
+-                 GCCardSet (reserved=58KB, committed=58KB)
+                            (malloc=58KB #765) (at peak)
+
+-                  Compiler (reserved=186KB, committed=186KB)
+                            (malloc=22KB #134) (peak=38KB #176)
+                            (arena=164KB #4) (peak=20135KB #28)
+
+-                  Internal (reserved=879KB, committed=879KB)
+                            (malloc=815KB #5805) (peak=816KB #5806)
+                            (mmap: reserved=64KB, committed=64KB)
+
+-                     Other (reserved=204812KB, committed=204812KB)
+                            (malloc=204812KB #103) (at peak)
+
+-                    Symbol (reserved=4139KB, committed=4139KB)
+                            (malloc=3779KB #33745) (at peak)
+                            (arena=360KB #1) (at peak)
+
+-    Native Memory Tracking (reserved=1061KB, committed=1061KB)
+                            (malloc=71KB #1050) (at peak)
+                            (tracking overhead=990KB)
+
+-        Shared class space (reserved=16384KB, committed=12864KB, readonly=0KB)
+                            (mmap: reserved=16384KB, committed=12864KB)
+
+-               Arena Chunk (reserved=13KB, committed=13KB)
+                            (malloc=13KB #861) (peak=20543KB #507)
+
+-                    Module (reserved=175KB, committed=175KB)
+                            (malloc=175KB #2089) (at peak)
+
+-                 Safepoint (reserved=8KB, committed=8KB)
+                            (mmap: reserved=8KB, committed=8KB)
+
+-           Synchronization (reserved=45KB, committed=45KB)
+                            (malloc=45KB #680) (at peak)
+
+-            Serviceability (reserved=17KB, committed=17KB)
+                            (malloc=17KB #9) (peak=17KB #11)
+
+-                 Metaspace (reserved=65587KB, committed=9779KB)
+                            (malloc=51KB #23) (at peak)
+                            (mmap: reserved=65536KB, committed=9728KB)
+
+-      String Deduplication (reserved=1KB, committed=1KB)
+                            (malloc=1KB #8) (at peak)
+
+-           Object Monitors (reserved=1KB, committed=1KB)
+                            (malloc=1KB #4) (peak=1KB #6)

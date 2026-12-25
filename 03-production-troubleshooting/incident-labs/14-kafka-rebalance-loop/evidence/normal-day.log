@@ -1,0 +1,39 @@
+  0.04s coordinator  rebalance #1 (consumer-1 joined), members=[consumer-1]
+  0.07s coordinator  rebalance #2 (consumer-2 joined), members=[consumer-1, consumer-2]
+  0.87s consumer-2   processed 10 records in 799 ms, committed
+  1.33s consumer-2   processed 6 records in 462 ms, committed
+  1.63s consumer-1   processed 20 records in 1562 ms, CommitFailedException: the group has already rebalanced and assigned the partitions to another member
+  1.65s consumer-2   processed 4 records in 310 ms, committed
+  1.88s consumer-2   processed 3 records in 238 ms, committed
+  2.04s metrics      lag=29 rebalances=2 scored=48 distinct=34
+  2.04s consumer-2   processed 2 records in 153 ms, committed
+  2.12s consumer-2   processed 1 records in 76 ms, committed
+  2.19s consumer-2   processed 1 records in 77 ms, committed
+  2.33s consumer-2   processed 1 records in 78 ms, committed
+  2.47s consumer-2   processed 1 records in 78 ms, committed
+  2.55s consumer-2   processed 1 records in 75 ms, committed
+  2.69s consumer-2   processed 1 records in 78 ms, committed
+  2.83s consumer-2   processed 1 records in 77 ms, committed
+  2.97s consumer-2   processed 1 records in 78 ms, committed
+  3.05s consumer-2   processed 1 records in 76 ms, committed
+  3.19s consumer-2   processed 1 records in 79 ms, committed
+  3.33s consumer-2   processed 1 records in 78 ms, committed
+  3.44s consumer-1   processed 23 records in 1809 ms, committed
+  3.47s consumer-2   processed 1 records in 77 ms, committed
+  3.55s consumer-2   processed 1 records in 77 ms, committed
+  3.69s consumer-2   processed 1 records in 79 ms, committed
+  3.83s consumer-2   processed 1 records in 77 ms, committed
+  3.97s consumer-2   processed 1 records in 75 ms, committed
+  4.05s metrics      lag=21 rebalances=2 scored=91 distinct=71
+  4.05s consumer-2   processed 1 records in 77 ms, committed
+  4.19s consumer-2   processed 1 records in 78 ms, committed
+  4.33s consumer-2   processed 1 records in 77 ms, committed
+  ...
+  6.05s metrics      lag=7 rebalances=2 scored=133 distinct=113
+  8.06s metrics      lag=1 rebalances=2 scored=168 distinct=148
+ 10.06s metrics      lag=2 rebalances=2 scored=200 distinct=180
+ 12.07s metrics      lag=2 rebalances=2 scored=232 distinct=212
+ 14.08s metrics      lag=2 rebalances=2 scored=264 distinct=244
+ 16.09s metrics      lag=1 rebalances=2 scored=297 distinct=277
+ 18.10s metrics      lag=2 rebalances=2 scored=330 distinct=310
+ 20.10s metrics      lag=2 rebalances=2 scored=363 distinct=343

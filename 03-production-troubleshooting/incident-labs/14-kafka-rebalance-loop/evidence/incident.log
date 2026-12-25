@@ -1,0 +1,42 @@
+  0.04s coordinator  rebalance #1 (consumer-2 joined), members=[consumer-2]
+  0.07s coordinator  rebalance #2 (consumer-1 joined), members=[consumer-1, consumer-2]
+  2.05s metrics      lag=432 rebalances=2 scored=50 distinct=25
+  3.09s coordinator  rebalance #3 (consumer-1 left the group: poll timeout has expired), members=[consumer-2]
+  3.09s coordinator  rebalance #4 (consumer-2 left the group: poll timeout has expired), members=[]
+  3.98s consumer-2   processed 50 records in 3912 ms, CommitFailedException: the group has already rebalanced and assigned the partitions to another member
+  3.98s consumer-1   processed 50 records in 3911 ms, CommitFailedException: the group has already rebalanced and assigned the partitions to another member
+  3.99s coordinator  rebalance #5 (consumer-2 joined), members=[consumer-2]
+  3.99s coordinator  rebalance #6 (consumer-1 joined), members=[consumer-1, consumer-2]
+  4.06s metrics      lag=465 rebalances=6 scored=100 distinct=50
+  6.07s metrics      lag=497 rebalances=6 scored=152 distinct=50
+  7.00s coordinator  rebalance #7 (consumer-1 left the group: poll timeout has expired), members=[consumer-2]
+  7.00s coordinator  rebalance #8 (consumer-2 left the group: poll timeout has expired), members=[]
+  7.87s consumer-1   processed 50 records in 3883 ms, CommitFailedException: the group has already rebalanced and assigned the partitions to another member
+  7.87s consumer-2   processed 50 records in 3884 ms, CommitFailedException: the group has already rebalanced and assigned the partitions to another member
+  7.87s coordinator  rebalance #9 (consumer-1 joined), members=[consumer-1]
+  7.88s coordinator  rebalance #10 (consumer-2 joined), members=[consumer-1, consumer-2]
+  8.07s metrics      lag=530 rebalances=10 scored=204 distinct=52
+ 10.08s metrics      lag=562 rebalances=10 scored=256 distinct=78
+ 10.92s coordinator  rebalance #11 (consumer-1 left the group: poll timeout has expired), members=[consumer-2]
+ 10.92s coordinator  rebalance #12 (consumer-2 left the group: poll timeout has expired), members=[]
+ 11.76s consumer-2   processed 50 records in 3886 ms, CommitFailedException: the group has already rebalanced and assigned the partitions to another member
+ 11.76s consumer-1   processed 50 records in 3887 ms, CommitFailedException: the group has already rebalanced and assigned the partitions to another member
+ 11.76s coordinator  rebalance #13 (consumer-2 joined), members=[consumer-2]
+ 11.76s coordinator  rebalance #14 (consumer-1 joined), members=[consumer-1, consumer-2]
+ 12.09s metrics      lag=594 rebalances=14 scored=308 distinct=100
+ 14.10s metrics      lag=626 rebalances=14 scored=358 distinct=100
+ 14.78s coordinator  rebalance #15 (consumer-1 left the group: poll timeout has expired), members=[consumer-2]
+ 14.78s coordinator  rebalance #16 (consumer-2 left the group: poll timeout has expired), members=[]
+ 15.65s consumer-2   processed 50 records in 3889 ms, CommitFailedException: the group has already rebalanced and assigned the partitions to another member
+ 15.65s consumer-1   processed 50 records in 3889 ms, CommitFailedException: the group has already rebalanced and assigned the partitions to another member
+ 15.65s coordinator  rebalance #17 (consumer-2 joined), members=[consumer-2]
+ 15.66s coordinator  rebalance #18 (consumer-1 joined), members=[consumer-1, consumer-2]
+ 16.11s metrics      lag=659 rebalances=18 scored=410 distinct=100
+ 18.12s metrics      lag=692 rebalances=18 scored=460 distinct=100
+ 18.68s coordinator  rebalance #19 (consumer-1 left the group: poll timeout has expired), members=[consumer-2]
+ 18.69s coordinator  rebalance #20 (consumer-2 left the group: poll timeout has expired), members=[]
+ 19.61s consumer-1   processed 50 records in 3957 ms, CommitFailedException: the group has already rebalanced and assigned the partitions to another member
+ 19.61s consumer-2   processed 50 records in 3958 ms, CommitFailedException: the group has already rebalanced and assigned the partitions to another member
+ 19.62s coordinator  rebalance #21 (consumer-1 joined), members=[consumer-1]
+ 19.62s coordinator  rebalance #22 (consumer-2 joined), members=[consumer-1, consumer-2]
+ 20.13s metrics      lag=726 rebalances=22 scored=512 distinct=100

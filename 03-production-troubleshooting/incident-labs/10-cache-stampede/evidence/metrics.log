@@ -1,0 +1,12 @@
+t= 1s done= 1002 errors=   0 dbQueries=  0 poolActive= 0 poolWaiting=   0 p99=   0ms
+t= 2s done=  996 errors=   0 dbQueries=  0 poolActive= 0 poolWaiting=   0 p99=   0ms
+t= 3s done=  991 errors=   0 dbQueries= 18 poolActive=18 poolWaiting=   0 p99=   0ms
+t= 4s done=  648 errors=   0 dbQueries= 42 poolActive=20 poolWaiting= 343 p99= 791ms
+t= 5s done= 1361 errors= 323 dbQueries= 20 poolActive= 0 poolWaiting=   0 p99=1394ms
+t= 6s done= 1000 errors=   0 dbQueries=  0 poolActive= 0 poolWaiting=   0 p99=   0ms
+t= 7s done= 1015 errors=   0 dbQueries=  0 poolActive= 0 poolWaiting=   0 p99=   0ms
+t= 8s done=  600 errors=   0 dbQueries= 20 poolActive=20 poolWaiting= 373 p99=   0ms
+t= 9s done= 1344 errors= 305 dbQueries= 60 poolActive=20 poolWaiting=  23 p99=1169ms
+t=10s done= 1041 errors=  23 dbQueries=  0 poolActive= 0 poolWaiting=   0 p99=1402ms
+t=11s done= 1000 errors=   0 dbQueries=  0 poolActive= 0 poolWaiting=   0 p99=   0ms
+t=12s done=    2 errors=   0 dbQueries=  0 poolActive= 0 poolWaiting=   0 p99=   0ms

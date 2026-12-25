@@ -1,0 +1,13 @@
+# Trích, minh họa cấu hình ứng với các hằng số trong lab
+spec:
+  replicas: 3
+  template:
+    spec:
+      containers:
+        - name: app
+          image: ghcr.io/acme/pricing-service:2.2.0
+          env:
+            - { name: JAVA_TOOL_OPTIONS, value: "-XX:+UseParallelGC -XX:ActiveProcessorCount=8" }
+          resources:
+            requests: { cpu: 250m, memory: 768Mi }
+            limits: { cpu: 500m, memory: 768Mi }

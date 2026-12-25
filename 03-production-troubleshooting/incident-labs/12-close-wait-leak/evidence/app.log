@@ -1,0 +1,11 @@
+pid=25332
+polls= 250 failures= 50 heapUsed=26MB
+polls= 500 failures=100 heapUsed=15MB
+polls= 750 failures=150 heapUsed=28MB
+polls=1000 failures=200 heapUsed=41MB
+polls=1250 failures=250 heapUsed=54MB
+polls=1500 failures=300 heapUsed=67MB
+polls=1750 failures=350 heapUsed=20MB
+polls=2000 failures=400 heapUsed=32MB
+polls=2250 failures=450 heapUsed=45MB
+polls=2500 failures=500 heapUsed=58MB

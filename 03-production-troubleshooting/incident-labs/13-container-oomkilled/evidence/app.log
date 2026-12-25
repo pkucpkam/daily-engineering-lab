@@ -1,0 +1,7 @@
+pid=18012 maxHeap=256MB
+exports= 20 heapUsed=  4MB threads=  81
+exports= 40 heapUsed=  4MB threads= 161
+exports= 60 heapUsed=  4MB threads= 241
+exports= 80 heapUsed=  4MB threads= 321
+exports=100 heapUsed=  4MB threads= 401
+xong, giữ tiến trình để quan sát

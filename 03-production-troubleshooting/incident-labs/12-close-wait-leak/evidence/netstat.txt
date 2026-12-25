@@ -1,0 +1,12 @@
+$ netstat -ano | findstr 18080      (gom theo trạng thái)
+    500 CLOSE_WAIT
+    500 FIN_WAIT_2
+      1 LISTENING
+   2000 TIME_WAIT
+
+Vài dòng CLOSE_WAIT (cột cuối: PID)
+  TCP    127.0.0.1:60341        127.0.0.1:18080        CLOSE_WAIT      25332
+  TCP    127.0.0.1:60346        127.0.0.1:18080        CLOSE_WAIT      25332
+  TCP    127.0.0.1:60351        127.0.0.1:18080        CLOSE_WAIT      25332
+  TCP    127.0.0.1:60356        127.0.0.1:18080        CLOSE_WAIT      25332
+  TCP    127.0.0.1:60361        127.0.0.1:18080        CLOSE_WAIT      25332
