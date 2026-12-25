@@ -16,25 +16,25 @@
 | Incident lab | 18 |
 | **Tổng** | **234** |
 
-### Tiến độ tổng hợp (cập nhật 2026-12-21)
+### Tiến độ tổng hợp (cập nhật 2026-12-25)
 
-> **Tổng tiến độ:** `95 / 234` (**40.6%**) đã soạn giáo trình (`✍️ draft`) · `0` đang học (`👀 review`) · `0` hoàn thành explain-back (`✅ done`) · `139` chưa soạn (`🔲 todo`).
+> **Tổng tiến độ:** `234 / 234` (**100.0%**) đã soạn giáo trình (`✍️ draft`) · `0` đang học (`👀 review`) · `0` hoàn thành explain-back (`✅ done`) · `0` chưa soạn (`🔲 todo`).
 
 #### Theo giai đoạn
 
 | Giai đoạn | Tổng | ✍️ Draft | 👀 Review | ✅ Done | 🔲 Todo | % Đã soạn | Trạng thái |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
 | **Quý 0 · Bridge** | 9 | 9 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`GIT-01..04`, `READ-01..03`, `JVM-01..02`) |
-| **Năm 1 · Q1** | 41 | 41 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`JVM-03..10`, `CQ-01..08`, `AI-01`, `LNX-01..15`, `DSA-01..07`, `INC-07..08`) |
+| **Năm 1 · Q1** | 41 | 41 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`DSA-01..07`, `JVM-03..10`, `CQ-01..08`, `AI-01`, `LNX-01..15`, `INC-07..08`) |
 | **Năm 1 · Q2** | 40 | 40 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`CONC-01..10`, `DB-01..15`, `PERF-01..06`, `CD-01..03`, `INC-01..06`) |
-| **Năm 1 · Q3** | 46 | 5 | 0 | 0 | 41 | 10.9% | Đang soạn (đủ `ARCH-01..05`; chờ `ARCH-06..11`, `PAT`, `CD-07..08`, `CTR-01..06`, `CICD-01..02`, `INC-09..13`) |
-| **Năm 1 · Q4** | 42 | 0 | 0 | 0 | 42 | 0.0% | Chờ soạn (`DIST`, `SEC`, `AI-02..04`, `SD-01..07`, `CD-04..06`, `AWS-01..08`, `INC-14..15`) |
-| **Năm 2 · Q1** | 13 | 0 | 0 | 0 | 13 | 0.0% | Chờ soạn (`AI-05..06`, `CD-09`, `AWS-09`, `IAC-01..09`) |
-| **Năm 2 · Q2** | 9 | 0 | 0 | 0 | 9 | 0.0% | Chờ soạn (`AI-07`, `CD-11`, `CICD-03..05`, `CICD-07..10`) |
-| **Năm 2 · Q3** | 16 | 0 | 0 | 0 | 16 | 0.0% | Chờ soạn (`CD-10`, `CTR-07..11,13..18`, `CICD-11`, `INC-16..18`) |
-| **Năm 2 · Q4** | 15 | 0 | 0 | 0 | 15 | 0.0% | Chờ soạn (`AI-08`, `CTR-12`, `CICD-06`, `OBS-01..12`) |
-| **Năm 3 · Q1** | 3 | 0 | 0 | 0 | 3 | 0.0% | Chờ soạn (`SEC-06`, `AI-09`, `CTR-19`) |
-| **Tổng cộng** | **234** | **95** | **0** | **0** | **139** | **40.6%** | — |
+| **Năm 1 · Q3** | 46 | 46 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`ARCH-01..11`, `PAT-01..20`, `CD-07..08`, `CTR-01..06`, `CICD-01..02`, `INC-09..13`) |
+| **Năm 1 · Q4** | 42 | 42 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`DIST-01..14`, `SEC-01..05`, `AI-02..04`, `SD-01..07`, `CD-04..06`, `AWS-01..08`, `INC-14..15`) |
+| **Năm 2 · Q1** | 13 | 13 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`AI-05..06`, `CD-09`, `AWS-09`, `IAC-01..09`) |
+| **Năm 2 · Q2** | 9 | 9 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`AI-07`, `CD-11`, `CICD-03..05`, `CICD-07..10`) |
+| **Năm 2 · Q3** | 16 | 16 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`CD-10`, `CTR-07..11`, `CTR-13..18`, `CICD-11`, `INC-16..18`) |
+| **Năm 2 · Q4** | 15 | 15 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`AI-08`, `CTR-12`, `CICD-06`, `OBS-01..12`) |
+| **Năm 3 · Q1** | 3 | 3 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`SEC-06`, `AI-09`, `CTR-19`) |
+| **Tổng cộng** | **234** | **234** | **0** | **0** | **0** | **100.0%** | — |
 
 #### Theo chủ đề (Domain)
 
@@ -48,21 +48,21 @@
 | **CONC** | [Concurrency](01-software-engineering/concurrency/README.md) | 10 | 10 | 0 | 0 | 0 |
 | **DB** | [Database Internals (PostgreSQL)](01-software-engineering/database/README.md) | 15 | 15 | 0 | 0 | 0 |
 | **PERF** | [Performance Optimization](01-software-engineering/performance/README.md) | 6 | 6 | 0 | 0 | 0 |
-| **ARCH** | [Backend Architecture](01-software-engineering/backend-architecture/README.md) | 11 | 5 | 0 | 0 | 6 |
-| **DIST** | [Distributed Systems](01-software-engineering/distributed-systems/README.md) | 14 | 0 | 0 | 0 | 14 |
-| **SEC** | [Application Security](01-software-engineering/security/README.md) | 6 | 0 | 0 | 0 | 6 |
-| **AI** | [AI Engineering](01-software-engineering/ai-engineering/README.md) | 9 | 1 | 0 | 0 | 8 |
-| **SD** | [System Design](01-software-engineering/system-design/README.md) | 7 | 0 | 0 | 0 | 7 |
-| **PAT** | [Patterns](01-software-engineering/patterns/README.md) | 20 | 0 | 0 | 0 | 20 |
-| **CD** | [Concept Decisions](01-software-engineering/concept-decisions/README.md) | 11 | 3 | 0 | 0 | 8 |
+| **ARCH** | [Backend Architecture](01-software-engineering/backend-architecture/README.md) | 11 | 11 | 0 | 0 | 0 |
+| **DIST** | [Distributed Systems](01-software-engineering/distributed-systems/README.md) | 14 | 14 | 0 | 0 | 0 |
+| **SEC** | [Application Security](01-software-engineering/security/README.md) | 6 | 6 | 0 | 0 | 0 |
+| **AI** | [AI Engineering](01-software-engineering/ai-engineering/README.md) | 9 | 9 | 0 | 0 | 0 |
+| **SD** | [System Design](01-software-engineering/system-design/README.md) | 7 | 7 | 0 | 0 | 0 |
+| **PAT** | [Patterns](01-software-engineering/patterns/README.md) | 20 | 20 | 0 | 0 | 0 |
+| **CD** | [Concept Decisions](01-software-engineering/concept-decisions/README.md) | 11 | 11 | 0 | 0 | 0 |
 | **LNX** | [Linux & Networking](02-devops-and-cloud/linux-networking/README.md) | 15 | 15 | 0 | 0 | 0 |
-| **CTR** | [Containers & Kubernetes](02-devops-and-cloud/containers-k8s/README.md) | 19 | 0 | 0 | 0 | 19 |
-| **AWS** | [AWS Cloud cơ bản](02-devops-and-cloud/aws-cloud/README.md) | 9 | 0 | 0 | 0 | 9 |
-| **IAC** | [Infrastructure as Code](02-devops-and-cloud/iac-terraform/README.md) | 9 | 0 | 0 | 0 | 9 |
-| **CICD** | [CI/CD & Delivery](02-devops-and-cloud/ci-cd-pipelines/README.md) | 11 | 0 | 0 | 0 | 11 |
-| **OBS** | [Observability & SRE](02-devops-and-cloud/observability-sre/README.md) | 12 | 0 | 0 | 0 | 12 |
-| **INC** | [Incident Labs](03-production-troubleshooting/incident-labs/README.md) | 18 | 8 | 0 | 0 | 10 |
-| **Tổng** | **22 chủ đề** | **234** | **95** | **0** | **0** | **139** |
+| **CTR** | [Containers & Kubernetes](02-devops-and-cloud/containers-k8s/README.md) | 19 | 19 | 0 | 0 | 0 |
+| **AWS** | [AWS Cloud cơ bản](02-devops-and-cloud/aws-cloud/README.md) | 9 | 9 | 0 | 0 | 0 |
+| **IAC** | [Infrastructure as Code](02-devops-and-cloud/iac-terraform/README.md) | 9 | 9 | 0 | 0 | 0 |
+| **CICD** | [CI/CD & Delivery](02-devops-and-cloud/ci-cd-pipelines/README.md) | 11 | 11 | 0 | 0 | 0 |
+| **OBS** | [Observability & SRE](02-devops-and-cloud/observability-sre/README.md) | 12 | 12 | 0 | 0 | 0 |
+| **INC** | [Incident Labs](03-production-troubleshooting/incident-labs/README.md) | 18 | 18 | 0 | 0 | 0 |
+| **Tổng** | **22 chủ đề** | **234** | **234** | **0** | **0** | **0** |
 
 ## 1. Thứ tự học theo giai đoạn
 
@@ -182,175 +182,175 @@
 | ARCH-03 | [@Transactional: proxy & cạm bẫy](01-software-engineering/backend-architecture/03-transactional-pitfalls/README.md) | Bài học | ✍️ |
 | ARCH-04 | [REST API design](01-software-engineering/backend-architecture/04-rest-api-design/README.md) | Bài học | ✍️ |
 | ARCH-05 | [Error model, validation & versioning](01-software-engineering/backend-architecture/05-error-model-versioning/README.md) | Bài học | ✍️ |
-| ARCH-06 | [Redis & caching strategies](01-software-engineering/backend-architecture/06-redis-caching-strategies/README.md) | Bài học | 🔲 |
-| ARCH-07 | [Cache stampede, hot key, penetration, avalanche](01-software-engineering/backend-architecture/07-cache-stampede-hot-key/README.md) | Bài học | 🔲 |
-| ARCH-08 | [Timeout, Retry, Backoff & Jitter](01-software-engineering/backend-architecture/08-timeout-retry-backoff/README.md) | Bài học | 🔲 |
-| ARCH-09 | [Circuit Breaker, Bulkhead, Rate limiter (Resilience4j)](01-software-engineering/backend-architecture/09-circuit-breaker-bulkhead/README.md) | Bài học | 🔲 |
-| ARCH-10 | [Layered, Hexagonal, Clean Architecture](01-software-engineering/backend-architecture/10-layered-hexagonal-clean/README.md) | Bài học | 🔲 |
-| ARCH-11 | [Modular monolith vs Microservices](01-software-engineering/backend-architecture/11-modular-monolith-vs-microservices/README.md) | Bài học | 🔲 |
-| PAT-01 | [Circuit Breaker](01-software-engineering/patterns/circuit-breaker.md) | Pattern card | 🔲 |
-| PAT-02 | [Retry with Exponential Backoff & Jitter](01-software-engineering/patterns/retry-exponential-backoff.md) | Pattern card | 🔲 |
-| PAT-03 | [Bulkhead](01-software-engineering/patterns/bulkhead.md) | Pattern card | 🔲 |
-| PAT-04 | [Timeout](01-software-engineering/patterns/timeout.md) | Pattern card | 🔲 |
-| PAT-05 | [Fallback & Graceful Degradation](01-software-engineering/patterns/fallback-graceful-degradation.md) | Pattern card | 🔲 |
-| PAT-06 | [Read Replicas](01-software-engineering/patterns/read-replicas.md) | Pattern card | 🔲 |
-| PAT-07 | [CQRS](01-software-engineering/patterns/cqrs.md) | Pattern card | 🔲 |
-| PAT-08 | [Event Sourcing](01-software-engineering/patterns/event-sourcing.md) | Pattern card | 🔲 |
-| PAT-09 | [Sharding / Partitioning](01-software-engineering/patterns/sharding.md) | Pattern card | 🔲 |
-| PAT-10 | [Fan-out on Write vs on Read](01-software-engineering/patterns/fan-out-write-vs-read.md) | Pattern card | 🔲 |
-| PAT-11 | [Cache-Aside](01-software-engineering/patterns/cache-aside.md) | Pattern card | 🔲 |
-| PAT-12 | [Write-Through Cache](01-software-engineering/patterns/write-through-cache.md) | Pattern card | 🔲 |
-| PAT-13 | [Write-Behind Cache](01-software-engineering/patterns/write-behind-cache.md) | Pattern card | 🔲 |
-| PAT-14 | [Saga](01-software-engineering/patterns/saga.md) | Pattern card | 🔲 |
-| PAT-15 | [Transactional Outbox](01-software-engineering/patterns/outbox.md) | Pattern card | 🔲 |
-| PAT-16 | [Competing Consumers](01-software-engineering/patterns/competing-consumers.md) | Pattern card | 🔲 |
-| PAT-17 | [Dead Letter Queue](01-software-engineering/patterns/dead-letter-queue.md) | Pattern card | 🔲 |
-| PAT-18 | [Idempotent Consumer & Message Deduplication](01-software-engineering/patterns/idempotent-consumer.md) | Pattern card | 🔲 |
-| PAT-19 | [Strangler Fig](01-software-engineering/patterns/strangler-fig.md) | Pattern card | 🔲 |
-| PAT-20 | [Rate Limiter](01-software-engineering/patterns/rate-limiter.md) | Pattern card | 🔲 |
-| CD-07 | [Modular Monolith vs Microservices](01-software-engineering/concept-decisions/monolith-vs-microservices.md) | Concept decision | 🔲 |
-| CD-08 | [Jenkins vs GitHub Actions](01-software-engineering/concept-decisions/jenkins-vs-github-actions.md) | Concept decision | 🔲 |
-| CTR-01 | [Container internals: namespaces & cgroups](02-devops-and-cloud/containers-k8s/01-namespaces-cgroups/README.md) | Bài học | 🔲 |
-| CTR-02 | [Image layers & OverlayFS](02-devops-and-cloud/containers-k8s/02-overlayfs-image-layers/README.md) | Bài học | 🔲 |
-| CTR-03 | [Dockerfile: multi-stage, distroless, jlink, non-root](02-devops-and-cloud/containers-k8s/03-dockerfile-best-practices/README.md) | Bài học | 🔲 |
-| CTR-04 | [JVM trong container](02-devops-and-cloud/containers-k8s/04-jvm-in-containers/README.md) | Bài học | 🔲 |
-| CTR-05 | [Docker networking](02-devops-and-cloud/containers-k8s/05-docker-networking/README.md) | Bài học | 🔲 |
-| CTR-06 | [Docker Compose cho môi trường dev](02-devops-and-cloud/containers-k8s/06-docker-compose-dev/README.md) | Bài học | 🔲 |
-| CICD-01 | [CI cơ bản với GitHub Actions](02-devops-and-cloud/ci-cd-pipelines/01-ci-github-actions/README.md) | Bài học | 🔲 |
-| CICD-02 | [Jenkins pipeline-as-code](02-devops-and-cloud/ci-cd-pipelines/02-jenkins-pipeline/README.md) | Bài học | 🔲 |
-| INC-09 | [@Transactional không có tác dụng (self-invocation)](03-production-troubleshooting/incident-labs/09-transactional-self-invocation/) | Incident lab | 🔲 |
-| INC-10 | [Cache stampede làm sập DB](03-production-troubleshooting/incident-labs/10-cache-stampede/) | Incident lab | 🔲 |
-| INC-11 | [Retry storm gây cascading failure](03-production-troubleshooting/incident-labs/11-retry-storm/) | Incident lab | 🔲 |
-| INC-12 | [CLOSE_WAIT tích tụ do không đóng connection](03-production-troubleshooting/incident-labs/12-close-wait-leak/) | Incident lab | 🔲 |
-| INC-13 | [Container OOMKilled dù heap còn trống](03-production-troubleshooting/incident-labs/13-container-oomkilled/) | Incident lab | 🔲 |
+| ARCH-06 | [Redis & caching strategies](01-software-engineering/backend-architecture/06-redis-caching-strategies/README.md) | Bài học | ✍️ |
+| ARCH-07 | [Cache stampede, hot key, penetration, avalanche](01-software-engineering/backend-architecture/07-cache-stampede-hot-key/README.md) | Bài học | ✍️ |
+| ARCH-08 | [Timeout, Retry, Backoff & Jitter](01-software-engineering/backend-architecture/08-timeout-retry-backoff/README.md) | Bài học | ✍️ |
+| ARCH-09 | [Circuit Breaker, Bulkhead, Rate limiter (Resilience4j)](01-software-engineering/backend-architecture/09-circuit-breaker-bulkhead/README.md) | Bài học | ✍️ |
+| ARCH-10 | [Layered, Hexagonal, Clean Architecture](01-software-engineering/backend-architecture/10-layered-hexagonal-clean/README.md) | Bài học | ✍️ |
+| ARCH-11 | [Modular monolith vs Microservices](01-software-engineering/backend-architecture/11-modular-monolith-vs-microservices/README.md) | Bài học | ✍️ |
+| PAT-01 | [Circuit Breaker](01-software-engineering/patterns/circuit-breaker.md) | Pattern card | ✍️ |
+| PAT-02 | [Retry with Exponential Backoff & Jitter](01-software-engineering/patterns/retry-exponential-backoff.md) | Pattern card | ✍️ |
+| PAT-03 | [Bulkhead](01-software-engineering/patterns/bulkhead.md) | Pattern card | ✍️ |
+| PAT-04 | [Timeout](01-software-engineering/patterns/timeout.md) | Pattern card | ✍️ |
+| PAT-05 | [Fallback & Graceful Degradation](01-software-engineering/patterns/fallback-graceful-degradation.md) | Pattern card | ✍️ |
+| PAT-06 | [Read Replicas](01-software-engineering/patterns/read-replicas.md) | Pattern card | ✍️ |
+| PAT-07 | [CQRS](01-software-engineering/patterns/cqrs.md) | Pattern card | ✍️ |
+| PAT-08 | [Event Sourcing](01-software-engineering/patterns/event-sourcing.md) | Pattern card | ✍️ |
+| PAT-09 | [Sharding / Partitioning](01-software-engineering/patterns/sharding.md) | Pattern card | ✍️ |
+| PAT-10 | [Fan-out on Write vs on Read](01-software-engineering/patterns/fan-out-write-vs-read.md) | Pattern card | ✍️ |
+| PAT-11 | [Cache-Aside](01-software-engineering/patterns/cache-aside.md) | Pattern card | ✍️ |
+| PAT-12 | [Write-Through Cache](01-software-engineering/patterns/write-through-cache.md) | Pattern card | ✍️ |
+| PAT-13 | [Write-Behind Cache](01-software-engineering/patterns/write-behind-cache.md) | Pattern card | ✍️ |
+| PAT-14 | [Saga](01-software-engineering/patterns/saga.md) | Pattern card | ✍️ |
+| PAT-15 | [Transactional Outbox](01-software-engineering/patterns/outbox.md) | Pattern card | ✍️ |
+| PAT-16 | [Competing Consumers](01-software-engineering/patterns/competing-consumers.md) | Pattern card | ✍️ |
+| PAT-17 | [Dead Letter Queue](01-software-engineering/patterns/dead-letter-queue.md) | Pattern card | ✍️ |
+| PAT-18 | [Idempotent Consumer & Message Deduplication](01-software-engineering/patterns/idempotent-consumer.md) | Pattern card | ✍️ |
+| PAT-19 | [Strangler Fig](01-software-engineering/patterns/strangler-fig.md) | Pattern card | ✍️ |
+| PAT-20 | [Rate Limiter](01-software-engineering/patterns/rate-limiter.md) | Pattern card | ✍️ |
+| CD-07 | [Modular Monolith vs Microservices](01-software-engineering/concept-decisions/monolith-vs-microservices.md) | Concept decision | ✍️ |
+| CD-08 | [Jenkins vs GitHub Actions](01-software-engineering/concept-decisions/jenkins-vs-github-actions.md) | Concept decision | ✍️ |
+| CTR-01 | [Container internals: namespaces & cgroups](02-devops-and-cloud/containers-k8s/01-namespaces-cgroups/README.md) | Bài học | ✍️ |
+| CTR-02 | [Image layers & OverlayFS](02-devops-and-cloud/containers-k8s/02-overlayfs-image-layers/README.md) | Bài học | ✍️ |
+| CTR-03 | [Dockerfile: multi-stage, distroless, jlink, non-root](02-devops-and-cloud/containers-k8s/03-dockerfile-best-practices/README.md) | Bài học | ✍️ |
+| CTR-04 | [JVM trong container](02-devops-and-cloud/containers-k8s/04-jvm-in-containers/README.md) | Bài học | ✍️ |
+| CTR-05 | [Docker networking](02-devops-and-cloud/containers-k8s/05-docker-networking/README.md) | Bài học | ✍️ |
+| CTR-06 | [Docker Compose cho môi trường dev](02-devops-and-cloud/containers-k8s/06-docker-compose-dev/README.md) | Bài học | ✍️ |
+| CICD-01 | [CI cơ bản với GitHub Actions](02-devops-and-cloud/ci-cd-pipelines/01-ci-github-actions/README.md) | Bài học | ✍️ |
+| CICD-02 | [Jenkins pipeline-as-code](02-devops-and-cloud/ci-cd-pipelines/02-jenkins-pipeline/README.md) | Bài học | ✍️ |
+| INC-09 | [@Transactional không có tác dụng (self-invocation)](03-production-troubleshooting/incident-labs/09-transactional-self-invocation/) | Incident lab | ✍️ |
+| INC-10 | [Cache stampede làm sập DB](03-production-troubleshooting/incident-labs/10-cache-stampede/) | Incident lab | ✍️ |
+| INC-11 | [Retry storm gây cascading failure](03-production-troubleshooting/incident-labs/11-retry-storm/) | Incident lab | ✍️ |
+| INC-12 | [CLOSE_WAIT tích tụ do không đóng connection](03-production-troubleshooting/incident-labs/12-close-wait-leak/) | Incident lab | ✍️ |
+| INC-13 | [Container OOMKilled dù heap còn trống](03-production-troubleshooting/incident-labs/13-container-oomkilled/) | Incident lab | ✍️ |
 
 ### Năm 1 · Q4 — 42 mục
 
 | ID | Bài | Loại | Status |
 | :--- | :--- | :--- | :---: |
-| DIST-01 | [8 Fallacies of Distributed Computing](01-software-engineering/distributed-systems/01-fallacies/README.md) | Bài học | 🔲 |
-| DIST-02 | [CAP & PACELC](01-software-engineering/distributed-systems/02-cap-pacelc/README.md) | Bài học | 🔲 |
-| DIST-03 | [Replication: leader-follower, multi-leader, leaderless](01-software-engineering/distributed-systems/03-replication-models/README.md) | Bài học | 🔲 |
-| DIST-04 | [Replication lag & read-your-writes](01-software-engineering/distributed-systems/04-replication-lag/README.md) | Bài học | 🔲 |
-| DIST-05 | [Partitioning & Consistent hashing](01-software-engineering/distributed-systems/05-partitioning-consistent-hashing/README.md) | Bài học | 🔲 |
-| DIST-06 | [Consensus & Raft](01-software-engineering/distributed-systems/06-raft-consensus/README.md) | Bài học | 🔲 |
-| DIST-07 | [Thời gian, đồng hồ & thứ tự](01-software-engineering/distributed-systems/07-time-clocks-ordering/README.md) | Bài học | 🔲 |
-| DIST-08 | [Kafka architecture](01-software-engineering/distributed-systems/08-kafka-architecture/README.md) | Bài học | 🔲 |
-| DIST-09 | [Kafka consumer groups & rebalancing](01-software-engineering/distributed-systems/09-kafka-consumer-groups/README.md) | Bài học | 🔲 |
-| DIST-10 | [At-most/at-least/exactly-once & idempotent consumer](01-software-engineering/distributed-systems/10-delivery-semantics/README.md) | Bài học | 🔲 |
-| DIST-11 | [Transactional Outbox & CDC](01-software-engineering/distributed-systems/11-outbox-pattern/README.md) | Bài học | 🔲 |
-| DIST-12 | [Saga: orchestration vs choreography](01-software-engineering/distributed-systems/12-saga-pattern/README.md) | Bài học | 🔲 |
-| DIST-13 | [CQRS & Event Sourcing](01-software-engineering/distributed-systems/13-cqrs-event-sourcing/README.md) | Bài học | 🔲 |
-| DIST-14 | [Distributed lock & fencing token](01-software-engineering/distributed-systems/14-distributed-lock-fencing/README.md) | Bài học | 🔲 |
-| SEC-01 | [OWASP Top 10 cho backend](01-software-engineering/security/01-owasp-top10-backend/README.md) | Bài học | 🔲 |
-| SEC-02 | [AuthN/AuthZ: OAuth2 & OIDC](01-software-engineering/security/02-authn-authz-oauth2-oidc/README.md) | Bài học | 🔲 |
-| SEC-03 | [JWT pitfalls](01-software-engineering/security/03-jwt-pitfalls/README.md) | Bài học | 🔲 |
-| SEC-04 | [Injection, XSS, CSRF](01-software-engineering/security/04-injection-xss-csrf/README.md) | Bài học | 🔲 |
-| SEC-05 | [Quản lý secret & cấu hình an toàn](01-software-engineering/security/05-secret-handling/README.md) | Bài học | 🔲 |
-| AI-02 | [Embeddings cơ bản](01-software-engineering/ai-engineering/02-embeddings-fundamentals/README.md) | Bài học | 🔲 |
-| AI-03 | [Chunking strategies](01-software-engineering/ai-engineering/03-chunking-strategies/README.md) | Bài học | 🔲 |
-| AI-04 | [Vector search với pgvector](01-software-engineering/ai-engineering/04-vector-search-pgvector/README.md) | Bài học | 🔲 |
-| SD-01 | [Framework & Back-of-envelope estimation](01-software-engineering/system-design/framework-estimation.md) | System design | 🔲 |
-| SD-02 | [URL Shortener](01-software-engineering/system-design/url-shortener.md) | System design | 🔲 |
-| SD-03 | [Rate Limiter](01-software-engineering/system-design/rate-limiter.md) | System design | 🔲 |
-| SD-04 | [Notification System](01-software-engineering/system-design/notification-system.md) | System design | 🔲 |
-| SD-05 | [Ticket Booking](01-software-engineering/system-design/ticket-booking.md) | System design | 🔲 |
-| SD-06 | [News Feed](01-software-engineering/system-design/news-feed.md) | System design | 🔲 |
-| SD-07 | [Payment System](01-software-engineering/system-design/payment-system.md) | System design | 🔲 |
-| CD-04 | [Distributed lock: Redis vs Database vs etcd](01-software-engineering/concept-decisions/redis-lock-vs-db-lock.md) | Concept decision | 🔲 |
-| CD-05 | [Kafka vs RabbitMQ](01-software-engineering/concept-decisions/kafka-vs-rabbitmq.md) | Concept decision | 🔲 |
-| CD-06 | [Saga: Orchestration vs Choreography](01-software-engineering/concept-decisions/saga-orchestration-vs-choreography.md) | Concept decision | 🔲 |
-| AWS-01 | [IAM & least privilege](02-devops-and-cloud/aws-cloud/01-iam-least-privilege/README.md) | Bài học | 🔲 |
-| AWS-02 | [VPC, subnet, route table, SG, NACL](02-devops-and-cloud/aws-cloud/02-vpc-networking/README.md) | Bài học | 🔲 |
-| AWS-03 | [EC2 & Auto Scaling](02-devops-and-cloud/aws-cloud/03-ec2-autoscaling/README.md) | Bài học | 🔲 |
-| AWS-04 | [RDS PostgreSQL](02-devops-and-cloud/aws-cloud/04-rds/README.md) | Bài học | 🔲 |
-| AWS-05 | [S3](02-devops-and-cloud/aws-cloud/05-s3/README.md) | Bài học | 🔲 |
-| AWS-06 | [ALB & Route 53](02-devops-and-cloud/aws-cloud/06-alb-route53/README.md) | Bài học | 🔲 |
-| AWS-07 | [CloudWatch: metrics, logs, alarms](02-devops-and-cloud/aws-cloud/07-cloudwatch/README.md) | Bài học | 🔲 |
-| AWS-08 | [Deploy Project 1 lên AWS bằng tay (ClickOps)](02-devops-and-cloud/aws-cloud/08-clickops-deploy/README.md) | Bài học | 🔲 |
-| INC-14 | [Kafka consumer rebalance liên tục](03-production-troubleshooting/incident-labs/14-kafka-rebalance-loop/) | Incident lab | 🔲 |
-| INC-15 | [Xử lý trùng message (trừ tiền 2 lần)](03-production-troubleshooting/incident-labs/15-duplicate-message-processing/) | Incident lab | 🔲 |
+| DIST-01 | [8 Fallacies of Distributed Computing](01-software-engineering/distributed-systems/01-fallacies/README.md) | Bài học | ✍️ |
+| DIST-02 | [CAP & PACELC](01-software-engineering/distributed-systems/02-cap-pacelc/README.md) | Bài học | ✍️ |
+| DIST-03 | [Replication: leader-follower, multi-leader, leaderless](01-software-engineering/distributed-systems/03-replication-models/README.md) | Bài học | ✍️ |
+| DIST-04 | [Replication lag & read-your-writes](01-software-engineering/distributed-systems/04-replication-lag/README.md) | Bài học | ✍️ |
+| DIST-05 | [Partitioning & Consistent hashing](01-software-engineering/distributed-systems/05-partitioning-consistent-hashing/README.md) | Bài học | ✍️ |
+| DIST-06 | [Consensus & Raft](01-software-engineering/distributed-systems/06-raft-consensus/README.md) | Bài học | ✍️ |
+| DIST-07 | [Thời gian, đồng hồ & thứ tự](01-software-engineering/distributed-systems/07-time-clocks-ordering/README.md) | Bài học | ✍️ |
+| DIST-08 | [Kafka architecture](01-software-engineering/distributed-systems/08-kafka-architecture/README.md) | Bài học | ✍️ |
+| DIST-09 | [Kafka consumer groups & rebalancing](01-software-engineering/distributed-systems/09-kafka-consumer-groups/README.md) | Bài học | ✍️ |
+| DIST-10 | [At-most/at-least/exactly-once & idempotent consumer](01-software-engineering/distributed-systems/10-delivery-semantics/README.md) | Bài học | ✍️ |
+| DIST-11 | [Transactional Outbox & CDC](01-software-engineering/distributed-systems/11-outbox-pattern/README.md) | Bài học | ✍️ |
+| DIST-12 | [Saga: orchestration vs choreography](01-software-engineering/distributed-systems/12-saga-pattern/README.md) | Bài học | ✍️ |
+| DIST-13 | [CQRS & Event Sourcing](01-software-engineering/distributed-systems/13-cqrs-event-sourcing/README.md) | Bài học | ✍️ |
+| DIST-14 | [Distributed lock & fencing token](01-software-engineering/distributed-systems/14-distributed-lock-fencing/README.md) | Bài học | ✍️ |
+| SEC-01 | [OWASP Top 10 cho backend](01-software-engineering/security/01-owasp-top10-backend/README.md) | Bài học | ✍️ |
+| SEC-02 | [AuthN/AuthZ: OAuth2 & OIDC](01-software-engineering/security/02-authn-authz-oauth2-oidc/README.md) | Bài học | ✍️ |
+| SEC-03 | [JWT pitfalls](01-software-engineering/security/03-jwt-pitfalls/README.md) | Bài học | ✍️ |
+| SEC-04 | [Injection, XSS, CSRF](01-software-engineering/security/04-injection-xss-csrf/README.md) | Bài học | ✍️ |
+| SEC-05 | [Quản lý secret & cấu hình an toàn](01-software-engineering/security/05-secret-handling/README.md) | Bài học | ✍️ |
+| AI-02 | [Embeddings cơ bản](01-software-engineering/ai-engineering/02-embeddings-fundamentals/README.md) | Bài học | ✍️ |
+| AI-03 | [Chunking strategies](01-software-engineering/ai-engineering/03-chunking-strategies/README.md) | Bài học | ✍️ |
+| AI-04 | [Vector search với pgvector](01-software-engineering/ai-engineering/04-vector-search-pgvector/README.md) | Bài học | ✍️ |
+| SD-01 | [Framework & Back-of-envelope estimation](01-software-engineering/system-design/framework-estimation.md) | System design | ✍️ |
+| SD-02 | [URL Shortener](01-software-engineering/system-design/url-shortener.md) | System design | ✍️ |
+| SD-03 | [Rate Limiter](01-software-engineering/system-design/rate-limiter.md) | System design | ✍️ |
+| SD-04 | [Notification System](01-software-engineering/system-design/notification-system.md) | System design | ✍️ |
+| SD-05 | [Ticket Booking](01-software-engineering/system-design/ticket-booking.md) | System design | ✍️ |
+| SD-06 | [News Feed](01-software-engineering/system-design/news-feed.md) | System design | ✍️ |
+| SD-07 | [Payment System](01-software-engineering/system-design/payment-system.md) | System design | ✍️ |
+| CD-04 | [Distributed lock: Redis vs Database vs etcd](01-software-engineering/concept-decisions/redis-lock-vs-db-lock.md) | Concept decision | ✍️ |
+| CD-05 | [Kafka vs RabbitMQ](01-software-engineering/concept-decisions/kafka-vs-rabbitmq.md) | Concept decision | ✍️ |
+| CD-06 | [Saga: Orchestration vs Choreography](01-software-engineering/concept-decisions/saga-orchestration-vs-choreography.md) | Concept decision | ✍️ |
+| AWS-01 | [IAM & least privilege](02-devops-and-cloud/aws-cloud/01-iam-least-privilege/README.md) | Bài học | ✍️ |
+| AWS-02 | [VPC, subnet, route table, SG, NACL](02-devops-and-cloud/aws-cloud/02-vpc-networking/README.md) | Bài học | ✍️ |
+| AWS-03 | [EC2 & Auto Scaling](02-devops-and-cloud/aws-cloud/03-ec2-autoscaling/README.md) | Bài học | ✍️ |
+| AWS-04 | [RDS PostgreSQL](02-devops-and-cloud/aws-cloud/04-rds/README.md) | Bài học | ✍️ |
+| AWS-05 | [S3](02-devops-and-cloud/aws-cloud/05-s3/README.md) | Bài học | ✍️ |
+| AWS-06 | [ALB & Route 53](02-devops-and-cloud/aws-cloud/06-alb-route53/README.md) | Bài học | ✍️ |
+| AWS-07 | [CloudWatch: metrics, logs, alarms](02-devops-and-cloud/aws-cloud/07-cloudwatch/README.md) | Bài học | ✍️ |
+| AWS-08 | [Deploy Project 1 lên AWS bằng tay (ClickOps)](02-devops-and-cloud/aws-cloud/08-clickops-deploy/README.md) | Bài học | ✍️ |
+| INC-14 | [Kafka consumer rebalance liên tục](03-production-troubleshooting/incident-labs/14-kafka-rebalance-loop/) | Incident lab | ✍️ |
+| INC-15 | [Xử lý trùng message (trừ tiền 2 lần)](03-production-troubleshooting/incident-labs/15-duplicate-message-processing/) | Incident lab | ✍️ |
 
 ### Năm 2 · Q1 — 13 mục
 
 | ID | Bài | Loại | Status |
 | :--- | :--- | :--- | :---: |
-| AI-05 | [Hybrid search: BM25 + vector](01-software-engineering/ai-engineering/05-hybrid-search-bm25/README.md) | Bài học | 🔲 |
-| AI-06 | [Reranking & đánh giá retrieval](01-software-engineering/ai-engineering/06-reranking-retrieval-eval/README.md) | Bài học | 🔲 |
-| CD-09 | [Terraform: Workspace vs Directory-per-env](01-software-engineering/concept-decisions/terraform-workspace-vs-directory.md) | Concept decision | 🔲 |
-| AWS-09 | [Cost awareness](02-devops-and-cloud/aws-cloud/09-cost-awareness/README.md) | Bài học | 🔲 |
-| IAC-01 | [Terraform core: provider, resource, lifecycle](02-devops-and-cloud/iac-terraform/01-terraform-core/README.md) | Bài học | 🔲 |
-| IAC-02 | [State, remote backend & locking](02-devops-and-cloud/iac-terraform/02-state-backend-locking/README.md) | Bài học | 🔲 |
-| IAC-03 | [Thiết kế module](02-devops-and-cloud/iac-terraform/03-modules-design/README.md) | Bài học | 🔲 |
-| IAC-04 | [Tổ chức multi-environment](02-devops-and-cloud/iac-terraform/04-multi-env-layout/README.md) | Bài học | 🔲 |
-| IAC-05 | [Drift, import & refactor](02-devops-and-cloud/iac-terraform/05-drift-import-refactor/README.md) | Bài học | 🔲 |
-| IAC-06 | [Ansible fundamentals](02-devops-and-cloud/iac-terraform/06-ansible-fundamentals/README.md) | Bài học | 🔲 |
-| IAC-07 | [Provisioning vs Configuration management vs Immutable image](02-devops-and-cloud/iac-terraform/07-provisioning-vs-config/README.md) | Bài học | 🔲 |
-| IAC-08 | [Secrets: Vault & AWS Secrets Manager](02-devops-and-cloud/iac-terraform/08-secrets-vault/README.md) | Bài học | 🔲 |
-| IAC-09 | [Kiến trúc tham chiếu AWS Multi-AZ bằng Terraform](02-devops-and-cloud/iac-terraform/09-aws-multi-az-architecture/README.md) | Bài học | 🔲 |
+| AI-05 | [Hybrid search: BM25 + vector](01-software-engineering/ai-engineering/05-hybrid-search-bm25/README.md) | Bài học | ✍️ |
+| AI-06 | [Reranking & đánh giá retrieval](01-software-engineering/ai-engineering/06-reranking-retrieval-eval/README.md) | Bài học | ✍️ |
+| CD-09 | [Terraform: Workspace vs Directory-per-env](01-software-engineering/concept-decisions/terraform-workspace-vs-directory.md) | Concept decision | ✍️ |
+| AWS-09 | [Cost awareness](02-devops-and-cloud/aws-cloud/09-cost-awareness/README.md) | Bài học | ✍️ |
+| IAC-01 | [Terraform core: provider, resource, lifecycle](02-devops-and-cloud/iac-terraform/01-terraform-core/README.md) | Bài học | ✍️ |
+| IAC-02 | [State, remote backend & locking](02-devops-and-cloud/iac-terraform/02-state-backend-locking/README.md) | Bài học | ✍️ |
+| IAC-03 | [Thiết kế module](02-devops-and-cloud/iac-terraform/03-modules-design/README.md) | Bài học | ✍️ |
+| IAC-04 | [Tổ chức multi-environment](02-devops-and-cloud/iac-terraform/04-multi-env-layout/README.md) | Bài học | ✍️ |
+| IAC-05 | [Drift, import & refactor](02-devops-and-cloud/iac-terraform/05-drift-import-refactor/README.md) | Bài học | ✍️ |
+| IAC-06 | [Ansible fundamentals](02-devops-and-cloud/iac-terraform/06-ansible-fundamentals/README.md) | Bài học | ✍️ |
+| IAC-07 | [Provisioning vs Configuration management vs Immutable image](02-devops-and-cloud/iac-terraform/07-provisioning-vs-config/README.md) | Bài học | ✍️ |
+| IAC-08 | [Secrets: Vault & AWS Secrets Manager](02-devops-and-cloud/iac-terraform/08-secrets-vault/README.md) | Bài học | ✍️ |
+| IAC-09 | [Kiến trúc tham chiếu AWS Multi-AZ bằng Terraform](02-devops-and-cloud/iac-terraform/09-aws-multi-az-architecture/README.md) | Bài học | ✍️ |
 
 ### Năm 2 · Q2 — 9 mục
 
 | ID | Bài | Loại | Status |
 | :--- | :--- | :--- | :---: |
-| AI-07 | [LLM trong production: latency, cost, caching](01-software-engineering/ai-engineering/07-llm-production/README.md) | Bài học | 🔲 |
-| CD-11 | [Rolling vs Blue-Green vs Canary](01-software-engineering/concept-decisions/deployment-strategy-choice.md) | Concept decision | 🔲 |
-| CICD-03 | [GitHub Actions nâng cao](02-devops-and-cloud/ci-cd-pipelines/03-gha-advanced/README.md) | Bài học | 🔲 |
-| CICD-04 | [OIDC từ CI tới AWS](02-devops-and-cloud/ci-cd-pipelines/04-oidc-to-aws/README.md) | Bài học | 🔲 |
-| CICD-05 | [Quality gates: lint, SAST, dependency scan](02-devops-and-cloud/ci-cd-pipelines/05-quality-gates/README.md) | Bài học | 🔲 |
-| CICD-07 | [Deployment strategies](02-devops-and-cloud/ci-cd-pipelines/07-deployment-strategies/README.md) | Bài học | 🔲 |
-| CICD-08 | [Feature flags](02-devops-and-cloud/ci-cd-pipelines/08-feature-flags/README.md) | Bài học | 🔲 |
-| CICD-09 | [Automated rollback](02-devops-and-cloud/ci-cd-pipelines/09-automated-rollback/README.md) | Bài học | 🔲 |
-| CICD-10 | [Database migration an toàn (Flyway, expand-contract)](02-devops-and-cloud/ci-cd-pipelines/10-db-migration-expand-contract/README.md) | Bài học | 🔲 |
+| AI-07 | [LLM trong production: latency, cost, caching](01-software-engineering/ai-engineering/07-llm-production/README.md) | Bài học | ✍️ |
+| CD-11 | [Rolling vs Blue-Green vs Canary](01-software-engineering/concept-decisions/deployment-strategy-choice.md) | Concept decision | ✍️ |
+| CICD-03 | [GitHub Actions nâng cao](02-devops-and-cloud/ci-cd-pipelines/03-gha-advanced/README.md) | Bài học | ✍️ |
+| CICD-04 | [OIDC từ CI tới AWS](02-devops-and-cloud/ci-cd-pipelines/04-oidc-to-aws/README.md) | Bài học | ✍️ |
+| CICD-05 | [Quality gates: lint, SAST, dependency scan](02-devops-and-cloud/ci-cd-pipelines/05-quality-gates/README.md) | Bài học | ✍️ |
+| CICD-07 | [Deployment strategies](02-devops-and-cloud/ci-cd-pipelines/07-deployment-strategies/README.md) | Bài học | ✍️ |
+| CICD-08 | [Feature flags](02-devops-and-cloud/ci-cd-pipelines/08-feature-flags/README.md) | Bài học | ✍️ |
+| CICD-09 | [Automated rollback](02-devops-and-cloud/ci-cd-pipelines/09-automated-rollback/README.md) | Bài học | ✍️ |
+| CICD-10 | [Database migration an toàn (Flyway, expand-contract)](02-devops-and-cloud/ci-cd-pipelines/10-db-migration-expand-contract/README.md) | Bài học | ✍️ |
 
 ### Năm 2 · Q3 — 16 mục
 
 | ID | Bài | Loại | Status |
 | :--- | :--- | :--- | :---: |
-| CD-10 | [Helm vs Kustomize](01-software-engineering/concept-decisions/helm-vs-kustomize.md) | Concept decision | 🔲 |
-| CTR-07 | [Kiến trúc Kubernetes](02-devops-and-cloud/containers-k8s/07-k8s-architecture/README.md) | Bài học | 🔲 |
-| CTR-08 | [Pod lifecycle & probes](02-devops-and-cloud/containers-k8s/08-pod-lifecycle-probes/README.md) | Bài học | 🔲 |
-| CTR-09 | [Deployment, StatefulSet, DaemonSet, Job](02-devops-and-cloud/containers-k8s/09-workloads/README.md) | Bài học | 🔲 |
-| CTR-10 | [Requests, Limits & QoS](02-devops-and-cloud/containers-k8s/10-requests-limits-qos/README.md) | Bài học | 🔲 |
-| CTR-11 | [Service, Ingress & CNI](02-devops-and-cloud/containers-k8s/11-services-ingress-cni/README.md) | Bài học | 🔲 |
-| CTR-13 | [Storage: PV, PVC, StorageClass](02-devops-and-cloud/containers-k8s/13-storage-pv-pvc/README.md) | Bài học | 🔲 |
-| CTR-14 | [ConfigMap, Secret, RBAC, ServiceAccount](02-devops-and-cloud/containers-k8s/14-config-secrets-rbac/README.md) | Bài học | 🔲 |
-| CTR-15 | [Helm charts](02-devops-and-cloud/containers-k8s/15-helm/README.md) | Bài học | 🔲 |
-| CTR-16 | [Kustomize](02-devops-and-cloud/containers-k8s/16-kustomize/README.md) | Bài học | 🔲 |
-| CTR-17 | [HPA, VPA & Cluster Autoscaler](02-devops-and-cloud/containers-k8s/17-hpa-autoscaling/README.md) | Bài học | 🔲 |
-| CTR-18 | [Debug Kubernetes](02-devops-and-cloud/containers-k8s/18-debugging-k8s/README.md) | Bài học | 🔲 |
-| CICD-11 | [GitOps với Argo CD](02-devops-and-cloud/ci-cd-pipelines/11-gitops-argocd/README.md) | Bài học | 🔲 |
-| INC-16 | [CrashLoopBackOff do liveness probe sai](03-production-troubleshooting/incident-labs/16-k8s-crashloop-probes/) | Incident lab | 🔲 |
-| INC-17 | [Latency cao do DNS trong Kubernetes (ndots)](03-production-troubleshooting/incident-labs/17-k8s-dns-latency/) | Incident lab | 🔲 |
-| INC-18 | [p99 latency cao do CPU throttling](03-production-troubleshooting/incident-labs/18-cpu-throttling-latency/) | Incident lab | 🔲 |
+| CD-10 | [Helm vs Kustomize](01-software-engineering/concept-decisions/helm-vs-kustomize.md) | Concept decision | ✍️ |
+| CTR-07 | [Kiến trúc Kubernetes](02-devops-and-cloud/containers-k8s/07-k8s-architecture/README.md) | Bài học | ✍️ |
+| CTR-08 | [Pod lifecycle & probes](02-devops-and-cloud/containers-k8s/08-pod-lifecycle-probes/README.md) | Bài học | ✍️ |
+| CTR-09 | [Deployment, StatefulSet, DaemonSet, Job](02-devops-and-cloud/containers-k8s/09-workloads/README.md) | Bài học | ✍️ |
+| CTR-10 | [Requests, Limits & QoS](02-devops-and-cloud/containers-k8s/10-requests-limits-qos/README.md) | Bài học | ✍️ |
+| CTR-11 | [Service, Ingress & CNI](02-devops-and-cloud/containers-k8s/11-services-ingress-cni/README.md) | Bài học | ✍️ |
+| CTR-13 | [Storage: PV, PVC, StorageClass](02-devops-and-cloud/containers-k8s/13-storage-pv-pvc/README.md) | Bài học | ✍️ |
+| CTR-14 | [ConfigMap, Secret, RBAC, ServiceAccount](02-devops-and-cloud/containers-k8s/14-config-secrets-rbac/README.md) | Bài học | ✍️ |
+| CTR-15 | [Helm charts](02-devops-and-cloud/containers-k8s/15-helm/README.md) | Bài học | ✍️ |
+| CTR-16 | [Kustomize](02-devops-and-cloud/containers-k8s/16-kustomize/README.md) | Bài học | ✍️ |
+| CTR-17 | [HPA, VPA & Cluster Autoscaler](02-devops-and-cloud/containers-k8s/17-hpa-autoscaling/README.md) | Bài học | ✍️ |
+| CTR-18 | [Debug Kubernetes](02-devops-and-cloud/containers-k8s/18-debugging-k8s/README.md) | Bài học | ✍️ |
+| CICD-11 | [GitOps với Argo CD](02-devops-and-cloud/ci-cd-pipelines/11-gitops-argocd/README.md) | Bài học | ✍️ |
+| INC-16 | [CrashLoopBackOff do liveness probe sai](03-production-troubleshooting/incident-labs/16-k8s-crashloop-probes/) | Incident lab | ✍️ |
+| INC-17 | [Latency cao do DNS trong Kubernetes (ndots)](03-production-troubleshooting/incident-labs/17-k8s-dns-latency/) | Incident lab | ✍️ |
+| INC-18 | [p99 latency cao do CPU throttling](03-production-troubleshooting/incident-labs/18-cpu-throttling-latency/) | Incident lab | ✍️ |
 
 ### Năm 2 · Q4 — 15 mục
 
 | ID | Bài | Loại | Status |
 | :--- | :--- | :--- | :---: |
-| AI-08 | [Prompt injection & guardrails](01-software-engineering/ai-engineering/08-prompt-injection-guardrails/README.md) | Bài học | 🔲 |
-| CTR-12 | [NetworkPolicy](02-devops-and-cloud/containers-k8s/12-networkpolicy/README.md) | Bài học | 🔲 |
-| CICD-06 | [Supply chain: SBOM, image signing](02-devops-and-cloud/ci-cd-pipelines/06-supply-chain-security/README.md) | Bài học | 🔲 |
-| OBS-01 | [Observability vs Monitoring & 3 trụ cột](02-devops-and-cloud/observability-sre/01-three-pillars/README.md) | Bài học | 🔲 |
-| OBS-02 | [Prometheus: pull model & PromQL](02-devops-and-cloud/observability-sre/02-prometheus-promql/README.md) | Bài học | 🔲 |
-| OBS-03 | [Cardinality & chi phí metric](02-devops-and-cloud/observability-sre/03-cardinality/README.md) | Bài học | 🔲 |
-| OBS-04 | [Grafana dashboards: RED & USE](02-devops-and-cloud/observability-sre/04-grafana-red-use/README.md) | Bài học | 🔲 |
-| OBS-05 | [Structured logging & Loki](02-devops-and-cloud/observability-sre/05-structured-logging-loki/README.md) | Bài học | 🔲 |
-| OBS-06 | [Distributed tracing với OpenTelemetry](02-devops-and-cloud/observability-sre/06-opentelemetry-tracing/README.md) | Bài học | 🔲 |
-| OBS-07 | [SLI, SLO, SLA & Error budget](02-devops-and-cloud/observability-sre/07-sli-slo-error-budget/README.md) | Bài học | 🔲 |
-| OBS-08 | [Alerting theo triệu chứng & burn rate](02-devops-and-cloud/observability-sre/08-symptom-based-alerting/README.md) | Bài học | 🔲 |
-| OBS-09 | [Runbook & on-call](02-devops-and-cloud/observability-sre/09-runbooks-oncall/README.md) | Bài học | 🔲 |
-| OBS-10 | [Incident management & blameless post-mortem](02-devops-and-cloud/observability-sre/10-incident-management/README.md) | Bài học | 🔲 |
-| OBS-11 | [Chaos engineering & game day](02-devops-and-cloud/observability-sre/11-chaos-engineering/README.md) | Bài học | 🔲 |
-| OBS-12 | [Capacity planning & load test quy mô lớn](02-devops-and-cloud/observability-sre/12-capacity-planning/README.md) | Bài học | 🔲 |
+| AI-08 | [Prompt injection & guardrails](01-software-engineering/ai-engineering/08-prompt-injection-guardrails/README.md) | Bài học | ✍️ |
+| CTR-12 | [NetworkPolicy](02-devops-and-cloud/containers-k8s/12-networkpolicy/README.md) | Bài học | ✍️ |
+| CICD-06 | [Supply chain: SBOM, image signing](02-devops-and-cloud/ci-cd-pipelines/06-supply-chain-security/README.md) | Bài học | ✍️ |
+| OBS-01 | [Observability vs Monitoring & 3 trụ cột](02-devops-and-cloud/observability-sre/01-three-pillars/README.md) | Bài học | ✍️ |
+| OBS-02 | [Prometheus: pull model & PromQL](02-devops-and-cloud/observability-sre/02-prometheus-promql/README.md) | Bài học | ✍️ |
+| OBS-03 | [Cardinality & chi phí metric](02-devops-and-cloud/observability-sre/03-cardinality/README.md) | Bài học | ✍️ |
+| OBS-04 | [Grafana dashboards: RED & USE](02-devops-and-cloud/observability-sre/04-grafana-red-use/README.md) | Bài học | ✍️ |
+| OBS-05 | [Structured logging & Loki](02-devops-and-cloud/observability-sre/05-structured-logging-loki/README.md) | Bài học | ✍️ |
+| OBS-06 | [Distributed tracing với OpenTelemetry](02-devops-and-cloud/observability-sre/06-opentelemetry-tracing/README.md) | Bài học | ✍️ |
+| OBS-07 | [SLI, SLO, SLA & Error budget](02-devops-and-cloud/observability-sre/07-sli-slo-error-budget/README.md) | Bài học | ✍️ |
+| OBS-08 | [Alerting theo triệu chứng & burn rate](02-devops-and-cloud/observability-sre/08-symptom-based-alerting/README.md) | Bài học | ✍️ |
+| OBS-09 | [Runbook & on-call](02-devops-and-cloud/observability-sre/09-runbooks-oncall/README.md) | Bài học | ✍️ |
+| OBS-10 | [Incident management & blameless post-mortem](02-devops-and-cloud/observability-sre/10-incident-management/README.md) | Bài học | ✍️ |
+| OBS-11 | [Chaos engineering & game day](02-devops-and-cloud/observability-sre/11-chaos-engineering/README.md) | Bài học | ✍️ |
+| OBS-12 | [Capacity planning & load test quy mô lớn](02-devops-and-cloud/observability-sre/12-capacity-planning/README.md) | Bài học | ✍️ |
 
 ### Năm 3 · Q1 — 3 mục
 
 | ID | Bài | Loại | Status |
 | :--- | :--- | :--- | :---: |
-| SEC-06 | [Threat modeling (STRIDE)](01-software-engineering/security/06-threat-modeling/README.md) | Bài học | 🔲 |
-| AI-09 | [Tool calling, Agents & MCP](01-software-engineering/ai-engineering/09-tool-calling-agents-mcp/README.md) | Bài học | 🔲 |
-| CTR-19 | [Operators & CRD](02-devops-and-cloud/containers-k8s/19-operators-crd/README.md) | Bài học | 🔲 |
+| SEC-06 | [Threat modeling (STRIDE)](01-software-engineering/security/06-threat-modeling/README.md) | Bài học | ✍️ |
+| AI-09 | [Tool calling, Agents & MCP](01-software-engineering/ai-engineering/09-tool-calling-agents-mcp/README.md) | Bài học | ✍️ |
+| CTR-19 | [Operators & CRD](02-devops-and-cloud/containers-k8s/19-operators-crd/README.md) | Bài học | ✍️ |
 
 ## 2. Theo chủ đề
 
@@ -466,93 +466,93 @@
 | ARCH-03 | [@Transactional: proxy & cạm bẫy](01-software-engineering/backend-architecture/03-transactional-pitfalls/README.md) | Năm 1 · Q3 | ✍️ |
 | ARCH-04 | [REST API design](01-software-engineering/backend-architecture/04-rest-api-design/README.md) | Năm 1 · Q3 | ✍️ |
 | ARCH-05 | [Error model, validation & versioning](01-software-engineering/backend-architecture/05-error-model-versioning/README.md) | Năm 1 · Q3 | ✍️ |
-| ARCH-06 | [Redis & caching strategies](01-software-engineering/backend-architecture/06-redis-caching-strategies/README.md) | Năm 1 · Q3 | 🔲 |
-| ARCH-07 | [Cache stampede, hot key, penetration, avalanche](01-software-engineering/backend-architecture/07-cache-stampede-hot-key/README.md) | Năm 1 · Q3 | 🔲 |
-| ARCH-08 | [Timeout, Retry, Backoff & Jitter](01-software-engineering/backend-architecture/08-timeout-retry-backoff/README.md) | Năm 1 · Q3 | 🔲 |
-| ARCH-09 | [Circuit Breaker, Bulkhead, Rate limiter (Resilience4j)](01-software-engineering/backend-architecture/09-circuit-breaker-bulkhead/README.md) | Năm 1 · Q3 | 🔲 |
-| ARCH-10 | [Layered, Hexagonal, Clean Architecture](01-software-engineering/backend-architecture/10-layered-hexagonal-clean/README.md) | Năm 1 · Q3 | 🔲 |
-| ARCH-11 | [Modular monolith vs Microservices](01-software-engineering/backend-architecture/11-modular-monolith-vs-microservices/README.md) | Năm 1 · Q3 | 🔲 |
+| ARCH-06 | [Redis & caching strategies](01-software-engineering/backend-architecture/06-redis-caching-strategies/README.md) | Năm 1 · Q3 | ✍️ |
+| ARCH-07 | [Cache stampede, hot key, penetration, avalanche](01-software-engineering/backend-architecture/07-cache-stampede-hot-key/README.md) | Năm 1 · Q3 | ✍️ |
+| ARCH-08 | [Timeout, Retry, Backoff & Jitter](01-software-engineering/backend-architecture/08-timeout-retry-backoff/README.md) | Năm 1 · Q3 | ✍️ |
+| ARCH-09 | [Circuit Breaker, Bulkhead, Rate limiter (Resilience4j)](01-software-engineering/backend-architecture/09-circuit-breaker-bulkhead/README.md) | Năm 1 · Q3 | ✍️ |
+| ARCH-10 | [Layered, Hexagonal, Clean Architecture](01-software-engineering/backend-architecture/10-layered-hexagonal-clean/README.md) | Năm 1 · Q3 | ✍️ |
+| ARCH-11 | [Modular monolith vs Microservices](01-software-engineering/backend-architecture/11-modular-monolith-vs-microservices/README.md) | Năm 1 · Q3 | ✍️ |
 
 ### DIST — Distributed Systems · [`01-software-engineering/distributed-systems/`](01-software-engineering/distributed-systems/README.md)
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| DIST-01 | [8 Fallacies of Distributed Computing](01-software-engineering/distributed-systems/01-fallacies/README.md) | Năm 1 · Q4 | 🔲 |
-| DIST-02 | [CAP & PACELC](01-software-engineering/distributed-systems/02-cap-pacelc/README.md) | Năm 1 · Q4 | 🔲 |
-| DIST-03 | [Replication: leader-follower, multi-leader, leaderless](01-software-engineering/distributed-systems/03-replication-models/README.md) | Năm 1 · Q4 | 🔲 |
-| DIST-04 | [Replication lag & read-your-writes](01-software-engineering/distributed-systems/04-replication-lag/README.md) | Năm 1 · Q4 | 🔲 |
-| DIST-05 | [Partitioning & Consistent hashing](01-software-engineering/distributed-systems/05-partitioning-consistent-hashing/README.md) | Năm 1 · Q4 | 🔲 |
-| DIST-06 | [Consensus & Raft](01-software-engineering/distributed-systems/06-raft-consensus/README.md) | Năm 1 · Q4 | 🔲 |
-| DIST-07 | [Thời gian, đồng hồ & thứ tự](01-software-engineering/distributed-systems/07-time-clocks-ordering/README.md) | Năm 1 · Q4 | 🔲 |
-| DIST-08 | [Kafka architecture](01-software-engineering/distributed-systems/08-kafka-architecture/README.md) | Năm 1 · Q4 | 🔲 |
-| DIST-09 | [Kafka consumer groups & rebalancing](01-software-engineering/distributed-systems/09-kafka-consumer-groups/README.md) | Năm 1 · Q4 | 🔲 |
-| DIST-10 | [At-most/at-least/exactly-once & idempotent consumer](01-software-engineering/distributed-systems/10-delivery-semantics/README.md) | Năm 1 · Q4 | 🔲 |
-| DIST-11 | [Transactional Outbox & CDC](01-software-engineering/distributed-systems/11-outbox-pattern/README.md) | Năm 1 · Q4 | 🔲 |
-| DIST-12 | [Saga: orchestration vs choreography](01-software-engineering/distributed-systems/12-saga-pattern/README.md) | Năm 1 · Q4 | 🔲 |
-| DIST-13 | [CQRS & Event Sourcing](01-software-engineering/distributed-systems/13-cqrs-event-sourcing/README.md) | Năm 1 · Q4 | 🔲 |
-| DIST-14 | [Distributed lock & fencing token](01-software-engineering/distributed-systems/14-distributed-lock-fencing/README.md) | Năm 1 · Q4 | 🔲 |
+| DIST-01 | [8 Fallacies of Distributed Computing](01-software-engineering/distributed-systems/01-fallacies/README.md) | Năm 1 · Q4 | ✍️ |
+| DIST-02 | [CAP & PACELC](01-software-engineering/distributed-systems/02-cap-pacelc/README.md) | Năm 1 · Q4 | ✍️ |
+| DIST-03 | [Replication: leader-follower, multi-leader, leaderless](01-software-engineering/distributed-systems/03-replication-models/README.md) | Năm 1 · Q4 | ✍️ |
+| DIST-04 | [Replication lag & read-your-writes](01-software-engineering/distributed-systems/04-replication-lag/README.md) | Năm 1 · Q4 | ✍️ |
+| DIST-05 | [Partitioning & Consistent hashing](01-software-engineering/distributed-systems/05-partitioning-consistent-hashing/README.md) | Năm 1 · Q4 | ✍️ |
+| DIST-06 | [Consensus & Raft](01-software-engineering/distributed-systems/06-raft-consensus/README.md) | Năm 1 · Q4 | ✍️ |
+| DIST-07 | [Thời gian, đồng hồ & thứ tự](01-software-engineering/distributed-systems/07-time-clocks-ordering/README.md) | Năm 1 · Q4 | ✍️ |
+| DIST-08 | [Kafka architecture](01-software-engineering/distributed-systems/08-kafka-architecture/README.md) | Năm 1 · Q4 | ✍️ |
+| DIST-09 | [Kafka consumer groups & rebalancing](01-software-engineering/distributed-systems/09-kafka-consumer-groups/README.md) | Năm 1 · Q4 | ✍️ |
+| DIST-10 | [At-most/at-least/exactly-once & idempotent consumer](01-software-engineering/distributed-systems/10-delivery-semantics/README.md) | Năm 1 · Q4 | ✍️ |
+| DIST-11 | [Transactional Outbox & CDC](01-software-engineering/distributed-systems/11-outbox-pattern/README.md) | Năm 1 · Q4 | ✍️ |
+| DIST-12 | [Saga: orchestration vs choreography](01-software-engineering/distributed-systems/12-saga-pattern/README.md) | Năm 1 · Q4 | ✍️ |
+| DIST-13 | [CQRS & Event Sourcing](01-software-engineering/distributed-systems/13-cqrs-event-sourcing/README.md) | Năm 1 · Q4 | ✍️ |
+| DIST-14 | [Distributed lock & fencing token](01-software-engineering/distributed-systems/14-distributed-lock-fencing/README.md) | Năm 1 · Q4 | ✍️ |
 
 ### SEC — Application Security · [`01-software-engineering/security/`](01-software-engineering/security/README.md)
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| SEC-01 | [OWASP Top 10 cho backend](01-software-engineering/security/01-owasp-top10-backend/README.md) | Năm 1 · Q4 | 🔲 |
-| SEC-02 | [AuthN/AuthZ: OAuth2 & OIDC](01-software-engineering/security/02-authn-authz-oauth2-oidc/README.md) | Năm 1 · Q4 | 🔲 |
-| SEC-03 | [JWT pitfalls](01-software-engineering/security/03-jwt-pitfalls/README.md) | Năm 1 · Q4 | 🔲 |
-| SEC-04 | [Injection, XSS, CSRF](01-software-engineering/security/04-injection-xss-csrf/README.md) | Năm 1 · Q4 | 🔲 |
-| SEC-05 | [Quản lý secret & cấu hình an toàn](01-software-engineering/security/05-secret-handling/README.md) | Năm 1 · Q4 | 🔲 |
-| SEC-06 | [Threat modeling (STRIDE)](01-software-engineering/security/06-threat-modeling/README.md) | Năm 3 · Q1 | 🔲 |
+| SEC-01 | [OWASP Top 10 cho backend](01-software-engineering/security/01-owasp-top10-backend/README.md) | Năm 1 · Q4 | ✍️ |
+| SEC-02 | [AuthN/AuthZ: OAuth2 & OIDC](01-software-engineering/security/02-authn-authz-oauth2-oidc/README.md) | Năm 1 · Q4 | ✍️ |
+| SEC-03 | [JWT pitfalls](01-software-engineering/security/03-jwt-pitfalls/README.md) | Năm 1 · Q4 | ✍️ |
+| SEC-04 | [Injection, XSS, CSRF](01-software-engineering/security/04-injection-xss-csrf/README.md) | Năm 1 · Q4 | ✍️ |
+| SEC-05 | [Quản lý secret & cấu hình an toàn](01-software-engineering/security/05-secret-handling/README.md) | Năm 1 · Q4 | ✍️ |
+| SEC-06 | [Threat modeling (STRIDE)](01-software-engineering/security/06-threat-modeling/README.md) | Năm 3 · Q1 | ✍️ |
 
 ### AI — AI Engineering · [`01-software-engineering/ai-engineering/`](01-software-engineering/ai-engineering/README.md)
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
 | AI-01 | [AI-assisted development playbook](01-software-engineering/ai-engineering/01-ai-assisted-dev-playbook/README.md) | Năm 1 · Q1 | ✍️ |
-| AI-02 | [Embeddings cơ bản](01-software-engineering/ai-engineering/02-embeddings-fundamentals/README.md) | Năm 1 · Q4 | 🔲 |
-| AI-03 | [Chunking strategies](01-software-engineering/ai-engineering/03-chunking-strategies/README.md) | Năm 1 · Q4 | 🔲 |
-| AI-04 | [Vector search với pgvector](01-software-engineering/ai-engineering/04-vector-search-pgvector/README.md) | Năm 1 · Q4 | 🔲 |
-| AI-05 | [Hybrid search: BM25 + vector](01-software-engineering/ai-engineering/05-hybrid-search-bm25/README.md) | Năm 2 · Q1 | 🔲 |
-| AI-06 | [Reranking & đánh giá retrieval](01-software-engineering/ai-engineering/06-reranking-retrieval-eval/README.md) | Năm 2 · Q1 | 🔲 |
-| AI-07 | [LLM trong production: latency, cost, caching](01-software-engineering/ai-engineering/07-llm-production/README.md) | Năm 2 · Q2 | 🔲 |
-| AI-08 | [Prompt injection & guardrails](01-software-engineering/ai-engineering/08-prompt-injection-guardrails/README.md) | Năm 2 · Q4 | 🔲 |
-| AI-09 | [Tool calling, Agents & MCP](01-software-engineering/ai-engineering/09-tool-calling-agents-mcp/README.md) | Năm 3 · Q1 | 🔲 |
+| AI-02 | [Embeddings cơ bản](01-software-engineering/ai-engineering/02-embeddings-fundamentals/README.md) | Năm 1 · Q4 | ✍️ |
+| AI-03 | [Chunking strategies](01-software-engineering/ai-engineering/03-chunking-strategies/README.md) | Năm 1 · Q4 | ✍️ |
+| AI-04 | [Vector search với pgvector](01-software-engineering/ai-engineering/04-vector-search-pgvector/README.md) | Năm 1 · Q4 | ✍️ |
+| AI-05 | [Hybrid search: BM25 + vector](01-software-engineering/ai-engineering/05-hybrid-search-bm25/README.md) | Năm 2 · Q1 | ✍️ |
+| AI-06 | [Reranking & đánh giá retrieval](01-software-engineering/ai-engineering/06-reranking-retrieval-eval/README.md) | Năm 2 · Q1 | ✍️ |
+| AI-07 | [LLM trong production: latency, cost, caching](01-software-engineering/ai-engineering/07-llm-production/README.md) | Năm 2 · Q2 | ✍️ |
+| AI-08 | [Prompt injection & guardrails](01-software-engineering/ai-engineering/08-prompt-injection-guardrails/README.md) | Năm 2 · Q4 | ✍️ |
+| AI-09 | [Tool calling, Agents & MCP](01-software-engineering/ai-engineering/09-tool-calling-agents-mcp/README.md) | Năm 3 · Q1 | ✍️ |
 
 ### SD — System Design · [`01-software-engineering/system-design/`](01-software-engineering/system-design/README.md)
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| SD-01 | [Framework & Back-of-envelope estimation](01-software-engineering/system-design/framework-estimation.md) | Năm 1 · Q4 | 🔲 |
-| SD-02 | [URL Shortener](01-software-engineering/system-design/url-shortener.md) | Năm 1 · Q4 | 🔲 |
-| SD-03 | [Rate Limiter](01-software-engineering/system-design/rate-limiter.md) | Năm 1 · Q4 | 🔲 |
-| SD-04 | [Notification System](01-software-engineering/system-design/notification-system.md) | Năm 1 · Q4 | 🔲 |
-| SD-05 | [Ticket Booking](01-software-engineering/system-design/ticket-booking.md) | Năm 1 · Q4 | 🔲 |
-| SD-06 | [News Feed](01-software-engineering/system-design/news-feed.md) | Năm 1 · Q4 | 🔲 |
-| SD-07 | [Payment System](01-software-engineering/system-design/payment-system.md) | Năm 1 · Q4 | 🔲 |
+| SD-01 | [Framework & Back-of-envelope estimation](01-software-engineering/system-design/framework-estimation.md) | Năm 1 · Q4 | ✍️ |
+| SD-02 | [URL Shortener](01-software-engineering/system-design/url-shortener.md) | Năm 1 · Q4 | ✍️ |
+| SD-03 | [Rate Limiter](01-software-engineering/system-design/rate-limiter.md) | Năm 1 · Q4 | ✍️ |
+| SD-04 | [Notification System](01-software-engineering/system-design/notification-system.md) | Năm 1 · Q4 | ✍️ |
+| SD-05 | [Ticket Booking](01-software-engineering/system-design/ticket-booking.md) | Năm 1 · Q4 | ✍️ |
+| SD-06 | [News Feed](01-software-engineering/system-design/news-feed.md) | Năm 1 · Q4 | ✍️ |
+| SD-07 | [Payment System](01-software-engineering/system-design/payment-system.md) | Năm 1 · Q4 | ✍️ |
 
 ### PAT — Patterns · [`01-software-engineering/patterns/`](01-software-engineering/patterns/README.md)
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| PAT-01 | [Circuit Breaker](01-software-engineering/patterns/circuit-breaker.md) | Năm 1 · Q3 | 🔲 |
-| PAT-02 | [Retry with Exponential Backoff & Jitter](01-software-engineering/patterns/retry-exponential-backoff.md) | Năm 1 · Q3 | 🔲 |
-| PAT-03 | [Bulkhead](01-software-engineering/patterns/bulkhead.md) | Năm 1 · Q3 | 🔲 |
-| PAT-04 | [Timeout](01-software-engineering/patterns/timeout.md) | Năm 1 · Q3 | 🔲 |
-| PAT-05 | [Fallback & Graceful Degradation](01-software-engineering/patterns/fallback-graceful-degradation.md) | Năm 1 · Q3 | 🔲 |
-| PAT-06 | [Read Replicas](01-software-engineering/patterns/read-replicas.md) | Năm 1 · Q3 | 🔲 |
-| PAT-07 | [CQRS](01-software-engineering/patterns/cqrs.md) | Năm 1 · Q3 | 🔲 |
-| PAT-08 | [Event Sourcing](01-software-engineering/patterns/event-sourcing.md) | Năm 1 · Q3 | 🔲 |
-| PAT-09 | [Sharding / Partitioning](01-software-engineering/patterns/sharding.md) | Năm 1 · Q3 | 🔲 |
-| PAT-10 | [Fan-out on Write vs on Read](01-software-engineering/patterns/fan-out-write-vs-read.md) | Năm 1 · Q3 | 🔲 |
-| PAT-11 | [Cache-Aside](01-software-engineering/patterns/cache-aside.md) | Năm 1 · Q3 | 🔲 |
-| PAT-12 | [Write-Through Cache](01-software-engineering/patterns/write-through-cache.md) | Năm 1 · Q3 | 🔲 |
-| PAT-13 | [Write-Behind Cache](01-software-engineering/patterns/write-behind-cache.md) | Năm 1 · Q3 | 🔲 |
-| PAT-14 | [Saga](01-software-engineering/patterns/saga.md) | Năm 1 · Q3 | 🔲 |
-| PAT-15 | [Transactional Outbox](01-software-engineering/patterns/outbox.md) | Năm 1 · Q3 | 🔲 |
-| PAT-16 | [Competing Consumers](01-software-engineering/patterns/competing-consumers.md) | Năm 1 · Q3 | 🔲 |
-| PAT-17 | [Dead Letter Queue](01-software-engineering/patterns/dead-letter-queue.md) | Năm 1 · Q3 | 🔲 |
-| PAT-18 | [Idempotent Consumer & Message Deduplication](01-software-engineering/patterns/idempotent-consumer.md) | Năm 1 · Q3 | 🔲 |
-| PAT-19 | [Strangler Fig](01-software-engineering/patterns/strangler-fig.md) | Năm 1 · Q3 | 🔲 |
-| PAT-20 | [Rate Limiter](01-software-engineering/patterns/rate-limiter.md) | Năm 1 · Q3 | 🔲 |
+| PAT-01 | [Circuit Breaker](01-software-engineering/patterns/circuit-breaker.md) | Năm 1 · Q3 | ✍️ |
+| PAT-02 | [Retry with Exponential Backoff & Jitter](01-software-engineering/patterns/retry-exponential-backoff.md) | Năm 1 · Q3 | ✍️ |
+| PAT-03 | [Bulkhead](01-software-engineering/patterns/bulkhead.md) | Năm 1 · Q3 | ✍️ |
+| PAT-04 | [Timeout](01-software-engineering/patterns/timeout.md) | Năm 1 · Q3 | ✍️ |
+| PAT-05 | [Fallback & Graceful Degradation](01-software-engineering/patterns/fallback-graceful-degradation.md) | Năm 1 · Q3 | ✍️ |
+| PAT-06 | [Read Replicas](01-software-engineering/patterns/read-replicas.md) | Năm 1 · Q3 | ✍️ |
+| PAT-07 | [CQRS](01-software-engineering/patterns/cqrs.md) | Năm 1 · Q3 | ✍️ |
+| PAT-08 | [Event Sourcing](01-software-engineering/patterns/event-sourcing.md) | Năm 1 · Q3 | ✍️ |
+| PAT-09 | [Sharding / Partitioning](01-software-engineering/patterns/sharding.md) | Năm 1 · Q3 | ✍️ |
+| PAT-10 | [Fan-out on Write vs on Read](01-software-engineering/patterns/fan-out-write-vs-read.md) | Năm 1 · Q3 | ✍️ |
+| PAT-11 | [Cache-Aside](01-software-engineering/patterns/cache-aside.md) | Năm 1 · Q3 | ✍️ |
+| PAT-12 | [Write-Through Cache](01-software-engineering/patterns/write-through-cache.md) | Năm 1 · Q3 | ✍️ |
+| PAT-13 | [Write-Behind Cache](01-software-engineering/patterns/write-behind-cache.md) | Năm 1 · Q3 | ✍️ |
+| PAT-14 | [Saga](01-software-engineering/patterns/saga.md) | Năm 1 · Q3 | ✍️ |
+| PAT-15 | [Transactional Outbox](01-software-engineering/patterns/outbox.md) | Năm 1 · Q3 | ✍️ |
+| PAT-16 | [Competing Consumers](01-software-engineering/patterns/competing-consumers.md) | Năm 1 · Q3 | ✍️ |
+| PAT-17 | [Dead Letter Queue](01-software-engineering/patterns/dead-letter-queue.md) | Năm 1 · Q3 | ✍️ |
+| PAT-18 | [Idempotent Consumer & Message Deduplication](01-software-engineering/patterns/idempotent-consumer.md) | Năm 1 · Q3 | ✍️ |
+| PAT-19 | [Strangler Fig](01-software-engineering/patterns/strangler-fig.md) | Năm 1 · Q3 | ✍️ |
+| PAT-20 | [Rate Limiter](01-software-engineering/patterns/rate-limiter.md) | Năm 1 · Q3 | ✍️ |
 
 ### CD — Concept Decisions · [`01-software-engineering/concept-decisions/`](01-software-engineering/concept-decisions/README.md)
 
@@ -561,14 +561,14 @@
 | CD-01 | [Chọn Isolation Level: READ COMMITTED vs REPEATABLE READ vs SERIALIZABLE](01-software-engineering/concept-decisions/isolation-level-choice.md) | Năm 1 · Q2 | ✍️ |
 | CD-02 | [Pool sizing: nhỏ vs lớn](01-software-engineering/concept-decisions/connection-pool-sizing.md) | Năm 1 · Q2 | ✍️ |
 | CD-03 | [Virtual Threads vs Platform Thread Pool](01-software-engineering/concept-decisions/virtual-vs-platform-threads.md) | Năm 1 · Q2 | ✍️ |
-| CD-04 | [Distributed lock: Redis vs Database vs etcd](01-software-engineering/concept-decisions/redis-lock-vs-db-lock.md) | Năm 1 · Q4 | 🔲 |
-| CD-05 | [Kafka vs RabbitMQ](01-software-engineering/concept-decisions/kafka-vs-rabbitmq.md) | Năm 1 · Q4 | 🔲 |
-| CD-06 | [Saga: Orchestration vs Choreography](01-software-engineering/concept-decisions/saga-orchestration-vs-choreography.md) | Năm 1 · Q4 | 🔲 |
-| CD-07 | [Modular Monolith vs Microservices](01-software-engineering/concept-decisions/monolith-vs-microservices.md) | Năm 1 · Q3 | 🔲 |
-| CD-08 | [Jenkins vs GitHub Actions](01-software-engineering/concept-decisions/jenkins-vs-github-actions.md) | Năm 1 · Q3 | 🔲 |
-| CD-09 | [Terraform: Workspace vs Directory-per-env](01-software-engineering/concept-decisions/terraform-workspace-vs-directory.md) | Năm 2 · Q1 | 🔲 |
-| CD-10 | [Helm vs Kustomize](01-software-engineering/concept-decisions/helm-vs-kustomize.md) | Năm 2 · Q3 | 🔲 |
-| CD-11 | [Rolling vs Blue-Green vs Canary](01-software-engineering/concept-decisions/deployment-strategy-choice.md) | Năm 2 · Q2 | 🔲 |
+| CD-04 | [Distributed lock: Redis vs Database vs etcd](01-software-engineering/concept-decisions/redis-lock-vs-db-lock.md) | Năm 1 · Q4 | ✍️ |
+| CD-05 | [Kafka vs RabbitMQ](01-software-engineering/concept-decisions/kafka-vs-rabbitmq.md) | Năm 1 · Q4 | ✍️ |
+| CD-06 | [Saga: Orchestration vs Choreography](01-software-engineering/concept-decisions/saga-orchestration-vs-choreography.md) | Năm 1 · Q4 | ✍️ |
+| CD-07 | [Modular Monolith vs Microservices](01-software-engineering/concept-decisions/monolith-vs-microservices.md) | Năm 1 · Q3 | ✍️ |
+| CD-08 | [Jenkins vs GitHub Actions](01-software-engineering/concept-decisions/jenkins-vs-github-actions.md) | Năm 1 · Q3 | ✍️ |
+| CD-09 | [Terraform: Workspace vs Directory-per-env](01-software-engineering/concept-decisions/terraform-workspace-vs-directory.md) | Năm 2 · Q1 | ✍️ |
+| CD-10 | [Helm vs Kustomize](01-software-engineering/concept-decisions/helm-vs-kustomize.md) | Năm 2 · Q3 | ✍️ |
+| CD-11 | [Rolling vs Blue-Green vs Canary](01-software-engineering/concept-decisions/deployment-strategy-choice.md) | Năm 2 · Q2 | ✍️ |
 
 ### LNX — Linux & Networking · [`02-devops-and-cloud/linux-networking/`](02-devops-and-cloud/linux-networking/README.md)
 
@@ -594,86 +594,86 @@
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| CTR-01 | [Container internals: namespaces & cgroups](02-devops-and-cloud/containers-k8s/01-namespaces-cgroups/README.md) | Năm 1 · Q3 | 🔲 |
-| CTR-02 | [Image layers & OverlayFS](02-devops-and-cloud/containers-k8s/02-overlayfs-image-layers/README.md) | Năm 1 · Q3 | 🔲 |
-| CTR-03 | [Dockerfile: multi-stage, distroless, jlink, non-root](02-devops-and-cloud/containers-k8s/03-dockerfile-best-practices/README.md) | Năm 1 · Q3 | 🔲 |
-| CTR-04 | [JVM trong container](02-devops-and-cloud/containers-k8s/04-jvm-in-containers/README.md) | Năm 1 · Q3 | 🔲 |
-| CTR-05 | [Docker networking](02-devops-and-cloud/containers-k8s/05-docker-networking/README.md) | Năm 1 · Q3 | 🔲 |
-| CTR-06 | [Docker Compose cho môi trường dev](02-devops-and-cloud/containers-k8s/06-docker-compose-dev/README.md) | Năm 1 · Q3 | 🔲 |
-| CTR-07 | [Kiến trúc Kubernetes](02-devops-and-cloud/containers-k8s/07-k8s-architecture/README.md) | Năm 2 · Q3 | 🔲 |
-| CTR-08 | [Pod lifecycle & probes](02-devops-and-cloud/containers-k8s/08-pod-lifecycle-probes/README.md) | Năm 2 · Q3 | 🔲 |
-| CTR-09 | [Deployment, StatefulSet, DaemonSet, Job](02-devops-and-cloud/containers-k8s/09-workloads/README.md) | Năm 2 · Q3 | 🔲 |
-| CTR-10 | [Requests, Limits & QoS](02-devops-and-cloud/containers-k8s/10-requests-limits-qos/README.md) | Năm 2 · Q3 | 🔲 |
-| CTR-11 | [Service, Ingress & CNI](02-devops-and-cloud/containers-k8s/11-services-ingress-cni/README.md) | Năm 2 · Q3 | 🔲 |
-| CTR-12 | [NetworkPolicy](02-devops-and-cloud/containers-k8s/12-networkpolicy/README.md) | Năm 2 · Q4 | 🔲 |
-| CTR-13 | [Storage: PV, PVC, StorageClass](02-devops-and-cloud/containers-k8s/13-storage-pv-pvc/README.md) | Năm 2 · Q3 | 🔲 |
-| CTR-14 | [ConfigMap, Secret, RBAC, ServiceAccount](02-devops-and-cloud/containers-k8s/14-config-secrets-rbac/README.md) | Năm 2 · Q3 | 🔲 |
-| CTR-15 | [Helm charts](02-devops-and-cloud/containers-k8s/15-helm/README.md) | Năm 2 · Q3 | 🔲 |
-| CTR-16 | [Kustomize](02-devops-and-cloud/containers-k8s/16-kustomize/README.md) | Năm 2 · Q3 | 🔲 |
-| CTR-17 | [HPA, VPA & Cluster Autoscaler](02-devops-and-cloud/containers-k8s/17-hpa-autoscaling/README.md) | Năm 2 · Q3 | 🔲 |
-| CTR-18 | [Debug Kubernetes](02-devops-and-cloud/containers-k8s/18-debugging-k8s/README.md) | Năm 2 · Q3 | 🔲 |
-| CTR-19 | [Operators & CRD](02-devops-and-cloud/containers-k8s/19-operators-crd/README.md) | Năm 3 · Q1 | 🔲 |
+| CTR-01 | [Container internals: namespaces & cgroups](02-devops-and-cloud/containers-k8s/01-namespaces-cgroups/README.md) | Năm 1 · Q3 | ✍️ |
+| CTR-02 | [Image layers & OverlayFS](02-devops-and-cloud/containers-k8s/02-overlayfs-image-layers/README.md) | Năm 1 · Q3 | ✍️ |
+| CTR-03 | [Dockerfile: multi-stage, distroless, jlink, non-root](02-devops-and-cloud/containers-k8s/03-dockerfile-best-practices/README.md) | Năm 1 · Q3 | ✍️ |
+| CTR-04 | [JVM trong container](02-devops-and-cloud/containers-k8s/04-jvm-in-containers/README.md) | Năm 1 · Q3 | ✍️ |
+| CTR-05 | [Docker networking](02-devops-and-cloud/containers-k8s/05-docker-networking/README.md) | Năm 1 · Q3 | ✍️ |
+| CTR-06 | [Docker Compose cho môi trường dev](02-devops-and-cloud/containers-k8s/06-docker-compose-dev/README.md) | Năm 1 · Q3 | ✍️ |
+| CTR-07 | [Kiến trúc Kubernetes](02-devops-and-cloud/containers-k8s/07-k8s-architecture/README.md) | Năm 2 · Q3 | ✍️ |
+| CTR-08 | [Pod lifecycle & probes](02-devops-and-cloud/containers-k8s/08-pod-lifecycle-probes/README.md) | Năm 2 · Q3 | ✍️ |
+| CTR-09 | [Deployment, StatefulSet, DaemonSet, Job](02-devops-and-cloud/containers-k8s/09-workloads/README.md) | Năm 2 · Q3 | ✍️ |
+| CTR-10 | [Requests, Limits & QoS](02-devops-and-cloud/containers-k8s/10-requests-limits-qos/README.md) | Năm 2 · Q3 | ✍️ |
+| CTR-11 | [Service, Ingress & CNI](02-devops-and-cloud/containers-k8s/11-services-ingress-cni/README.md) | Năm 2 · Q3 | ✍️ |
+| CTR-12 | [NetworkPolicy](02-devops-and-cloud/containers-k8s/12-networkpolicy/README.md) | Năm 2 · Q4 | ✍️ |
+| CTR-13 | [Storage: PV, PVC, StorageClass](02-devops-and-cloud/containers-k8s/13-storage-pv-pvc/README.md) | Năm 2 · Q3 | ✍️ |
+| CTR-14 | [ConfigMap, Secret, RBAC, ServiceAccount](02-devops-and-cloud/containers-k8s/14-config-secrets-rbac/README.md) | Năm 2 · Q3 | ✍️ |
+| CTR-15 | [Helm charts](02-devops-and-cloud/containers-k8s/15-helm/README.md) | Năm 2 · Q3 | ✍️ |
+| CTR-16 | [Kustomize](02-devops-and-cloud/containers-k8s/16-kustomize/README.md) | Năm 2 · Q3 | ✍️ |
+| CTR-17 | [HPA, VPA & Cluster Autoscaler](02-devops-and-cloud/containers-k8s/17-hpa-autoscaling/README.md) | Năm 2 · Q3 | ✍️ |
+| CTR-18 | [Debug Kubernetes](02-devops-and-cloud/containers-k8s/18-debugging-k8s/README.md) | Năm 2 · Q3 | ✍️ |
+| CTR-19 | [Operators & CRD](02-devops-and-cloud/containers-k8s/19-operators-crd/README.md) | Năm 3 · Q1 | ✍️ |
 
 ### AWS — AWS Cloud cơ bản · [`02-devops-and-cloud/aws-cloud/`](02-devops-and-cloud/aws-cloud/README.md)
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| AWS-01 | [IAM & least privilege](02-devops-and-cloud/aws-cloud/01-iam-least-privilege/README.md) | Năm 1 · Q4 | 🔲 |
-| AWS-02 | [VPC, subnet, route table, SG, NACL](02-devops-and-cloud/aws-cloud/02-vpc-networking/README.md) | Năm 1 · Q4 | 🔲 |
-| AWS-03 | [EC2 & Auto Scaling](02-devops-and-cloud/aws-cloud/03-ec2-autoscaling/README.md) | Năm 1 · Q4 | 🔲 |
-| AWS-04 | [RDS PostgreSQL](02-devops-and-cloud/aws-cloud/04-rds/README.md) | Năm 1 · Q4 | 🔲 |
-| AWS-05 | [S3](02-devops-and-cloud/aws-cloud/05-s3/README.md) | Năm 1 · Q4 | 🔲 |
-| AWS-06 | [ALB & Route 53](02-devops-and-cloud/aws-cloud/06-alb-route53/README.md) | Năm 1 · Q4 | 🔲 |
-| AWS-07 | [CloudWatch: metrics, logs, alarms](02-devops-and-cloud/aws-cloud/07-cloudwatch/README.md) | Năm 1 · Q4 | 🔲 |
-| AWS-08 | [Deploy Project 1 lên AWS bằng tay (ClickOps)](02-devops-and-cloud/aws-cloud/08-clickops-deploy/README.md) | Năm 1 · Q4 | 🔲 |
-| AWS-09 | [Cost awareness](02-devops-and-cloud/aws-cloud/09-cost-awareness/README.md) | Năm 2 · Q1 | 🔲 |
+| AWS-01 | [IAM & least privilege](02-devops-and-cloud/aws-cloud/01-iam-least-privilege/README.md) | Năm 1 · Q4 | ✍️ |
+| AWS-02 | [VPC, subnet, route table, SG, NACL](02-devops-and-cloud/aws-cloud/02-vpc-networking/README.md) | Năm 1 · Q4 | ✍️ |
+| AWS-03 | [EC2 & Auto Scaling](02-devops-and-cloud/aws-cloud/03-ec2-autoscaling/README.md) | Năm 1 · Q4 | ✍️ |
+| AWS-04 | [RDS PostgreSQL](02-devops-and-cloud/aws-cloud/04-rds/README.md) | Năm 1 · Q4 | ✍️ |
+| AWS-05 | [S3](02-devops-and-cloud/aws-cloud/05-s3/README.md) | Năm 1 · Q4 | ✍️ |
+| AWS-06 | [ALB & Route 53](02-devops-and-cloud/aws-cloud/06-alb-route53/README.md) | Năm 1 · Q4 | ✍️ |
+| AWS-07 | [CloudWatch: metrics, logs, alarms](02-devops-and-cloud/aws-cloud/07-cloudwatch/README.md) | Năm 1 · Q4 | ✍️ |
+| AWS-08 | [Deploy Project 1 lên AWS bằng tay (ClickOps)](02-devops-and-cloud/aws-cloud/08-clickops-deploy/README.md) | Năm 1 · Q4 | ✍️ |
+| AWS-09 | [Cost awareness](02-devops-and-cloud/aws-cloud/09-cost-awareness/README.md) | Năm 2 · Q1 | ✍️ |
 
 ### IAC — Infrastructure as Code · [`02-devops-and-cloud/iac-terraform/`](02-devops-and-cloud/iac-terraform/README.md)
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| IAC-01 | [Terraform core: provider, resource, lifecycle](02-devops-and-cloud/iac-terraform/01-terraform-core/README.md) | Năm 2 · Q1 | 🔲 |
-| IAC-02 | [State, remote backend & locking](02-devops-and-cloud/iac-terraform/02-state-backend-locking/README.md) | Năm 2 · Q1 | 🔲 |
-| IAC-03 | [Thiết kế module](02-devops-and-cloud/iac-terraform/03-modules-design/README.md) | Năm 2 · Q1 | 🔲 |
-| IAC-04 | [Tổ chức multi-environment](02-devops-and-cloud/iac-terraform/04-multi-env-layout/README.md) | Năm 2 · Q1 | 🔲 |
-| IAC-05 | [Drift, import & refactor](02-devops-and-cloud/iac-terraform/05-drift-import-refactor/README.md) | Năm 2 · Q1 | 🔲 |
-| IAC-06 | [Ansible fundamentals](02-devops-and-cloud/iac-terraform/06-ansible-fundamentals/README.md) | Năm 2 · Q1 | 🔲 |
-| IAC-07 | [Provisioning vs Configuration management vs Immutable image](02-devops-and-cloud/iac-terraform/07-provisioning-vs-config/README.md) | Năm 2 · Q1 | 🔲 |
-| IAC-08 | [Secrets: Vault & AWS Secrets Manager](02-devops-and-cloud/iac-terraform/08-secrets-vault/README.md) | Năm 2 · Q1 | 🔲 |
-| IAC-09 | [Kiến trúc tham chiếu AWS Multi-AZ bằng Terraform](02-devops-and-cloud/iac-terraform/09-aws-multi-az-architecture/README.md) | Năm 2 · Q1 | 🔲 |
+| IAC-01 | [Terraform core: provider, resource, lifecycle](02-devops-and-cloud/iac-terraform/01-terraform-core/README.md) | Năm 2 · Q1 | ✍️ |
+| IAC-02 | [State, remote backend & locking](02-devops-and-cloud/iac-terraform/02-state-backend-locking/README.md) | Năm 2 · Q1 | ✍️ |
+| IAC-03 | [Thiết kế module](02-devops-and-cloud/iac-terraform/03-modules-design/README.md) | Năm 2 · Q1 | ✍️ |
+| IAC-04 | [Tổ chức multi-environment](02-devops-and-cloud/iac-terraform/04-multi-env-layout/README.md) | Năm 2 · Q1 | ✍️ |
+| IAC-05 | [Drift, import & refactor](02-devops-and-cloud/iac-terraform/05-drift-import-refactor/README.md) | Năm 2 · Q1 | ✍️ |
+| IAC-06 | [Ansible fundamentals](02-devops-and-cloud/iac-terraform/06-ansible-fundamentals/README.md) | Năm 2 · Q1 | ✍️ |
+| IAC-07 | [Provisioning vs Configuration management vs Immutable image](02-devops-and-cloud/iac-terraform/07-provisioning-vs-config/README.md) | Năm 2 · Q1 | ✍️ |
+| IAC-08 | [Secrets: Vault & AWS Secrets Manager](02-devops-and-cloud/iac-terraform/08-secrets-vault/README.md) | Năm 2 · Q1 | ✍️ |
+| IAC-09 | [Kiến trúc tham chiếu AWS Multi-AZ bằng Terraform](02-devops-and-cloud/iac-terraform/09-aws-multi-az-architecture/README.md) | Năm 2 · Q1 | ✍️ |
 
 ### CICD — CI/CD & Delivery · [`02-devops-and-cloud/ci-cd-pipelines/`](02-devops-and-cloud/ci-cd-pipelines/README.md)
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| CICD-01 | [CI cơ bản với GitHub Actions](02-devops-and-cloud/ci-cd-pipelines/01-ci-github-actions/README.md) | Năm 1 · Q3 | 🔲 |
-| CICD-02 | [Jenkins pipeline-as-code](02-devops-and-cloud/ci-cd-pipelines/02-jenkins-pipeline/README.md) | Năm 1 · Q3 | 🔲 |
-| CICD-03 | [GitHub Actions nâng cao](02-devops-and-cloud/ci-cd-pipelines/03-gha-advanced/README.md) | Năm 2 · Q2 | 🔲 |
-| CICD-04 | [OIDC từ CI tới AWS](02-devops-and-cloud/ci-cd-pipelines/04-oidc-to-aws/README.md) | Năm 2 · Q2 | 🔲 |
-| CICD-05 | [Quality gates: lint, SAST, dependency scan](02-devops-and-cloud/ci-cd-pipelines/05-quality-gates/README.md) | Năm 2 · Q2 | 🔲 |
-| CICD-06 | [Supply chain: SBOM, image signing](02-devops-and-cloud/ci-cd-pipelines/06-supply-chain-security/README.md) | Năm 2 · Q4 | 🔲 |
-| CICD-07 | [Deployment strategies](02-devops-and-cloud/ci-cd-pipelines/07-deployment-strategies/README.md) | Năm 2 · Q2 | 🔲 |
-| CICD-08 | [Feature flags](02-devops-and-cloud/ci-cd-pipelines/08-feature-flags/README.md) | Năm 2 · Q2 | 🔲 |
-| CICD-09 | [Automated rollback](02-devops-and-cloud/ci-cd-pipelines/09-automated-rollback/README.md) | Năm 2 · Q2 | 🔲 |
-| CICD-10 | [Database migration an toàn (Flyway, expand-contract)](02-devops-and-cloud/ci-cd-pipelines/10-db-migration-expand-contract/README.md) | Năm 2 · Q2 | 🔲 |
-| CICD-11 | [GitOps với Argo CD](02-devops-and-cloud/ci-cd-pipelines/11-gitops-argocd/README.md) | Năm 2 · Q3 | 🔲 |
+| CICD-01 | [CI cơ bản với GitHub Actions](02-devops-and-cloud/ci-cd-pipelines/01-ci-github-actions/README.md) | Năm 1 · Q3 | ✍️ |
+| CICD-02 | [Jenkins pipeline-as-code](02-devops-and-cloud/ci-cd-pipelines/02-jenkins-pipeline/README.md) | Năm 1 · Q3 | ✍️ |
+| CICD-03 | [GitHub Actions nâng cao](02-devops-and-cloud/ci-cd-pipelines/03-gha-advanced/README.md) | Năm 2 · Q2 | ✍️ |
+| CICD-04 | [OIDC từ CI tới AWS](02-devops-and-cloud/ci-cd-pipelines/04-oidc-to-aws/README.md) | Năm 2 · Q2 | ✍️ |
+| CICD-05 | [Quality gates: lint, SAST, dependency scan](02-devops-and-cloud/ci-cd-pipelines/05-quality-gates/README.md) | Năm 2 · Q2 | ✍️ |
+| CICD-06 | [Supply chain: SBOM, image signing](02-devops-and-cloud/ci-cd-pipelines/06-supply-chain-security/README.md) | Năm 2 · Q4 | ✍️ |
+| CICD-07 | [Deployment strategies](02-devops-and-cloud/ci-cd-pipelines/07-deployment-strategies/README.md) | Năm 2 · Q2 | ✍️ |
+| CICD-08 | [Feature flags](02-devops-and-cloud/ci-cd-pipelines/08-feature-flags/README.md) | Năm 2 · Q2 | ✍️ |
+| CICD-09 | [Automated rollback](02-devops-and-cloud/ci-cd-pipelines/09-automated-rollback/README.md) | Năm 2 · Q2 | ✍️ |
+| CICD-10 | [Database migration an toàn (Flyway, expand-contract)](02-devops-and-cloud/ci-cd-pipelines/10-db-migration-expand-contract/README.md) | Năm 2 · Q2 | ✍️ |
+| CICD-11 | [GitOps với Argo CD](02-devops-and-cloud/ci-cd-pipelines/11-gitops-argocd/README.md) | Năm 2 · Q3 | ✍️ |
 
 ### OBS — Observability & SRE · [`02-devops-and-cloud/observability-sre/`](02-devops-and-cloud/observability-sre/README.md)
 
 | ID | Bài | Giai đoạn | Status |
 | :--- | :--- | :--- | :---: |
-| OBS-01 | [Observability vs Monitoring & 3 trụ cột](02-devops-and-cloud/observability-sre/01-three-pillars/README.md) | Năm 2 · Q4 | 🔲 |
-| OBS-02 | [Prometheus: pull model & PromQL](02-devops-and-cloud/observability-sre/02-prometheus-promql/README.md) | Năm 2 · Q4 | 🔲 |
-| OBS-03 | [Cardinality & chi phí metric](02-devops-and-cloud/observability-sre/03-cardinality/README.md) | Năm 2 · Q4 | 🔲 |
-| OBS-04 | [Grafana dashboards: RED & USE](02-devops-and-cloud/observability-sre/04-grafana-red-use/README.md) | Năm 2 · Q4 | 🔲 |
-| OBS-05 | [Structured logging & Loki](02-devops-and-cloud/observability-sre/05-structured-logging-loki/README.md) | Năm 2 · Q4 | 🔲 |
-| OBS-06 | [Distributed tracing với OpenTelemetry](02-devops-and-cloud/observability-sre/06-opentelemetry-tracing/README.md) | Năm 2 · Q4 | 🔲 |
-| OBS-07 | [SLI, SLO, SLA & Error budget](02-devops-and-cloud/observability-sre/07-sli-slo-error-budget/README.md) | Năm 2 · Q4 | 🔲 |
-| OBS-08 | [Alerting theo triệu chứng & burn rate](02-devops-and-cloud/observability-sre/08-symptom-based-alerting/README.md) | Năm 2 · Q4 | 🔲 |
-| OBS-09 | [Runbook & on-call](02-devops-and-cloud/observability-sre/09-runbooks-oncall/README.md) | Năm 2 · Q4 | 🔲 |
-| OBS-10 | [Incident management & blameless post-mortem](02-devops-and-cloud/observability-sre/10-incident-management/README.md) | Năm 2 · Q4 | 🔲 |
-| OBS-11 | [Chaos engineering & game day](02-devops-and-cloud/observability-sre/11-chaos-engineering/README.md) | Năm 2 · Q4 | 🔲 |
-| OBS-12 | [Capacity planning & load test quy mô lớn](02-devops-and-cloud/observability-sre/12-capacity-planning/README.md) | Năm 2 · Q4 | 🔲 |
+| OBS-01 | [Observability vs Monitoring & 3 trụ cột](02-devops-and-cloud/observability-sre/01-three-pillars/README.md) | Năm 2 · Q4 | ✍️ |
+| OBS-02 | [Prometheus: pull model & PromQL](02-devops-and-cloud/observability-sre/02-prometheus-promql/README.md) | Năm 2 · Q4 | ✍️ |
+| OBS-03 | [Cardinality & chi phí metric](02-devops-and-cloud/observability-sre/03-cardinality/README.md) | Năm 2 · Q4 | ✍️ |
+| OBS-04 | [Grafana dashboards: RED & USE](02-devops-and-cloud/observability-sre/04-grafana-red-use/README.md) | Năm 2 · Q4 | ✍️ |
+| OBS-05 | [Structured logging & Loki](02-devops-and-cloud/observability-sre/05-structured-logging-loki/README.md) | Năm 2 · Q4 | ✍️ |
+| OBS-06 | [Distributed tracing với OpenTelemetry](02-devops-and-cloud/observability-sre/06-opentelemetry-tracing/README.md) | Năm 2 · Q4 | ✍️ |
+| OBS-07 | [SLI, SLO, SLA & Error budget](02-devops-and-cloud/observability-sre/07-sli-slo-error-budget/README.md) | Năm 2 · Q4 | ✍️ |
+| OBS-08 | [Alerting theo triệu chứng & burn rate](02-devops-and-cloud/observability-sre/08-symptom-based-alerting/README.md) | Năm 2 · Q4 | ✍️ |
+| OBS-09 | [Runbook & on-call](02-devops-and-cloud/observability-sre/09-runbooks-oncall/README.md) | Năm 2 · Q4 | ✍️ |
+| OBS-10 | [Incident management & blameless post-mortem](02-devops-and-cloud/observability-sre/10-incident-management/README.md) | Năm 2 · Q4 | ✍️ |
+| OBS-11 | [Chaos engineering & game day](02-devops-and-cloud/observability-sre/11-chaos-engineering/README.md) | Năm 2 · Q4 | ✍️ |
+| OBS-12 | [Capacity planning & load test quy mô lớn](02-devops-and-cloud/observability-sre/12-capacity-planning/README.md) | Năm 2 · Q4 | ✍️ |
 
 ### INC — Incident Labs (tái hiện sự cố có chủ đích) · [`03-production-troubleshooting/incident-labs/`](03-production-troubleshooting/incident-labs/README.md)
 
@@ -687,16 +687,16 @@
 | INC-06 | [Query chậm đột ngột do statistics cũ / plan đổi](03-production-troubleshooting/incident-labs/06-slow-query-stale-stats) | Năm 1 · Q2 | ✍️ |
 | INC-07 | [Memory leak trên heap](03-production-troubleshooting/incident-labs/07-memory-leak-heap) | Năm 1 · Q1 | ✍️ |
 | INC-08 | [OOM Metaspace sau nhiều lần redeploy](03-production-troubleshooting/incident-labs/08-metaspace-leak-redeploy) | Năm 1 · Q1 | ✍️ |
-| INC-09 | [@Transactional không có tác dụng (self-invocation)](03-production-troubleshooting/incident-labs/09-transactional-self-invocation) | Năm 1 · Q3 | 🔲 |
-| INC-10 | [Cache stampede làm sập DB](03-production-troubleshooting/incident-labs/10-cache-stampede) | Năm 1 · Q3 | 🔲 |
-| INC-11 | [Retry storm gây cascading failure](03-production-troubleshooting/incident-labs/11-retry-storm) | Năm 1 · Q3 | 🔲 |
-| INC-12 | [CLOSE_WAIT tích tụ do không đóng connection](03-production-troubleshooting/incident-labs/12-close-wait-leak) | Năm 1 · Q3 | 🔲 |
-| INC-13 | [Container OOMKilled dù heap còn trống](03-production-troubleshooting/incident-labs/13-container-oomkilled) | Năm 1 · Q3 | 🔲 |
-| INC-14 | [Kafka consumer rebalance liên tục](03-production-troubleshooting/incident-labs/14-kafka-rebalance-loop) | Năm 1 · Q4 | 🔲 |
-| INC-15 | [Xử lý trùng message (trừ tiền 2 lần)](03-production-troubleshooting/incident-labs/15-duplicate-message-processing) | Năm 1 · Q4 | 🔲 |
-| INC-16 | [CrashLoopBackOff do liveness probe sai](03-production-troubleshooting/incident-labs/16-k8s-crashloop-probes) | Năm 2 · Q3 | 🔲 |
-| INC-17 | [Latency cao do DNS trong Kubernetes (ndots)](03-production-troubleshooting/incident-labs/17-k8s-dns-latency) | Năm 2 · Q3 | 🔲 |
-| INC-18 | [p99 latency cao do CPU throttling](03-production-troubleshooting/incident-labs/18-cpu-throttling-latency) | Năm 2 · Q3 | 🔲 |
+| INC-09 | [@Transactional không có tác dụng (self-invocation)](03-production-troubleshooting/incident-labs/09-transactional-self-invocation) | Năm 1 · Q3 | ✍️ |
+| INC-10 | [Cache stampede làm sập DB](03-production-troubleshooting/incident-labs/10-cache-stampede) | Năm 1 · Q3 | ✍️ |
+| INC-11 | [Retry storm gây cascading failure](03-production-troubleshooting/incident-labs/11-retry-storm) | Năm 1 · Q3 | ✍️ |
+| INC-12 | [CLOSE_WAIT tích tụ do không đóng connection](03-production-troubleshooting/incident-labs/12-close-wait-leak) | Năm 1 · Q3 | ✍️ |
+| INC-13 | [Container OOMKilled dù heap còn trống](03-production-troubleshooting/incident-labs/13-container-oomkilled) | Năm 1 · Q3 | ✍️ |
+| INC-14 | [Kafka consumer rebalance liên tục](03-production-troubleshooting/incident-labs/14-kafka-rebalance-loop) | Năm 1 · Q4 | ✍️ |
+| INC-15 | [Xử lý trùng message (trừ tiền 2 lần)](03-production-troubleshooting/incident-labs/15-duplicate-message-processing) | Năm 1 · Q4 | ✍️ |
+| INC-16 | [CrashLoopBackOff do liveness probe sai](03-production-troubleshooting/incident-labs/16-k8s-crashloop-probes) | Năm 2 · Q3 | ✍️ |
+| INC-17 | [Latency cao do DNS trong Kubernetes (ndots)](03-production-troubleshooting/incident-labs/17-k8s-dns-latency) | Năm 2 · Q3 | ✍️ |
+| INC-18 | [p99 latency cao do CPU throttling](03-production-troubleshooting/incident-labs/18-cpu-throttling-latency) | Năm 2 · Q3 | ✍️ |
 
 ## 3. Thêm bài mới
 
