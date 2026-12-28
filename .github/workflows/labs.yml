@@ -1,0 +1,71 @@
+name: Lab Maven
+
+# Push và pull request: chỉ chạy lab có file thay đổi. Chạy tay: chọn "all" để chạy hết.
+on:
+  push:
+    branches: [main]
+    paths: ["**/lab/**"]
+  pull_request:
+    paths: ["**/lab/**"]
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: "Đường dẫn bắt đầu bằng (ví dụ 01-software-engineering/database), hoặc all"
+        default: all
+
+permissions:
+  contents: read
+
+concurrency:
+  group: labs-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  select:
+    runs-on: ubuntu-latest
+    outputs:
+      groups: ${{ steps.pick.outputs.groups }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: pick
+        env:
+          SCOPE: ${{ inputs.scope }}
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: python tools/select_labs.py >> "$GITHUB_OUTPUT"
+
+  test:
+    needs: select
+    if: needs.select.outputs.groups != '[]'
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        group: ${{ fromJSON(needs.select.outputs.groups) }}
+    name: ${{ matrix.group.name }}
+    runs-on: ${{ matrix.group.os }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: maven
+      - name: Chạy test từng lab
+        shell: bash
+        env:
+          LABS: ${{ matrix.group.labs }}
+        run: |
+          failed=()
+          while read -r lab; do
+            echo "::group::$lab"
+            mvn -B -ntp -f "$lab/pom.xml" verify || failed+=("$lab")
+            echo "::endgroup::"
+          done <<< "$LABS"
+          for lab in "${failed[@]}"; do echo "::error::Lab hỏng: $lab"; done
+          (( ${#failed[@]} == 0 ))

@@ -11,3 +11,15 @@
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Công cụ kiểm tra trong tools/
+node_modules/
+__pycache__/
+
+# Dữ liệu sinh ra khi chạy lab INC-19
+03-production-troubleshooting/incident-labs/19-backup-cannot-restore/lab/backups/
+
+# Web học (website/)
+website/.vitepress/cache/
+website/.vitepress/dist/
+website/.vitepress/.temp/
