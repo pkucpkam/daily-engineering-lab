@@ -7,8 +7,10 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.TreeMap;
 import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -132,7 +134,8 @@ public final class QuoteApp implements AutoCloseable {
 
     // ------------------------------------------------------------------ commonPool
 
-    public record CommonPoolResult(String variant, int commonPoolParallelism, long parallelStreamMs) {
+    /** {@code streamThreads}: số thread thật sự tham gia parallelStream, kể cả thread gọi. */
+    public record CommonPoolResult(String variant, int commonPoolParallelism, long parallelStreamMs, int streamThreads) {
         @Override
         public String toString() {
             return String.format("%-44s commonPool.parallelism=%d → parallelStream(tính hạng thành viên) = %5dms",
@@ -142,8 +145,13 @@ public final class QuoteApp implements AutoCloseable {
 
     /** Một tác vụ CPU nhỏ dùng parallelStream (= commonPool) ở module khác: tính hạng thành viên. */
     static long loyaltyScoring() {
+        return loyaltyScoring(ConcurrentHashMap.newKeySet());
+    }
+
+    private static long loyaltyScoring(Set<Thread> workers) {
         long t0 = System.nanoTime();
         long sum = IntStream.range(0, 48).parallel().mapToLong(i -> {
+            workers.add(Thread.currentThread());
             long x = 0;
             for (int k = 0; k < 6_000_000; k++) {
                 x += (k ^ i) % 7;
@@ -176,10 +184,11 @@ public final class QuoteApp implements AutoCloseable {
                     : CompletableFuture.runAsync(slowAudit));
         }
         Thread.sleep(100);
-        long ms = loyaltyScoring();
+        Set<Thread> workers = ConcurrentHashMap.newKeySet();
+        long ms = loyaltyScoring(workers);
         CompletableFuture.allOf(blockers.toArray(new CompletableFuture[0])).get(30, TimeUnit.SECONDS);
         dedicated.shutdown();
-        return new CommonPoolResult(variant, ForkJoinPool.getCommonPoolParallelism(), ms);
+        return new CommonPoolResult(variant, ForkJoinPool.getCommonPoolParallelism(), ms, workers.size());
     }
 
     // ------------------------------------------------------------------ thread dump
