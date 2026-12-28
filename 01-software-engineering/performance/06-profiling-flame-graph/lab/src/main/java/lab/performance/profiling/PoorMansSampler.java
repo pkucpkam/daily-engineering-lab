@@ -1,6 +1,8 @@
 package lab.performance.profiling;
 
 import java.io.IOException;
+import java.lang.management.ManagementFactory;
+import java.lang.management.ThreadInfo;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.HashMap;
@@ -9,10 +11,10 @@ import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.stream.Collectors;
 
 /**
- * Profiler lấy mẫu "kiểu cũ": cứ {@code intervalMs} gọi Thread.getAllStackTraces() và đếm.
+ * Profiler lấy mẫu "kiểu cũ": cứ {@code intervalMs} gọi ThreadMXBean.dumpAllThreads() và đếm.
  * - Mode WALL: đếm mọi thread worker bất kể trạng thái → thấy cả thời gian CHỜ (lock, sleep, I/O).
  * - Mode CPU : chỉ đếm thread RUNNABLE → xấp xỉ CPU profile.
- * Lưu ý: getAllStackTraces() phải đưa JVM về SAFEPOINT để chụp stack → mẫu bị lệch về các điểm safepoint
+ * Lưu ý: dumpAllThreads() phải đưa JVM về SAFEPOINT để chụp stack → mẫu bị lệch về các điểm safepoint
  * (safepoint bias). Dùng để HỌC; số liệu thật hãy dùng JFR hoặc async-profiler.
  * Xuất định dạng "collapsed stacks" (frame;frame;frame count) — đầu vào chuẩn của flamegraph.pl / speedscope.
  */
@@ -41,13 +43,14 @@ public final class PoorMansSampler implements AutoCloseable {
     }
 
     private void sampleOnce() {
-        for (Map.Entry<Thread, StackTraceElement[]> e : Thread.getAllStackTraces().entrySet()) {
-            Thread t = e.getKey();
-            if (!t.getName().startsWith(threadPrefix) || e.getValue().length == 0) continue;
-            String stack = collapse(e.getValue());
+        // ThreadInfo chụp stack và trạng thái CÙNG lúc. Gọi getAllStackTraces() rồi mới hỏi getState()
+        // thì thread có thể đã đổi trạng thái, và mẫu "đang chờ" bị đếm nhầm vào CPU.
+        for (ThreadInfo t : ManagementFactory.getThreadMXBean().dumpAllThreads(false, false, 40)) {
+            if (!t.getThreadName().startsWith(threadPrefix) || t.getStackTrace().length == 0) continue;
+            String stack = collapse(t.getStackTrace());
             synchronized (this) {
                 wall.merge(stack, 1, Integer::sum);
-                if (t.getState() == Thread.State.RUNNABLE) cpu.merge(stack, 1, Integer::sum);
+                if (t.getThreadState() == Thread.State.RUNNABLE) cpu.merge(stack, 1, Integer::sum);
             }
         }
     }

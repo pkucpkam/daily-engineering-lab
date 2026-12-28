@@ -111,7 +111,7 @@ sequenceDiagram
     A-->>C: 200
     Note over C,D: GHI
     C->>A: PUT /products/1/price
-    A->>D: UPDATE … ; COMMIT
+    A->>D: UPDATE …#59; COMMIT
     A->>R: DEL product:v1:1
     A-->>C: 204
 ```

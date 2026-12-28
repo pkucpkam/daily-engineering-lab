@@ -1,0 +1,19 @@
+night 1: job started, status=PENDING count=1000
+  page 0: ids 1..100 (100)
+  page 1: ids 201..300 (100)
+  page 2: ids 401..500 (100)
+  page 3: ids 601..700 (100)
+  page 4: ids 801..900 (100)
+night 1: job COMPLETED processed=500 errors=0
+night 2: job started, status=PENDING count=500
+  page 0: ids 101..200 (100)
+  page 1: ids 501..600 (100)
+  page 2: ids 901..1000 (100)
+night 2: job COMPLETED processed=300 errors=0
+night 3: job started, status=PENDING count=200
+  page 0: ids 301..400 (100)
+night 3: job COMPLETED processed=100 errors=0
+night 4: job started, status=PENDING count=100
+  page 0: ids 701..800 (100)
+night 4: job COMPLETED processed=100 errors=0
+still PENDING: 0

@@ -22,7 +22,9 @@ public final class ProfilingLabRunner {
 
     public static RunResult run(OrderService.Options opt, int seconds, boolean sample) throws Exception {
         OrderService svc = new OrderService(opt, AUDIT_IO_MICROS);
-        for (int i = 0; i < 5_000; i++) svc.handle(OrderService.sampleOrder(i));     // warmup JIT
+        // Warmup JIT, bỏ phần chờ I/O: trên Windows parkNanos(300µs) có thể ngủ tới ~15ms, 5.000 lần là hơn một phút.
+        OrderService warmup = new OrderService(opt, 0);
+        for (int i = 0; i < 5_000; i++) warmup.handle(OrderService.sampleOrder(i));
 
         AtomicBoolean stop = new AtomicBoolean();
         AtomicLong done = new AtomicLong();

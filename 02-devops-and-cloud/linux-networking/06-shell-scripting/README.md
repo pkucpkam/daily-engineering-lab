@@ -77,7 +77,7 @@ Hãy xem **Bash script như một dây chuyền công nghiệp tự động khô
 flowchart LR
     START["Bắt đầu script<br/>set -euo pipefail"] --> ARGS["Parse tham số (getopts)<br/>& kiểm tra precondition"]
     ARGS --> TMP["mktemp -d + trap cleanup EXIT INT TERM"]
-    TMP --> STEP1["Thu thập / Xử lý an toàn<br/>(quote \"$var\", kiểm tra tồn tại)"]
+    TMP --> STEP1["Thu thập / Xử lý an toàn<br/>(đặt $var trong ngoặc kép, kiểm tra tồn tại)"]
     STEP1 -->|"Mọi lệnh exit == 0"| COMMIT["Atomic write: mv tmp -> đích<br/>(Idempotent)"]
     STEP1 -->|"Bất kỳ lệnh / pipe lỗi hoặc SIGINT"| ERR["Dừng ngay tại chỗ!"]
     COMMIT --> CLEAN["trap cleanup tự chạy<br/>(xóa tmp & lockfile)"]

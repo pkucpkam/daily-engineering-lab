@@ -1,0 +1,18 @@
+-- Chạy bởi đội vận hành lúc 08:15 ngày 01/02, sau đêm thứ nhất
+SELECT status, count(*) FROM contract GROUP BY status;
+ status  | count
+---------+-------
+ DONE    |   500
+ PENDING |   500
+
+SELECT (id - 1) / 100 AS block, min(id), max(id), count(*) FROM contract WHERE status = 'PENDING' GROUP BY 1 ORDER BY 1;
+ block | min | max  | count
+-------+-----+------+-------
+     1 | 101 |  200 |   100
+     3 | 301 |  400 |   100
+     5 | 501 |  600 |   100
+     7 | 701 |  800 |   100
+     9 | 901 | 1000 |   100
+
+-- Dashboard của job: status=COMPLETED, errors=0, thời gian 12 phút (tháng trước 24 phút)
+-- Thay đổi gần nhất: 28/01 "đọc theo trang thay vì nạp hết vào bộ nhớ, sửa lỗi OutOfMemoryError"

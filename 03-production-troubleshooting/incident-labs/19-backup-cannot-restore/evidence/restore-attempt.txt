@@ -1,0 +1,19 @@
+$ ls -l /backup   (14/12, 15:20)
+-rw-r--r-- 1 postgres postgres    527 Dec 08 01:00 shop-2026-12-08.sql.gz
+-rw-r--r-- 1 postgres postgres    527 Dec 09 01:00 shop-2026-12-09.sql.gz
+-rw-r--r-- 1 postgres postgres    527 Dec 10 01:00 shop-2026-12-10.sql.gz
+-rw-r--r-- 1 postgres postgres    527 Dec 11 01:00 shop-2026-12-11.sql.gz
+-rw-r--r-- 1 postgres postgres    527 Dec 12 01:00 shop-2026-12-12.sql.gz
+-rw-r--r-- 1 postgres postgres    527 Dec 13 01:00 shop-2026-12-13.sql.gz
+-rw-r--r-- 1 postgres postgres    527 Dec 14 01:00 shop-2026-12-14.sql.gz
+
+$ gzip -t shop-2026-12-14.sql.gz; echo $?
+0
+
+$ createdb shop_restore && gzip -dc shop-2026-12-14.sql.gz | psql -q shop_restore; echo $?
+0
+$ psql shop_restore -c "SELECT count(*) FROM orders"
+ count
+-------
+    39
+(1 row)

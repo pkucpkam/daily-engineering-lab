@@ -76,7 +76,7 @@ sequenceDiagram
     Note over Server: Kiểm tra DB hợp lệ
     Server->>RAM: 2. Tạo Session Object {userId: 101, role: 'ADMIN'}<br/>Sinh Key: JSESSIONID=XYZ888
     RAM-->>Server: Saved OK
-    Server-->>Client: 3. Response 200 OK<br/>Header: Set-Cookie: JSESSIONID=XYZ888; HttpOnly
+    Server-->>Client: 3. Response 200 OK<br/>Header: Set-Cookie: JSESSIONID=XYZ888#59; HttpOnly
 
     Client->>Server: 4. GET /user/profile<br/>Header: Cookie: JSESSIONID=XYZ888
     Server->>RAM: 5. Tra cứu Key XYZ888

@@ -5,6 +5,7 @@ import org.junit.jupiter.api.Test;
 import java.util.concurrent.ForkJoinPool;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assumptions.assumeThat;
 
 class StarvationIncidentTest {
 
@@ -34,13 +35,13 @@ class StarvationIncidentTest {
     }
 
     @Test
-    void blockingCallsInDefaultSupplyAsyncSlowDownParallelStreams() throws Exception {
-        for (int i = 0; i < 5; i++) {
-            QuoteApp.loyaltyScoring();
-        }
+    void blockingCallsInDefaultSupplyAsyncLeaveParallelStreamsOneThread() throws Exception {
         int n = ForkJoinPool.getCommonPoolParallelism();
+        assumeThat(n).as("cần ít nhất 3 CPU để commonPool có từ 2 worker").isGreaterThan(1);
         var blocked = QuoteApp.commonPool("blocked", n, false);
         var isolated = QuoteApp.commonPool("isolated", n, true);
-        assertThat(blocked.parallelStreamMs()).isGreaterThan(isolated.parallelStreamMs() * 2);
+        // Đếm thread thay vì so thời gian: chậm đi mấy lần tùy số nhân của máy, còn cơ chế thì không đổi.
+        assertThat(blocked.streamThreads()).isEqualTo(1);
+        assertThat(isolated.streamThreads()).isGreaterThan(1);
     }
 }

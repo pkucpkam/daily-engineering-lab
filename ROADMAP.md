@@ -2,7 +2,7 @@
 
 > Tài liệu kim chỉ nam định hướng học tập và rèn luyện: Đi sâu bản chất Software Engineering & mở rộng năng lực Cloud-Native / DevOps.
 > README nói *tại sao*, ROADMAP nói *học gì, theo thứ tự nào, và khi nào được coi là "xong"*.
-> Trở về trang chủ: [README.md](./README.md) · Danh mục bài học chi tiết theo từng quý: [CURRICULUM.md](./CURRICULUM.md)
+> **Lịch học theo tuần: [STUDY-PLAN.md](./STUDY-PLAN.md)** · Trở về trang chủ: [README.md](./README.md) · Danh mục bài học chi tiết theo từng quý: [CURRICULUM.md](./CURRICULUM.md)
 
 ---
 
@@ -37,8 +37,8 @@
 | Chủ đề | Nội dung chi tiết | Thư mục trong repo |
 | :--- | :--- | :--- |
 | **SE** | System Design, Architecture, Distributed Systems | `01-software-engineering/` |
-| **Backend** | Java, JVM, Concurrency, Performance | `01-software-engineering/notes/` |
-| **Database** | Index, Query Optimization, Transaction, MVCC, Locking | `01-software-engineering/notes/` |
+| **Backend** | Java, JVM, Concurrency, Performance | `01-software-engineering/` (`java-jvm/`, `concurrency/`, `performance/`, `backend-architecture/`) |
+| **Database** | Index, Query Optimization, Transaction, MVCC, Locking | `01-software-engineering/database/` |
 | **DevOps** | Linux, Networking, Docker, CI/CD, AWS, Terraform, K8s | `02-devops-and-cloud/` |
 | **Troubleshooting** | Debugging, Post-mortem | `03-production-troubleshooting/` |
 | **AI** | AI-assisted development, Embeddings & RAG, Agent | `01-software-engineering/ai-engineering/` |
@@ -146,6 +146,8 @@ Ví dụ, thay vì chỉ học Spring Boot, hãy hiểu sâu bản chất:
 ## 5. Roadmap 3 Năm
 
 > Tui sẽ không chia đều thời gian học tất cả công nghệ. Phải có thứ tự ưu tiên.
+>
+> Các quý dưới đây chia **nội dung**. Thời gian thực tế theo [STUDY-PLAN.md](./STUDY-PLAN.md): phần Năm 1 và Năm 2 kéo dài 109 tuần, ranh giới quý không trùng lịch.
 
 ### Tổng quan
 
@@ -424,15 +426,15 @@ gantt
     dateFormat YYYY-MM
     axisFormat %m/%y
     section Project 1
-    API + DB + Redis + CI           :p1a, 2027-02, 4M
-    Kafka + Outbox + Saga           :p1b, after p1a, 4M
-    K8s + GitOps + SLO              :p1c, 2028-07, 3M
+    API + DB + Redis + CI           :p1a, 2027-08, 3M
+    Kafka + Outbox + Saga           :p1b, 2027-12, 2M
+    K8s + GitOps + SLO              :p1c, 2028-09, 2M
     section Project 2
-    Terraform multi-env             :p2a, 2027-12, 3M
-    CI/CD + Canary + Rollback       :p2b, after p2a, 3M
+    Terraform multi-env             :p2a, 2028-05, 2M
+    CI/CD + Canary + Rollback       :p2b, 2028-07, 1M
     section Project 3
-    K8s + ArgoCD + Observability    :p3a, 2028-07, 6M
-    Self-service + Design doc       :p3b, after p3a, 3M
+    K8s + ArgoCD + Observability    :p3a, 2028-12, 1M
+    Self-service + Design doc       :p3b, 2029-01, 1M
 ```
 
 ---

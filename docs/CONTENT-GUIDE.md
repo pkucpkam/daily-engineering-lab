@@ -51,6 +51,9 @@ NN-slug/
 └── lab/          # tái hiện ổn định + bản đã sửa (lab/fixed/ hoặc flag)
 ```
 
+### 2.6 Hướng học của chủ đề — trong `<domain>/README.md`
+Khối giữa `<!-- GUIDE:START -->` và `<!-- GUIDE:END -->`: học xong làm được gì, bản đồ, khái niệm gốc, thứ tự học, tự thí nghiệm, câu hỏi tổng hợp. Thêm bài mới thì cập nhật mục "Thứ tự học".
+
 ---
 
 ## 3. Frontmatter & trạng thái
@@ -142,6 +145,8 @@ Sau khi soạn, **cập nhật cột Status trong [CURRICULUM.md](../CURRICULUM.
 - [ ] Mọi link tương đối hoạt động; ID tham chiếu tồn tại trong CURRICULUM.md.
 - [ ] Có mục Tài liệu tham khảo với link nguồn gốc.
 - [ ] Frontmatter: `status: draft`, `last_updated` đúng ngày.
+- [ ] Chạy `python tools/check_links.py` và `python tools/build_flashcards.py` (câu hỏi và đáp án Self-check phải cùng số lượng, đánh số 1., 2., …).
+- [ ] Test của lab chờ theo **điều kiện**, không `Thread.sleep` rồi hy vọng: chạy lặp 3 lần khi máy đang bận vẫn phải xanh.
 - [ ] CURRICULUM.md: dòng ID tương ứng đổi 🔲 → ✍️.
 - [ ] Không tạo/sửa `my-notes.md`, `weekly-log/`, bug-case/post-mortem thật.
 

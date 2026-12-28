@@ -86,14 +86,14 @@ sequenceDiagram
         Note over Tx1,Tx2: Pattern SAI: App Read-Modify-Write dưới READ COMMITTED -> LOST UPDATE!
         Tx1->>DB: SELECT amount -> 1000
         Tx2->>DB: SELECT amount -> 1000
-        Tx1->>DB: UPDATE SET amount = 1100; COMMIT
-        Tx2->>DB: UPDATE SET amount = 1200; COMMIT
+        Tx1->>DB: UPDATE SET amount = 1100#59; COMMIT
+        Tx2->>DB: UPDATE SET amount = 1200#59; COMMIT
         Note over DB: Kết quả = 1200 (Mất +100 của Tx1!)
     end
 
     rect rgb(235, 250, 235)
         Note over Tx1,Tx2: Pattern ĐÚNG: REPEATABLE READ (First-Committer-Wins)
-        Tx1->>DB: UPDATE SET amount = 1100; COMMIT
+        Tx1->>DB: UPDATE SET amount = 1100#59; COMMIT
         Tx2->>DB: UPDATE SET amount = 1200 (chạm dòng đã đổi sau snapshot!)
         DB-->>Tx2: ERROR SQLSTATE 40001 (could not serialize access) -> App retry!
     end

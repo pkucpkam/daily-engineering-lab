@@ -159,15 +159,15 @@ sequenceDiagram
     participant API
     participant DB
     participant PG as Payment Gateway
-    API->>DB: TX1 (ms): INSERT order status=PENDING_PAYMENT, idempotency_key; reserve inventory (UPDATE ... atomic); COMMIT
+    API->>DB: TX1 (ms): INSERT order status=PENDING_PAYMENT, idempotency_key#59; reserve inventory (UPDATE ... atomic)#59; COMMIT
     API->>PG: charge(order_id, idempotency_key) — KHÔNG giữ connection, timeout 5s
     alt thành công
-        API->>DB: TX2 (ms): UPDATE order SET status=PAID WHERE id=? AND status='PENDING_PAYMENT'; INSERT receipt; COMMIT
+        API->>DB: TX2 (ms): UPDATE order SET status=PAID WHERE id=? AND status='PENDING_PAYMENT'#59; INSERT receipt#59; COMMIT
     else timeout / không rõ kết quả
         API->>DB: TX2: UPDATE order SET status=PAYMENT_UNKNOWN
         Note over API,PG: job đối soát (DB-12 queue) hỏi lại cổng theo idempotency_key
     else thất bại rõ ràng
-        API->>DB: TX2: status=PAYMENT_FAILED; release inventory
+        API->>DB: TX2: status=PAYMENT_FAILED#59; release inventory
     end
 ```
 

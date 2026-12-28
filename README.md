@@ -37,13 +37,13 @@ flowchart LR
 
 ---
 
-## 📊 Tiến độ hiện tại (2026-12-25)
+## 📊 Tiến độ hiện tại (2026-12-28)
 
-> Xem bảng đầy đủ 234 mục tại [CURRICULUM.md](./CURRICULUM.md). Trạng thái: 🔲 todo · ✍️ draft (đã soạn) · 👀 review (đang học) · ✅ done (qua explain-back).
+> Xem bảng đầy đủ 243 mục tại [CURRICULUM.md](./CURRICULUM.md). Trạng thái: 🔲 todo · ✍️ draft (đã soạn) · 👀 review (đang học) · ✅ done (qua explain-back).
 
-- **Giáo trình đã soạn (`✍️ draft`):** **`234 / 234` (`100%`)** · **Đang học (`👀`):** `0` · **Hoàn thành (`✅`):** `0` · **Chờ soạn (`🔲`):** `0`
+- **Giáo trình đã soạn (`✍️ draft`):** **`243 / 243` (`100%`)** · **Đang học (`👀`):** `0` · **Hoàn thành (`✅`):** `0` · **Chờ soạn (`🔲`):** `0`
 - **"Đã soạn" không có nghĩa là "đã chạy".** Lab nào ghi *Chưa chạy kiểm chứng*, hoặc không ghi gì về việc này, thì số liệu và lệnh trong đó là kỳ vọng; gặp khác biệt thì tin máy của bạn và sửa lại bài.
-- **Bắt đầu từ đâu:** Quý 0 · Bridge, bài [GIT-01](./00-foundations/git-workflow/README.md), rồi theo thứ tự giai đoạn trong [CURRICULUM.md](./CURRICULUM.md).
+- **Bắt đầu từ đâu:** mở [STUDY-PLAN.md](./STUDY-PLAN.md), làm mục "Trước tuần 1", rồi đi theo lịch từng tuần (109 tuần, có tuần đệm).
 
 ---
 
@@ -53,12 +53,19 @@ flowchart LR
 daily-engineering-lab/
 ├── README.md                                  ← Tổng quan & Định hướng repository
 ├── ROADMAP.md                                 ← Lộ trình 3 năm chi tiết & Ma trận kỹ năng
+├── STUDY-PLAN.md                              ← Lịch học theo tuần: học kỹ / đọc nhanh / khi cần, gắn với project
 ├── CURRICULUM.md                              ← Danh mục TOÀN BỘ bài học / lab / bài tập (có ID, status)
 │
 ├── docs/
+│   ├── HOW-TO-LEARN.md                        ← Cách học: bản đồ chủ đề, 5 bước học một bài, khi bí, dùng AI
 │   ├── CONTENT-GUIDE.md                       ← Quy chuẩn soạn nội dung (cho người & agent)
 │   ├── AGENT-PROMPT.md                        ← Prompt giao việc cho agent soạn giáo trình
-│   └── templates/                             ← lesson / exercises / solutions / lab / pattern / incident / ADR / weekly-log
+│   ├── flashcards/                            ← Bộ thẻ Anki sinh từ câu Self-check của mọi bài
+│   └── templates/                             ← lesson / exercises / solutions / lab / pattern / incident / design-doc / ADR / weekly-log
+│
+├── tools/                                     ← Kiểm tra link, sơ đồ; sinh thẻ ôn tập; chọn lab cho CI
+│
+├── website/                                   ← Web học: tuần này, tiến độ, ôn thẻ (VitePress, đọc thẳng từ Markdown)
 │
 ├── weekly-log/                                ← Nhật ký tuần (người học tự viết, tiếng Anh)
 │
@@ -71,9 +78,9 @@ daily-engineering-lab/
 │   ├── java-jvm/                              ← Java 7→21, class loading, memory, JIT, GC, heap dump
 │   ├── code-quality/                          ← SOLID, refactoring legacy, testing, Testcontainers
 │   ├── concurrency/                           ← JMM, thread pool, locks, virtual threads, thread dump
-│   ├── database/                              ← PostgreSQL internals: index, planner, MVCC, locking, pool
+│   ├── database/                              ← PostgreSQL internals: index, planner, MVCC, locking, pool, PITR
 │   ├── performance/                           ← Percentiles, Little's Law, JMH, load test, profiling
-│   ├── backend-architecture/                  ← Spring internals, API, caching, resilience, architecture
+│   ├── backend-architecture/                  ← Spring internals, API, caching, resilience, batch, DDD
 │   ├── distributed-systems/                   ← Replication, consensus, Kafka, Outbox, Saga, locks
 │   ├── security/                              ← OWASP, OAuth2/OIDC, JWT, injection, threat modeling
 │   ├── ai-engineering/                        ← AI-assisted dev, embeddings, RAG, LLM prod, agents
@@ -103,10 +110,11 @@ daily-engineering-lab/
 
 ### 📖 Cách dùng repo mỗi ngày
 
-1. Mở [CURRICULUM.md](./CURRICULUM.md) → lấy bài tiếp theo của giai đoạn hiện tại.
-2. Đọc lý thuyết (`README.md` của bài) → làm `exercises.md` → chạy `lab/`.
-3. Tự viết `my-notes.md` + làm explain-back (5 phút, không nhìn tài liệu). Qua được → đổi status sang ✅.
-4. Chủ nhật: viết `weekly-log/`.
+1. Mở [STUDY-PLAN.md](./STUDY-PLAN.md) → lấy bài của tuần hiện tại.
+2. Chủ đề mới: đọc phần **Hướng học** trong README của chủ đề trước. Phương pháp chung: [docs/HOW-TO-LEARN.md](./docs/HOW-TO-LEARN.md).
+3. Đọc lý thuyết (`README.md` của bài) → làm `exercises.md` → chạy `lab/`.
+4. Tự viết `my-notes.md` + làm explain-back (5 phút, không nhìn tài liệu). Qua được → đổi status sang ✅.
+5. Chủ nhật: viết `weekly-log/`.
 
 Mỗi bài học là một thư mục chuẩn: `README.md` (lý thuyết) · `exercises.md` · `solutions.md` · `lab/` · `my-notes.md`. Quy chuẩn: [docs/CONTENT-GUIDE.md](./docs/CONTENT-GUIDE.md).
 

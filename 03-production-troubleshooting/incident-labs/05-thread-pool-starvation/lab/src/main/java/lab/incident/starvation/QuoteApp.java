@@ -7,8 +7,11 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.TreeMap;
 import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.ForkJoinPool;
@@ -73,8 +76,19 @@ public final class QuoteApp implements AutoCloseable {
     }
 
     /** Controller: đẩy request vào quotePool (như @Async / executor của web framework). */
-    public CompletableFuture<Integer> handle(int id) {
-        return CompletableFuture.supplyAsync(() -> "fixed".equals(mode) ? buildQuoteBulkhead(id) : buildQuote(id), quotePool);
+    public CompletableFuture<Integer> handle(int id, CountDownLatch allArrived) {
+        return CompletableFuture.supplyAsync(() -> {
+            awaitQuietly(allArrived);
+            return "fixed".equals(mode) ? buildQuoteBulkhead(id) : buildQuote(id);
+        }, quotePool);
+    }
+
+    private static void awaitQuietly(CountDownLatch latch) {
+        try {
+            latch.await();
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+        }
     }
 
     public record LoadResult(String mode, int poolSize, int concurrency, int ok, int timeouts, long p50, long p99) {
@@ -89,9 +103,13 @@ public final class QuoteApp implements AutoCloseable {
     public LoadResult burst(int poolSize, int concurrency, PrintStream dumpOut) throws Exception {
         long t0 = System.nanoTime();
         List<CompletableFuture<Integer>> fs = new ArrayList<>();
+        // Mọi request vào pool rồi mới bắt đầu xử lý. Thiếu chốt này, trên máy bận request đầu có thể
+        // xong trước khi request cuối tới, và sự cố lúc có lúc không.
+        CountDownLatch allArrived = new CountDownLatch(1);
         for (int i = 0; i < concurrency; i++) {
-            fs.add(handle(i));
+            fs.add(handle(i, allArrived));
         }
+        allArrived.countDown();
         if (dumpOut != null) {
             Thread.sleep(500);
             threadDump(dumpOut);
@@ -116,7 +134,8 @@ public final class QuoteApp implements AutoCloseable {
 
     // ------------------------------------------------------------------ commonPool
 
-    public record CommonPoolResult(String variant, int commonPoolParallelism, long parallelStreamMs) {
+    /** {@code streamThreads}: số thread thật sự tham gia parallelStream, kể cả thread gọi. */
+    public record CommonPoolResult(String variant, int commonPoolParallelism, long parallelStreamMs, int streamThreads) {
         @Override
         public String toString() {
             return String.format("%-44s commonPool.parallelism=%d → parallelStream(tính hạng thành viên) = %5dms",
@@ -126,8 +145,13 @@ public final class QuoteApp implements AutoCloseable {
 
     /** Một tác vụ CPU nhỏ dùng parallelStream (= commonPool) ở module khác: tính hạng thành viên. */
     static long loyaltyScoring() {
+        return loyaltyScoring(ConcurrentHashMap.newKeySet());
+    }
+
+    private static long loyaltyScoring(Set<Thread> workers) {
         long t0 = System.nanoTime();
         long sum = IntStream.range(0, 48).parallel().mapToLong(i -> {
+            workers.add(Thread.currentThread());
             long x = 0;
             for (int k = 0; k < 6_000_000; k++) {
                 x += (k ^ i) % 7;
@@ -160,10 +184,11 @@ public final class QuoteApp implements AutoCloseable {
                     : CompletableFuture.runAsync(slowAudit));
         }
         Thread.sleep(100);
-        long ms = loyaltyScoring();
+        Set<Thread> workers = ConcurrentHashMap.newKeySet();
+        long ms = loyaltyScoring(workers);
         CompletableFuture.allOf(blockers.toArray(new CompletableFuture[0])).get(30, TimeUnit.SECONDS);
         dedicated.shutdown();
-        return new CommonPoolResult(variant, ForkJoinPool.getCommonPoolParallelism(), ms);
+        return new CommonPoolResult(variant, ForkJoinPool.getCommonPoolParallelism(), ms, workers.size());
     }
 
     // ------------------------------------------------------------------ thread dump

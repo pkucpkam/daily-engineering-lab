@@ -1,0 +1,11 @@
+Luật cảnh báo đang bật cho backup (trích):
+
+- alert: BackupMissing
+  expr: time() - backup_last_file_mtime_seconds > 26 * 3600
+  annotations: "Hơn 26 giờ chưa có file backup mới"
+
+Lịch sử 30 ngày của BackupMissing: 0 lần kích hoạt.
+
+Nhật ký thay đổi:
+2026-12-04 16:30  Nâng dung lượng máy DB. Firewall mới đặt giới hạn phiên: tự cắt kết nối ra ngoài sau 60 giây.
+2026-12-04 16:45  Kiểm tra ứng dụng: bình thường. Đóng thay đổi.

@@ -1,0 +1,36 @@
+name: Nội dung
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: tools/mermaid-check/package-lock.json
+
+      - name: Link nội bộ
+        run: python tools/check_links.py
+
+      - name: Bộ thẻ ôn tập còn khớp với bài
+        if: ${{ !cancelled() }}
+        run: python tools/build_flashcards.py --check
+
+      - name: Cú pháp sơ đồ Mermaid
+        if: ${{ !cancelled() }}
+        working-directory: tools/mermaid-check
+        run: npm ci && npm run check

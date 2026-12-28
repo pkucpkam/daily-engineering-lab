@@ -4,6 +4,32 @@ Trục kỹ thuật phần mềm tập trung vào việc làm chủ kiến trúc
 
 ---
 
+## 🧭 Bản đồ trục Software Engineering
+
+```mermaid
+flowchart LR
+    CQ["code-quality: sửa được an toàn"] --> ARCH["backend-architecture"]
+    JVM["java-jvm"] --> CONC["concurrency"] --> DB["database"] --> ARCH
+    CONC --> PERF["performance"]
+    DB --> PERF
+    ARCH --> DIST["distributed-systems"] --> SD["system-design"]
+    ARCH --> SEC["security"]
+    PAT["patterns, concept-decisions"] -.-> ARCH & DIST
+```
+
+| Nhóm | Câu hỏi trung tâm | Chủ đề |
+| :--- | :--- | :--- |
+| Code tốt | sửa mà không sợ? | [code-quality](./code-quality/README.md) |
+| Một máy | thread, bộ nhớ, dữ liệu chạy thế nào? | [java-jvm](./java-jvm/README.md), [concurrency](./concurrency/README.md), [database](./database/README.md), [performance](./performance/README.md) |
+| Một service | dựng và giữ nó đứng vững? | [backend-architecture](./backend-architecture/README.md), [security](./security/README.md) |
+| Nhiều service | vẫn đúng khi mạng hỏng? | [distributed-systems](./distributed-systems/README.md) |
+| Lựa chọn | vì sao cách này, không phải cách kia? | [patterns](./patterns/README.md), [concept-decisions](./concept-decisions/README.md), [system-design](./system-design/README.md) |
+| LLM như một thành phần | đo và kiểm soát nó ra sao? | [ai-engineering](./ai-engineering/README.md) |
+
+**Hiểu sâu một máy trước khi học nhiều máy.** Người chưa rõ transaction sẽ không hiểu saga giải quyết điều gì. Mỗi thư mục có phần **Hướng học**: đọc trước bài đầu tiên. Phương pháp chung ở [HOW-TO-LEARN](../docs/HOW-TO-LEARN.md).
+
+---
+
 ## 📂 Danh mục nội dung
 
 1. [system-design/](./system-design/README.md)
