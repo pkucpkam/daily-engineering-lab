@@ -61,6 +61,24 @@ class BlockingTreeSolutionTest {
         }
     }
 
+    /** Chờ theo điều kiện thay vì đoán thời gian: test vẫn đúng khi máy đang bận. */
+    static void awaitCount(String sql, int expected) throws SQLException, InterruptedException {
+        int seen = -1;
+        try (Connection c = ds.getConnection(); Statement st = c.createStatement()) {
+            for (int attempt = 0; attempt < 250; attempt++) {
+                try (ResultSet rs = st.executeQuery(sql)) {
+                    rs.next();
+                    seen = rs.getInt(1);
+                }
+                if (seen >= expected) {
+                    return;
+                }
+                Thread.sleep(20);
+            }
+        }
+        throw new IllegalStateException("cần " + expected + ", mới thấy " + seen + ": " + sql);
+    }
+
     @Test
     void findsBothRootsAndTerminatesOnlyTheIdleOne() throws Exception {
         try (Connection c = ds.getConnection()) {
@@ -78,10 +96,11 @@ class BlockingTreeSolutionTest {
             Connection rootB = ds.getConnection();
             all.add(rootB);
             Future<?> busy = pool.submit(() -> {
-                exec(rootB, "SELECT pg_advisory_lock(7), pg_sleep(3), pg_advisory_unlock(7)");
+                exec(rootB, "SELECT pg_advisory_lock(7), pg_sleep(6), pg_advisory_unlock(7)");
                 return null;
             });
-            Thread.sleep(200);
+            // chờ rootB cầm được advisory lock rồi mới cho phiên khác xếp hàng
+            awaitCount("SELECT count(*) FROM pg_locks WHERE locktype = 'advisory' AND granted", 1);
 
             List<Future<?>> waiters = new ArrayList<>();
             for (int i = 0; i < 2; i++) {
@@ -105,7 +124,8 @@ class BlockingTreeSolutionTest {
                 });
                 th.start();
             }
-            Thread.sleep(600);
+            awaitCount("SELECT count(DISTINCT pid) FROM pg_locks WHERE NOT granted", 4);
+            Thread.sleep(400); // rootA phải nằm yên lâu hơn ngưỡng 0,3 giây của TERMINATE_IDLE_ROOTS
 
             Map<Integer, Integer> roots = new HashMap<>();
             try (Connection obs = ds.getConnection(); Statement st = obs.createStatement();

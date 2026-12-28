@@ -25,7 +25,7 @@ lab/
 │   └── async-profiler.sh                    # flame graph cpu / wall / alloc (Linux/macOS)
 ├── src/main/java/lab/performance/profiling/
 │   ├── OrderService.java                    # 3 vấn đề: String.matches, new ObjectMapper(), I/O trong synchronized
-│   ├── PoorMansSampler.java                 # sampler Thread.getAllStackTraces mỗi 5ms → CPU (RUNNABLE) & WALL
+│   ├── PoorMansSampler.java                 # sampler ThreadMXBean.dumpAllThreads mỗi 5ms → CPU (RUNNABLE) & WALL
 │   └── ProfilingLabRunner.java              # chạy SLOW / chỉ sửa CPU / chỉ sửa lock / FIXED
 ├── src/test/java/lab/performance/profiling/
 │   └── ProfilingLabTest.java                # 3 test
@@ -33,7 +33,7 @@ lab/
     └── SelfTimeSolutionTest.java            # E7
 ```
 
-> `PoorMansSampler` cố ý dùng `Thread.getAllStackTraces()` — **có safepoint bias**, đúng loại profiler mà README §3.2 cảnh báo. Ở lab này bias không làm sai kết luận vì vấn đề chính là *chờ* (wall), nhưng đừng dùng nó để tìm hot spot CPU thật — đó là việc của JFR/async-profiler.
+> `PoorMansSampler` cố ý dùng `ThreadMXBean.dumpAllThreads()` — **có safepoint bias**, đúng loại profiler mà README §3.2 cảnh báo. Ở lab này bias không làm sai kết luận vì vấn đề chính là *chờ* (wall), nhưng đừng dùng nó để tìm hot spot CPU thật — đó là việc của JFR/async-profiler.
 
 ## 2. Chạy
 

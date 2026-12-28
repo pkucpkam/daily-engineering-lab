@@ -61,7 +61,7 @@ class MaterializedConflictSolutionTest {
         }
         if (locked != null) {
             locked.countDown();
-            Thread.sleep(200); // giữ lock để tx kia chắc chắn phải xếp hàng
+            awaitBlockedSession(); // giữ lock tới khi tx kia THẬT SỰ xếp hàng; sleep cố định sẽ sai khi máy bận
         }
         int seen;
         try (Statement st = c.createStatement();
@@ -83,6 +83,22 @@ class MaterializedConflictSolutionTest {
             }
         }
         return true;
+    }
+
+    /** Chờ tới khi có một phiên đang đợi lock. */
+    static void awaitBlockedSession() throws SQLException, InterruptedException {
+        try (Connection observer = ds.getConnection(); Statement st = observer.createStatement()) {
+            for (int attempt = 0; attempt < 400; attempt++) {
+                try (ResultSet rs = st.executeQuery("SELECT count(*) FROM pg_locks WHERE NOT granted")) {
+                    rs.next();
+                    if (rs.getInt(1) > 0) {
+                        return;
+                    }
+                }
+                Thread.sleep(20);
+            }
+        }
+        throw new IllegalStateException("tx thứ hai không xếp hàng sau 8 giây");
     }
 
     static String[] race(int isolation, boolean bumpParent) throws Exception {

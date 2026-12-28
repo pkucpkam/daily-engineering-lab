@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.TreeMap;
 import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.ForkJoinPool;
@@ -73,8 +74,19 @@ public final class QuoteApp implements AutoCloseable {
     }
 
     /** Controller: đẩy request vào quotePool (như @Async / executor của web framework). */
-    public CompletableFuture<Integer> handle(int id) {
-        return CompletableFuture.supplyAsync(() -> "fixed".equals(mode) ? buildQuoteBulkhead(id) : buildQuote(id), quotePool);
+    public CompletableFuture<Integer> handle(int id, CountDownLatch allArrived) {
+        return CompletableFuture.supplyAsync(() -> {
+            awaitQuietly(allArrived);
+            return "fixed".equals(mode) ? buildQuoteBulkhead(id) : buildQuote(id);
+        }, quotePool);
+    }
+
+    private static void awaitQuietly(CountDownLatch latch) {
+        try {
+            latch.await();
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+        }
     }
 
     public record LoadResult(String mode, int poolSize, int concurrency, int ok, int timeouts, long p50, long p99) {
@@ -89,9 +101,13 @@ public final class QuoteApp implements AutoCloseable {
     public LoadResult burst(int poolSize, int concurrency, PrintStream dumpOut) throws Exception {
         long t0 = System.nanoTime();
         List<CompletableFuture<Integer>> fs = new ArrayList<>();
+        // Mọi request vào pool rồi mới bắt đầu xử lý. Thiếu chốt này, trên máy bận request đầu có thể
+        // xong trước khi request cuối tới, và sự cố lúc có lúc không.
+        CountDownLatch allArrived = new CountDownLatch(1);
         for (int i = 0; i < concurrency; i++) {
-            fs.add(handle(i));
+            fs.add(handle(i, allArrived));
         }
+        allArrived.countDown();
         if (dumpOut != null) {
             Thread.sleep(500);
             threadDump(dumpOut);
