@@ -77,7 +77,7 @@ sequenceDiagram
     Service->>DAO: insertLine(Dòng 100 - Bị trùng Unique Key!)
     DAO->>DB: SQL INSERT -> DB2 Trả lỗi -803 (Duplicate Key)
     
-    Note over DAO: DAO nuốt Exception!<br/>try { insert() } catch(Exception e) { log.error("Lỗi dòng 100"); }
+    Note over DAO: DAO nuốt Exception!<br/>try { insert() } catch(Exception e) { log.error("Lỗi dòng 100")#59; }
     DAO-->>Service: Trả về thành công (Không throw exception lên Service)
     
     Service-->>Controller: Hoàn thành hàm processBatchData()

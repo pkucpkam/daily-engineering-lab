@@ -4,6 +4,33 @@ Trục kỹ thuật hạ tầng và vận hành, xây dựng tư duy **Infrastru
 
 ---
 
+## 🧭 Bản đồ trục DevOps
+
+```mermaid
+flowchart LR
+    L["Linux, mạng"] --> C["Container"] --> K["Kubernetes"]
+    L --> A["AWS"] --> T["Terraform"]
+    C --> P["CI/CD"]
+    T --> P
+    K --> P --> O["Observability, SRE"]
+    O -->|học từ sự cố| P
+```
+
+DevOps không phải danh sách công cụ. Nó là một vòng: **đưa thay đổi ra → quan sát → học → thay đổi tiếp**, nhanh và quay lại được. Mỗi công cụ phục vụ một đoạn của vòng đó.
+
+| Bước | Câu hỏi | Học bằng tay trước, rồi mới tự động |
+| :--- | :--- | :--- |
+| 1. Linux, mạng | process và gói tin đi đâu? | `strace`, `ss`, `curl -v` |
+| 2. Container | đóng gói thế nào cho giống nhau mọi nơi? | tự tạo namespace trước khi dùng Docker |
+| 3. Cloud | mạng và quyền ghép ra sao? | bấm tay một lần, rồi Terraform |
+| 4. CI/CD | giao hàng nhỏ, nhanh, quay lại được? | pipeline 10 dòng, thêm dần |
+| 5. Kubernetes | ai giữ cho nó chạy? | viết YAML tay trước khi dùng Helm |
+| 6. SRE | đủ tốt là bao nhiêu? | SLO trước, dashboard sau |
+
+Người có nền backend có lợi thế: bạn biết ứng dụng cần gì. Dùng Project 1 làm ứng dụng cho cả sáu bước. Mỗi thư mục có phần **Hướng học** riêng; phương pháp chung ở [HOW-TO-LEARN](../docs/HOW-TO-LEARN.md).
+
+---
+
 ## 📂 Danh mục chuyên đề
 
 | Thư mục | Chủ đề trọng tâm | Công nghệ / Khái niệm |

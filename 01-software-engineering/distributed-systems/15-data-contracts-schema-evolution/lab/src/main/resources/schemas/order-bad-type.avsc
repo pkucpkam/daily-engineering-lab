@@ -1,0 +1,7 @@
+{
+  "type": "record", "name": "OrderPlaced", "namespace": "shop.events",
+  "fields": [
+    {"name": "orderId", "type": "string"},
+    {"name": "amount", "type": "string"}
+  ]
+}

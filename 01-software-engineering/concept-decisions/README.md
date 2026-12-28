@@ -4,6 +4,50 @@ Phân tích đánh đổi A vs B có số liệu, kết thúc bằng *Final Deci
 
 ---
 
+<!-- GUIDE:START -->
+## 🧭 Hướng học chủ đề này
+
+**Học xong bạn làm được:** chọn giữa hai phương án đều hợp lý, bằng tiêu chí và số đo, và ghi lại để sau này không phải cãi lại.
+
+### Cách đọc một bài so sánh
+```mermaid
+flowchart LR
+    C["Bối cảnh, con số"] --> G["Tự chọn trước, viết lý do"]
+    G --> R["Đọc phân tích"] --> F["Final Decision Rule"]
+    F --> X["Đổi một con số: quyết định có lật không?"]
+```
+Giá trị không nằm ở đáp án mà ở **điểm lật**: tới mức nào thì phương án kia thắng.
+
+### Bốn câu hỏi cho mọi quyết định
+1. **Khó quay lại đến đâu?** Dễ đổi thì chọn nhanh, đừng họp.
+2. **Ràng buộc thật là gì?** Số người, hạn chót, thứ đang vận hành được thường nặng hơn tính năng.
+3. **Phương án nào hỏng êm hơn?** Chậm đi tốt hơn sai âm thầm.
+4. **Đo được không?** Đo được trong hai ngày thì đừng tranh luận hai tuần.
+
+### Ghép với bài học
+| Quyết định | Đọc sau khi học |
+| :-- | :-- |
+| [CD-01](./isolation-level-choice.md) | [DB-10](../database/10-isolation-levels-anomalies/README.md), [DB-11](../database/11-write-skew-serializable/README.md) |
+| [CD-02](./connection-pool-sizing.md) | [DB-14](../database/14-connection-pool-sizing/README.md), [PERF-03](../performance/03-littles-law-queueing/README.md) |
+| [CD-03](./virtual-vs-platform-threads.md) | [CONC-08](../concurrency/08-virtual-threads/README.md) |
+| [CD-04](./redis-lock-vs-db-lock.md) | [DIST-14](../distributed-systems/14-distributed-lock-fencing/README.md) |
+| [CD-05](./kafka-vs-rabbitmq.md) | [DIST-08](../distributed-systems/08-kafka-architecture/README.md) |
+| [CD-06](./saga-orchestration-vs-choreography.md) | [DIST-12](../distributed-systems/12-saga-pattern/README.md) |
+| [CD-07](./monolith-vs-microservices.md) | [ARCH-11](../backend-architecture/11-modular-monolith-vs-microservices/README.md) |
+| [CD-08](./jenkins-vs-github-actions.md) | [CICD-02](../../02-devops-and-cloud/ci-cd-pipelines/02-jenkins-pipeline/README.md) |
+| [CD-09](./terraform-workspace-vs-directory.md) | [IAC-04](../../02-devops-and-cloud/iac-terraform/04-multi-env-layout/README.md) |
+| [CD-10](./helm-vs-kustomize.md) | [CTR-15](../../02-devops-and-cloud/containers-k8s/15-helm/README.md), [CTR-16](../../02-devops-and-cloud/containers-k8s/16-kustomize/README.md) |
+| [CD-11](./deployment-strategy-choice.md) | [CICD-07](../../02-devops-and-cloud/ci-cd-pipelines/07-deployment-strategies/README.md) |
+
+### Kiểm tra cả chủ đề
+<details><summary>Đồng nghiệp nói "X là best practice". Phản hồi thế nào?</summary>
+
+"Tốt nhất với bối cảnh nào?" Hỏi vấn đề nó giải quyết, ta có vấn đề đó không, và cái giá. Best practice là điểm bắt đầu tốt khi thiếu thông tin, không phải lý do để ngừng nghĩ.
+</details>
+
+**Việc của bạn:** mỗi chặng tự viết một quyết định có số đo của chính mình. Cách viết: [CQ-09](../code-quality/09-design-docs-adr/README.md).
+<!-- GUIDE:END -->
+
 <!-- CURRICULUM:START — sinh tự động từ CURRICULUM, cột Status cập nhật tay -->
 ## 📚 Danh sách bài
 

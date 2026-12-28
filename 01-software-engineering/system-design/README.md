@@ -4,6 +4,54 @@ Các bài thiết kế hệ thống hoàn chỉnh: requirements → estimation �
 
 ---
 
+<!-- GUIDE:START -->
+## 🧭 Hướng học chủ đề này
+
+**Học xong bạn làm được:** nhận một đề mơ hồ, hỏi đúng câu, ước lượng bằng số, vẽ kiến trúc vừa đủ và nói thẳng nó yếu ở đâu.
+
+### Bản đồ
+```mermaid
+flowchart LR
+    R["Yêu cầu: hỏi, cắt phạm vi"] --> E["Ước lượng"] --> A["API, model dữ liệu"]
+    A --> H["Sơ đồ đơn giản nhất chạy được"] --> B["Nút thắt đầu tiên?"]
+    B --> D["Đào sâu 1–2 chỗ"] --> T["Đánh đổi, khi hỏng"]
+    B -->|sửa rồi hỏi lại| H
+```
+Thiết kế hệ thống không phải ghép các hộp Kafka, Redis, Cassandra. Bắt đầu với **một app và một DB**, rồi chỉ thêm hộp khi *con số* bắt phải thêm.
+
+### Số nên thuộc
+| Đại lượng | Cỡ |
+| :-- | :-- |
+| 1 triệu lượt/ngày | khoảng 12/giây; đỉnh lấy gấp 5–10 |
+| Đọc RAM, SSD, đi về trong cùng datacenter | ~100 ns, ~100 µs, ~0,5 ms |
+| Đi về xuyên lục địa | ~150 ms |
+| PostgreSQL một máy tốt | hàng nghìn tới chục nghìn truy vấn đơn giản mỗi giây |
+| 99,9% | khoảng 43 phút hỏng mỗi tháng |
+
+Đây là bậc độ lớn để ước lượng. Khi quyết định thật thì phải đo.
+
+### Thứ tự học
+1. [SD-01](./framework-estimation.md) → [SD-02](./url-shortener.md) → [SD-03](./rate-limiter.md): khung làm bài và hai đề nhỏ.
+2. [SD-05](./ticket-booking.md) → [SD-07](./payment-system.md): tính đúng đắn dưới tranh chấp, sát với Project 1 nhất.
+3. [SD-04](./notification-system.md) → [SD-06](./news-feed.md): phát tán số lượng lớn.
+4. Luyện: mỗi tháng một đề trong [30 Advanced System Design Challenges](<./30 Advanced System Design Challenges (Interview-Level).md>).
+
+### Tự luyện một đề (60 phút)
+Tự làm 45 phút trên giấy, **nói thành tiếng** → so với bài mẫu 10 phút → viết 3 điều bỏ sót. Hai tuần sau làm lại đúng đề đó.
+
+### Kiểm tra cả chủ đề
+<details><summary>Khi nào thêm cache, read replica, sharding? Theo thứ tự nào?</summary>
+
+Sửa query và index → tăng máy → cache cho dữ liệu đọc nhiều, chịu cũ được → replica khi *đọc* là nút thắt → sharding khi *ghi* hoặc dung lượng vượt một máy. Mỗi bước tốn hơn và khó quay lại hơn bước trước.
+</details>
+<details><summary>Người phỏng vấn nói "hệ này cần nhất quán mạnh". Hỏi lại gì?</summary>
+
+"Với dữ liệu nào?" Số dư thì cần, số lượt thích thì không. Phần lớn hệ chỉ có một góc nhỏ cần mạnh; tách góc đó ra là phần hay nhất của thiết kế.
+</details>
+
+**Bẫy khi học:** học thuộc đáp án. Đổi một con số trong đề (gấp 100 lần) và xem chỗ nào vỡ trước.
+<!-- GUIDE:END -->
+
 <!-- CURRICULUM:START — sinh tự động từ CURRICULUM, cột Status cập nhật tay -->
 ## 📚 Danh sách bài
 

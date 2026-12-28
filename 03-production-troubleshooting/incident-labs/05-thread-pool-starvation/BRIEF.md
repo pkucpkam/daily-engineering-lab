@@ -15,7 +15,7 @@ last_updated: 2026-12-07
 
 > ⚠️ **SPOILER — người học đừng đọc file này trước khi làm lab.** BRIEF.md chứa hướng root cause, chỉ dành cho người soạn. Đề bài nằm ở `README.md` (agent tạo).
 
-> 🔲 **Chưa soạn** — file này hiện là *brief*. Người soạn: đọc [CONTENT-GUIDE](../../../docs/CONTENT-GUIDE.md), giữ nguyên khối Brief bên dưới và viết nội dung theo [template](../../../docs/templates/incident-lab-template.md). Danh mục: [CURRICULUM](../../../CURRICULUM.md).
+> ✍️ **Đã soạn (`draft`)** — đề bài, gợi ý và lời giải nằm cạnh file này. Quy chuẩn: [CONTENT-GUIDE](../../../docs/CONTENT-GUIDE.md), [template](../../../docs/templates/incident-lab-template.md). Danh mục: [CURRICULUM](../../../CURRICULUM.md).
 
 ## 🧭 Brief
 

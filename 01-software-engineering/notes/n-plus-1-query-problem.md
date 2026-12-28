@@ -48,17 +48,17 @@ sequenceDiagram
     participant App as Application Server (Java)
     participant DB as Database (DB2)
 
-    App->>DB: 1. SELECT * FROM customers; (Query 1)
+    App->>DB: 1. SELECT * FROM customers (Query 1)
     DB-->>App: Trả về danh sách N = 4 Khách hàng (IDs: 1, 2, 3, 4)
 
     loop Vòng lặp N lần (for each customer)
-        App->>DB: 2. SELECT * FROM contracts WHERE customer_id = 1;
+        App->>DB: 2. SELECT * FROM contracts WHERE customer_id = 1
         DB-->>App: Trả về Hợp đồng của Customer 1
-        App->>DB: 3. SELECT * FROM contracts WHERE customer_id = 2;
+        App->>DB: 3. SELECT * FROM contracts WHERE customer_id = 2
         DB-->>App: Trả về Hợp đồng của Customer 2
-        App->>DB: 4. SELECT * FROM contracts WHERE customer_id = 3;
+        App->>DB: 4. SELECT * FROM contracts WHERE customer_id = 3
         DB-->>App: Trả về Hợp đồng của Customer 3
-        App->>DB: 5. SELECT * FROM contracts WHERE customer_id = 4;
+        App->>DB: 5. SELECT * FROM contracts WHERE customer_id = 4
         DB-->>App: Trả về Hợp đồng của Customer 4
     end
     Note over App,DB: Tổng cộng: 1 + 4 = 5 câu Queries!
@@ -72,12 +72,12 @@ sequenceDiagram
     participant App as Application Server (Java)
     participant DB as Database (DB2)
 
-    App->>DB: 1. SELECT * FROM customers; (Query 1)
+    App->>DB: 1. SELECT * FROM customers (Query 1)
     DB-->>App: Trả về N = 4 Khách hàng (IDs: 1, 2, 3, 4)
 
     Note over App: Gom tất cả IDs thành danh sách: [1, 2, 3, 4]
     
-    App->>DB: 2. SELECT * FROM contracts WHERE customer_id IN (1, 2, 3, 4); (Query 2)
+    App->>DB: 2. SELECT * FROM contracts WHERE customer_id IN (1, 2, 3, 4) (Query 2)
     DB-->>App: Trả về TOÀN BỘ Hợp đồng của 4 khách hàng
 
     Note over App: Group danh sách Hợp đồng theo customer_id trong RAM Java

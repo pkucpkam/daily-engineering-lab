@@ -56,6 +56,47 @@ patterns/
 
 ---
 
+<!-- GUIDE:START -->
+## 🧭 Hướng học chủ đề này
+
+**Học xong bạn làm được:** gọi tên giải pháp trong một câu, và quan trọng hơn, nói được **khi nào không dùng** nó.
+
+### Bản đồ: bắt đầu từ triệu chứng
+| Triệu chứng | Pattern | Đi kèm |
+| :-- | :-- | :-- |
+| Dịch vụ ngoài chậm hoặc chết | [PAT-04](./timeout.md) trước tiên | [PAT-02](./retry-exponential-backoff.md), [PAT-01](./circuit-breaker.md), [PAT-03](./bulkhead.md), [PAT-05](./fallback-graceful-degradation.md) |
+| DB quá tải vì đọc | [PAT-11](./cache-aside.md) | [PAT-06](./read-replicas.md), [PAT-12](./write-through-cache.md) |
+| Ghi dồn dập | [PAT-13](./write-behind-cache.md) | [PAT-16](./competing-consumers.md) |
+| Cần ghi DB **và** báo hệ khác | [PAT-15](./outbox.md) | [PAT-18](./idempotent-consumer.md), [PAT-17](./dead-letter-queue.md) |
+| Nghiệp vụ qua nhiều service | [PAT-14](./saga.md) | [PAT-15](./outbox.md) |
+| Đọc và ghi cần hình dạng khác nhau | [PAT-07](./cqrs.md) | [PAT-08](./event-sourcing.md) nếu lịch sử là nghiệp vụ |
+| Một máy không chứa nổi | [PAT-09](./sharding.md) | |
+| Một người gửi, triệu người nhận | [PAT-10](./fan-out-write-vs-read.md) | |
+| Khách gọi quá nhiều | [PAT-20](./rate-limiter.md) | |
+| Thay hệ cũ mà không dừng | [PAT-19](./strangler-fig.md) | |
+
+### Cách học một card (20 phút)
+1. Che phần giải pháp, đọc vấn đề, **tự nghĩ cách** trong 5 phút.
+2. So với card: bạn thiếu trường hợp hỏng nào?
+3. Viết một câu theo mẫu: "Dùng X khi …, trả giá bằng …, đừng dùng khi …".
+4. Tìm nó trong một thư viện bạn đang dùng.
+
+### Thứ tự
+Đọc card **cùng tuần** với bài học sâu tương ứng: nhóm Reliability với [ARCH-08](../backend-architecture/08-timeout-retry-backoff/README.md), [ARCH-09](../backend-architecture/09-circuit-breaker-bulkhead/README.md); nhóm Cache với [ARCH-06](../backend-architecture/06-redis-caching-strategies/README.md); nhóm Messaging với [DIST-10](../distributed-systems/10-delivery-semantics/README.md) tới [DIST-12](../distributed-systems/12-saga-pattern/README.md).
+
+### Kiểm tra cả chủ đề
+<details><summary>Vì sao retry mà không có circuit breaker có thể làm sự cố nặng hơn?</summary>
+
+Dịch vụ đang quá tải nhận thêm tải từ các lần thử lại. Ba tầng, mỗi tầng thử 3 lần thành 27 lần. Chỉ retry ở một tầng, có backoff, jitter, có ngân sách retry, và breaker để ngừng hẳn.
+</details>
+<details><summary>Thứ tự lồng timeout, retry, circuit breaker?</summary>
+
+Thường gặp: retry bọc ngoài breaker, breaker bọc ngoài timeout của *từng lần* gọi. Thêm một thời hạn tổng cho cả chuỗi. Thư viện có thứ tự mặc định riêng, hãy kiểm tra trước khi tin.
+</details>
+
+**Bẫy khi học:** dùng pattern vì vừa học xong. Không có triệu chứng thì pattern chỉ là chi phí.
+<!-- GUIDE:END -->
+
 <!-- CURRICULUM:START — sinh tự động từ CURRICULUM, cột Status cập nhật tay -->
 ## 📚 Danh sách bài
 

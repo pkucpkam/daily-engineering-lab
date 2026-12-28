@@ -23,6 +23,53 @@ Khu vực nghiên cứu và triển khai giám sát hệ thống, đo lường �
 
 ---
 
+<!-- GUIDE:START -->
+## 🧭 Hướng học chủ đề này
+
+**Học xong bạn làm được:** biết hệ hỏng trước khi khách gọi, tìm nguyên nhân bằng dữ liệu, và thống nhất với nghiệp vụ "đủ tốt" là bao nhiêu.
+
+### Bản đồ
+```mermaid
+flowchart LR
+    M["Metrics: có chuyện gì?"] --> T["Traces: ở đâu?"] --> L["Logs: vì sao?"]
+    M --> S["SLI → SLO → error budget"] --> A["Alert theo burn rate"]
+    A --> R["Runbook, on-call"] --> I["Sự cố"] --> P["Post-mortem"]
+    P --> C["Chaos, game day"] --> S
+```
+Bắt đầu từ **người dùng**, không từ CPU. CPU 90% mà mọi request vẫn nhanh thì không ai cần dậy lúc 3 giờ sáng.
+
+### Khái niệm gốc
+| Khái niệm | Giải thích ngắn | Hay hiểu nhầm |
+| :-- | :-- | :-- |
+| SLI, SLO, SLA | số đo; mục tiêu nội bộ; cam kết có phạt | SLO phải chặt hơn SLA |
+| Error budget | phần được phép hỏng: 99,9% ≈ 43 phút/tháng | là thứ để *tiêu* cho thay đổi |
+| Cardinality | số chuỗi thời gian = tích các giá trị nhãn | đừng bao giờ đặt `user_id` làm nhãn |
+| RED, USE | cho dịch vụ: rate, errors, duration; cho tài nguyên: utilization, saturation, errors | |
+| Burn rate | tốc độ tiêu ngân sách lỗi | thay cho ngưỡng cố định |
+
+### Thứ tự học
+1. **Nhìn thấy:** [OBS-01](./01-three-pillars/README.md) → [OBS-02](./02-prometheus-promql/README.md) → [OBS-03](./03-cardinality/README.md) → [OBS-04](./04-grafana-red-use/README.md) → [OBS-05](./05-structured-logging-loki/README.md) → [OBS-06](./06-opentelemetry-tracing/README.md).
+2. **Quyết định:** [OBS-07](./07-sli-slo-error-budget/README.md) → [OBS-08](./08-symptom-based-alerting/README.md) → [OBS-09](./09-runbooks-oncall/README.md).
+3. **Học từ hỏng hóc:** [OBS-10](./10-incident-management/README.md) → [OBS-11](./11-chaos-engineering/README.md) → [OBS-12](./12-capacity-planning/README.md).
+
+### Tự thí nghiệm
+- Gắn metric vào Project 1, bắn tải, rồi nhờ người khác lén làm hỏng một thứ. Tìm ra chỉ bằng dashboard.
+- Với mỗi alert đang có, hỏi: "nhận được lúc 3 giờ sáng thì tôi *làm gì*?". Không có câu trả lời thì xóa hoặc hạ xuống ticket.
+
+### Kiểm tra cả chủ đề
+<details><summary>p99 tăng gấp ba, không có lỗi nào. Đi tìm thế nào?</summary>
+
+Metric: mọi endpoint hay một? Từ lúc nào, có trùng lần deploy? → Trace của request chậm: khúc nào dài ra? → Khúc đó là DB, dịch vụ ngoài hay *khoảng trống* (chờ thread, chờ connection, GC)? → Log theo `traceId` để thấy lý do. Luôn hỏi "điều gì vừa thay đổi?".
+</details>
+<details><summary>Vì sao không đặt SLO 100%?</summary>
+
+Mạng và điện thoại của người dùng đã kém hơn thế, nên họ không nhận ra. 100% nghĩa là không được thay đổi gì. Mỗi số 9 thêm vào đắt hơn nhiều lần số trước.
+</details>
+
+**Bẫy khi học:** dựng 20 dashboard. Một dashboard RED cho mỗi service và ba alert đúng có ích hơn.
+**Đọc thêm:** [Google SRE Books](https://sre.google/books/) (miễn phí), trước hết là chương về SLO và post-mortem.
+<!-- GUIDE:END -->
+
 <!-- CURRICULUM:START — sinh tự động từ CURRICULUM, cột Status cập nhật tay -->
 ## 📚 Danh sách bài
 

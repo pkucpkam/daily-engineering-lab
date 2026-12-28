@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# pg_dump giả để lab chạy không cần PostgreSQL. In ra đúng dạng đầu và cuối của pg_dump thật.
+# DUMP_FAIL=1: đứt kết nối giữa chừng, thoát với mã 1 như bản thật.
+echo "-- PostgreSQL database dump"
+for id in $(seq 1 2000); do
+  if [[ "${DUMP_FAIL:-0}" == 1 && $id -eq 40 ]]; then
+    echo 'pg_dump: error: Dumping the contents of table "orders" failed: PQgetCopyData() failed.' >&2
+    exit 1
+  fi
+  echo "INSERT INTO orders VALUES ($id, 'khach-$((id * 7919 % 10007))', $((id * 104729 % 900000)));"
+done
+echo "-- PostgreSQL database dump complete"
