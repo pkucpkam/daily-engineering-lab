@@ -83,6 +83,10 @@ Loại: **Incident lab** · Template: [incident-lab-template.md](../../docs/temp
 | INC-18 | [p99 latency cao do CPU throttling](18-cpu-throttling-latency) | Năm 2 · Q3 | ✍️ |
 | INC-19 | [Backup không khôi phục được](19-backup-cannot-restore) | Năm 1 · Q2 | ✍️ |
 | INC-20 | [Job đêm bỏ sót một nửa dữ liệu](20-batch-skips-half) | Năm 1 · Q3 | ✍️ |
+| INC-21 | [Cổng thanh toán từ chối mọi kết nối lúc nửa đêm](21-expired-certificate) | Năm 1 · Q4 | ✍️ |
+| INC-22 | [Ổ đĩa của database đầy dần rồi dừng hẳn](22-wal-disk-full) | Năm 1 · Q2 | ✍️ |
+| INC-23 | [Trang đơn hàng treo ngay sau khi deploy](23-migration-freezes-table) | Năm 1 · Q3 | ✍️ |
+| INC-24 | [Báo cáo doanh thu lệch với kế toán](24-revenue-wrong-day) | Năm 1 · Q3 | ✍️ |
 
 **Tài liệu gốc của chủ đề:** Release It! · Google SRE book · danluu/post-mortems (GitHub)
 

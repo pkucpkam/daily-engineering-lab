@@ -9,50 +9,54 @@
 
 | Loại | Số lượng |
 | :--- | ---: |
-| Bài học | 185 |
-| System design | 7 |
+| Bài học | 206 |
+| System design | 10 |
 | Pattern card | 20 |
 | Concept decision | 11 |
-| Incident lab | 20 |
-| **Tổng** | **243** |
+| Incident lab | 24 |
+| **Tổng** | **271** |
 
-### Tiến độ tổng hợp (cập nhật 2026-12-28)
+### Tiến độ tổng hợp (cập nhật 2026-12-29)
 
-> **Tổng tiến độ:** `243 / 243` (**100.0%**) đã soạn giáo trình (`✍️ draft`) · `0` đang học (`👀 review`) · `0` hoàn thành explain-back (`✅ done`) · `0` chưa soạn (`🔲 todo`).
+> **Tổng tiến độ:** `271 / 271` (**100.0%**) đã soạn giáo trình (`✍️ draft`) · `0` đang học (`👀 review`) · `0` hoàn thành explain-back (`✅ done`) · `0` chưa soạn (`🔲 todo`).
 
 #### Theo giai đoạn
 
 | Giai đoạn | Tổng | ✍️ Draft | 👀 Review | ✅ Done | 🔲 Todo | % Đã soạn | Trạng thái |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| **Quý 0 · Nhập môn** | 8 | 8 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`BASE-01..08`) |
 | **Quý 0 · Bridge** | 9 | 9 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`GIT-01..04`, `READ-01..03`, `JVM-01..02`) |
-| **Năm 1 · Q1** | 41 | 41 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`DSA-01..07`, `JVM-03..10`, `CQ-01..08`, `AI-01`, `LNX-01..15`, `INC-07..08`) |
-| **Năm 1 · Q2** | 42 | 42 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`CONC-01..10`, `DB-01..16`, `PERF-01..06`, `CD-01..03`, `INC-01..06`, `INC-19`) |
-| **Năm 1 · Q3** | 51 | 51 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`ARCH-01..14`, `CQ-09`, `PAT-01..20`, `CD-07..08`, `CTR-01..06`, `CICD-01..02`, `INC-09..13`, `INC-20`) |
-| **Năm 1 · Q4** | 44 | 44 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`DIST-01..15`, `SEC-01..05`, `SEC-07`, `AI-02..04`, `SD-01..07`, `CD-04..06`, `AWS-01..08`, `INC-14..15`) |
+| **Năm 1 · Q1** | 42 | 42 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`DSA-01..07`, `JVM-03..11`, `CQ-01..08`, `AI-01`, `LNX-01..15`, `INC-07..08`) |
+| **Năm 1 · Q2** | 44 | 44 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`CONC-01..10`, `DB-01..17`, `PERF-01..06`, `CD-01..03`, `INC-01..06`, `INC-19`, `INC-22`) |
+| **Năm 1 · Q3** | 55 | 55 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`ARCH-01..16`, `CQ-09`, `PAT-01..20`, `CD-07..08`, `CTR-01..06`, `CICD-01..02`, `INC-09..13`, `INC-20`, `INC-23..24`) |
+| **Năm 1 · Q4** | 49 | 49 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`DIST-01..16`, `SEC-01..05`, `SEC-07..08`, `AI-02..04`, `SD-01..09`, `CD-04..06`, `AWS-01..08`, `INC-14..15`, `INC-21`) |
 | **Năm 2 · Q1** | 13 | 13 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`AI-05..06`, `CD-09`, `AWS-09`, `IAC-01..09`) |
 | **Năm 2 · Q2** | 9 | 9 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`AI-07`, `CD-11`, `CICD-03..05`, `CICD-07..10`) |
 | **Năm 2 · Q3** | 16 | 16 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`CD-10`, `CTR-07..11`, `CTR-13..18`, `CICD-11`, `INC-16..18`) |
 | **Năm 2 · Q4** | 15 | 15 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`AI-08`, `CTR-12`, `CICD-06`, `OBS-01..12`) |
 | **Năm 3 · Q1** | 3 | 3 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`SEC-06`, `AI-09`, `CTR-19`) |
-| **Tổng cộng** | **243** | **243** | **0** | **0** | **0** | **100.0%** | — |
+| **Năm 3 · Q2** | 8 | 8 | 0 | 0 | 0 | 100.0% | Đã soạn đủ (`LEAD-01..07`, `SD-10`) |
+| **Tổng cộng** | **271** | **271** | **0** | **0** | **0** | **100.0%** | — |
 
 #### Theo chủ đề (Domain)
 
 | Prefix | Chủ đề | Tổng | ✍️ Draft | 👀 Review | ✅ Done | 🔲 Todo |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
+| **BASE** | [Nhập môn lập trình Java & Backend](00-foundations/programming-basics/README.md) | 8 | 8 | 0 | 0 | 0 |
 | **GIT** | [Git nâng cao](00-foundations/git-workflow/README.md) | 4 | 4 | 0 | 0 | 0 |
 | **READ** | [Đọc code không cần AI](00-foundations/code-reading/README.md) | 3 | 3 | 0 | 0 | 0 |
 | **DSA** | [DSA thực dụng](00-foundations/dsa/README.md) | 7 | 7 | 0 | 0 | 0 |
-| **JVM** | [Java hiện đại & JVM Internals](01-software-engineering/java-jvm/README.md) | 10 | 10 | 0 | 0 | 0 |
+| **JVM** | [Java hiện đại & JVM Internals](01-software-engineering/java-jvm/README.md) | 11 | 11 | 0 | 0 | 0 |
 | **CQ** | [Code Quality, Refactoring & Testing](01-software-engineering/code-quality/README.md) | 9 | 9 | 0 | 0 | 0 |
 | **CONC** | [Concurrency](01-software-engineering/concurrency/README.md) | 10 | 10 | 0 | 0 | 0 |
-| **DB** | [Database Internals (PostgreSQL)](01-software-engineering/database/README.md) | 16 | 16 | 0 | 0 | 0 |
+| **DB** | [Database Internals (PostgreSQL)](01-software-engineering/database/README.md) | 17 | 17 | 0 | 0 | 0 |
 | **PERF** | [Performance Optimization](01-software-engineering/performance/README.md) | 6 | 6 | 0 | 0 | 0 |
-| **ARCH** | [Backend Architecture](01-software-engineering/backend-architecture/README.md) | 14 | 14 | 0 | 0 | 0 |
-| **DIST** | [Distributed Systems](01-software-engineering/distributed-systems/README.md) | 15 | 15 | 0 | 0 | 0 |
-| **SEC** | [Application Security](01-software-engineering/security/README.md) | 7 | 7 | 0 | 0 | 0 |
+| **ARCH** | [Backend Architecture](01-software-engineering/backend-architecture/README.md) | 16 | 16 | 0 | 0 | 0 |
+| **DIST** | [Distributed Systems](01-software-engineering/distributed-systems/README.md) | 16 | 16 | 0 | 0 | 0 |
+| **SEC** | [Application Security](01-software-engineering/security/README.md) | 8 | 8 | 0 | 0 | 0 |
 | **AI** | [AI Engineering](01-software-engineering/ai-engineering/README.md) | 9 | 9 | 0 | 0 | 0 |
-| **SD** | [System Design](01-software-engineering/system-design/README.md) | 7 | 7 | 0 | 0 | 0 |
+| **SD** | [System Design](01-software-engineering/system-design/README.md) | 10 | 10 | 0 | 0 | 0 |
+| **LEAD** | [Technical Leadership & Kiến trúc](01-software-engineering/tech-leadership/README.md) | 7 | 7 | 0 | 0 | 0 |
 | **PAT** | [Patterns](01-software-engineering/patterns/README.md) | 20 | 20 | 0 | 0 | 0 |
 | **CD** | [Concept Decisions](01-software-engineering/concept-decisions/README.md) | 11 | 11 | 0 | 0 | 0 |
 | **LNX** | [Linux & Networking](02-devops-and-cloud/linux-networking/README.md) | 15 | 15 | 0 | 0 | 0 |
@@ -61,12 +65,27 @@
 | **IAC** | [Infrastructure as Code](02-devops-and-cloud/iac-terraform/README.md) | 9 | 9 | 0 | 0 | 0 |
 | **CICD** | [CI/CD & Delivery](02-devops-and-cloud/ci-cd-pipelines/README.md) | 11 | 11 | 0 | 0 | 0 |
 | **OBS** | [Observability & SRE](02-devops-and-cloud/observability-sre/README.md) | 12 | 12 | 0 | 0 | 0 |
-| **INC** | [Incident Labs](03-production-troubleshooting/incident-labs/README.md) | 20 | 20 | 0 | 0 | 0 |
-| **Tổng** | **22 chủ đề** | **243** | **243** | **0** | **0** | **0** |
+| **INC** | [Incident Labs](03-production-troubleshooting/incident-labs/README.md) | 24 | 24 | 0 | 0 | 0 |
+| **Tổng** | **24 chủ đề** | **271** | **271** | **0** | **0** | **0** |
 
 ## 1. Thứ tự học theo giai đoạn
 
 > Đây là danh mục theo giai đoạn. **Lịch học thực tế theo tuần, có phân mức ưu tiên, nằm ở [STUDY-PLAN.md](STUDY-PLAN.md)**; hai bên khác thứ tự thì theo STUDY-PLAN.
+
+### Quý 0 · Nhập môn — 8 mục
+
+> Chỉ dành cho người chưa vững Java và SQL cơ bản. [Bài kiểm 10 câu](00-foundations/programming-basics/README.md) cho biết có cần học không.
+
+| ID | Bài | Loại | Status |
+| :--- | :--- | :--- | :---: |
+| BASE-01 | [Chương trình Java đầu tiên: biến, kiểu, điều kiện, vòng lặp, hàm](00-foundations/programming-basics/01-first-java-program/README.md) | Bài học | ✍️ |
+| BASE-02 | [Lập trình hướng đối tượng: class, đóng gói, interface](00-foundations/programming-basics/02-classes-and-objects/README.md) | Bài học | ✍️ |
+| BASE-03 | [Collections và Stream: List, Set, Map](00-foundations/programming-basics/03-collections/README.md) | Bài học | ✍️ |
+| BASE-04 | [Exception, đọc ghi file và debugger](00-foundations/programming-basics/04-exceptions-files-debugging/README.md) | Bài học | ✍️ |
+| BASE-05 | [Maven và bài test đầu tiên](00-foundations/programming-basics/05-maven-and-first-tests/README.md) | Bài học | ✍️ |
+| BASE-06 | [SQL cơ bản: SELECT, JOIN, GROUP BY](00-foundations/programming-basics/06-sql-queries/README.md) | Bài học | ✍️ |
+| BASE-07 | [Thiết kế bảng, transaction và JDBC](00-foundations/programming-basics/07-tables-transactions-jdbc/README.md) | Bài học | ✍️ |
+| BASE-08 | [HTTP và ứng dụng Spring Boot đầu tiên](00-foundations/programming-basics/08-http-and-spring-boot/README.md) | Bài học | ✍️ |
 
 ### Quý 0 · Bridge — 9 mục
 
@@ -82,7 +101,7 @@
 | JVM-01 | [Java 7 → 21: Bridge Cheatsheet](01-software-engineering/java-jvm/01-java-8-to-21-bridge/README.md) | Bài học | ✍️ |
 | JVM-02 | [Records, Sealed classes, Pattern matching](01-software-engineering/java-jvm/02-records-sealed-pattern-matching/README.md) | Bài học | ✍️ |
 
-### Năm 1 · Q1 — 41 mục
+### Năm 1 · Q1 — 42 mục
 
 | ID | Bài | Loại | Status |
 | :--- | :--- | :--- | :---: |
@@ -101,6 +120,7 @@
 | JVM-08 | [Đọc GC log](01-software-engineering/java-jvm/08-gc-log-analysis/README.md) | Bài học | ✍️ |
 | JVM-09 | [Heap dump, Eclipse MAT, JFR](01-software-engineering/java-jvm/09-heap-dump-mat-jfr/README.md) | Bài học | ✍️ |
 | JVM-10 | [Metaspace & ClassLoader leak](01-software-engineering/java-jvm/10-metaspace-classloader-leak/README.md) | Bài học | ✍️ |
+| JVM-11 | [Nâng cấp hệ thống legacy: Java 7/8 → 21, javax → jakarta](01-software-engineering/java-jvm/11-legacy-upgrade/README.md) | Bài học | ✍️ |
 | CQ-01 | [SOLID áp dụng thực tế](01-software-engineering/code-quality/01-solid-in-practice/README.md) | Bài học | ✍️ |
 | CQ-02 | [Cohesion, Coupling, Deep modules](01-software-engineering/code-quality/02-cohesion-coupling-deep-modules/README.md) | Bài học | ✍️ |
 | CQ-03 | [Refactoring catalog & code smells](01-software-engineering/code-quality/03-refactoring-catalog/README.md) | Bài học | ✍️ |
@@ -128,7 +148,7 @@
 | INC-07 | [Memory leak trên heap](03-production-troubleshooting/incident-labs/07-memory-leak-heap/) | Incident lab | ✍️ |
 | INC-08 | [OOM Metaspace sau nhiều lần redeploy](03-production-troubleshooting/incident-labs/08-metaspace-leak-redeploy/) | Incident lab | ✍️ |
 
-### Năm 1 · Q2 — 42 mục
+### Năm 1 · Q2 — 44 mục
 
 | ID | Bài | Loại | Status |
 | :--- | :--- | :--- | :---: |
@@ -158,6 +178,7 @@
 | DB-14 | [Connection pool: HikariCP sizing & exhaustion](01-software-engineering/database/14-connection-pool-sizing/README.md) | Bài học | ✍️ |
 | DB-15 | [Timeout chain: client → app → pool → DB](01-software-engineering/database/15-timeout-chain/README.md) | Bài học | ✍️ |
 | DB-16 | [Backup, PITR và khôi phục sau thảm họa](01-software-engineering/database/16-backup-pitr/README.md) | Bài học | ✍️ |
+| DB-17 | [Partition bảng lớn và lưu trữ dữ liệu cũ](01-software-engineering/database/17-table-partitioning-archiving/README.md) | Bài học | ✍️ |
 | PERF-01 | [Phương pháp: đo trước, tối ưu sau](01-software-engineering/performance/01-measure-first/README.md) | Bài học | ✍️ |
 | PERF-02 | [Latency percentiles & coordinated omission](01-software-engineering/performance/02-latency-percentiles/README.md) | Bài học | ✍️ |
 | PERF-03 | [Little's Law & queueing theory cơ bản](01-software-engineering/performance/03-littles-law-queueing/README.md) | Bài học | ✍️ |
@@ -174,8 +195,9 @@
 | INC-05 | [Thread pool starvation](03-production-troubleshooting/incident-labs/05-thread-pool-starvation/) | Incident lab | ✍️ |
 | INC-06 | [Query chậm đột ngột do statistics cũ / plan đổi](03-production-troubleshooting/incident-labs/06-slow-query-stale-stats/) | Incident lab | ✍️ |
 | INC-19 | [Backup không khôi phục được](03-production-troubleshooting/incident-labs/19-backup-cannot-restore/) | Incident lab | ✍️ |
+| INC-22 | [Ổ đĩa của database đầy dần rồi dừng hẳn](03-production-troubleshooting/incident-labs/22-wal-disk-full/) | Incident lab | ✍️ |
 
-### Năm 1 · Q3 — 51 mục
+### Năm 1 · Q3 — 55 mục
 
 | ID | Bài | Loại | Status |
 | :--- | :--- | :--- | :---: |
@@ -193,6 +215,8 @@
 | ARCH-12 | [JPA/Hibernate internals: persistence context, flush, fetch, batch](01-software-engineering/backend-architecture/12-jpa-hibernate-internals/README.md) | Bài học | ✍️ |
 | ARCH-13 | [DDD vừa đủ: bounded context, aggregate, ranh giới transaction](01-software-engineering/backend-architecture/13-ddd-tactical-essentials/README.md) | Bài học | ✍️ |
 | ARCH-14 | [Xử lý theo lô và đối soát: chunk, chạy lại an toàn, Spring Batch](01-software-engineering/backend-architecture/14-batch-reconciliation/README.md) | Bài học | ✍️ |
+| ARCH-15 | [Tích hợp hệ thống ngoài: webhook, API đối tác, trao đổi file](01-software-engineering/backend-architecture/15-external-integration/README.md) | Bài học | ✍️ |
+| ARCH-16 | [Multi-tenancy: một hệ thống, nhiều khách hàng](01-software-engineering/backend-architecture/16-multi-tenancy/README.md) | Bài học | ✍️ |
 | CQ-09 | [Viết design doc và ADR](01-software-engineering/code-quality/09-design-docs-adr/README.md) | Bài học | ✍️ |
 | PAT-01 | [Circuit Breaker](01-software-engineering/patterns/circuit-breaker.md) | Pattern card | ✍️ |
 | PAT-02 | [Retry with Exponential Backoff & Jitter](01-software-engineering/patterns/retry-exponential-backoff.md) | Pattern card | ✍️ |
@@ -230,8 +254,10 @@
 | INC-12 | [CLOSE_WAIT tích tụ do không đóng connection](03-production-troubleshooting/incident-labs/12-close-wait-leak/) | Incident lab | ✍️ |
 | INC-13 | [Container OOMKilled dù heap còn trống](03-production-troubleshooting/incident-labs/13-container-oomkilled/) | Incident lab | ✍️ |
 | INC-20 | [Job đêm bỏ sót một nửa dữ liệu](03-production-troubleshooting/incident-labs/20-batch-skips-half/) | Incident lab | ✍️ |
+| INC-23 | [Trang đơn hàng treo ngay sau khi deploy](03-production-troubleshooting/incident-labs/23-migration-freezes-table/) | Incident lab | ✍️ |
+| INC-24 | [Báo cáo doanh thu lệch với kế toán](03-production-troubleshooting/incident-labs/24-revenue-wrong-day/) | Incident lab | ✍️ |
 
-### Năm 1 · Q4 — 44 mục
+### Năm 1 · Q4 — 49 mục
 
 | ID | Bài | Loại | Status |
 | :--- | :--- | :--- | :---: |
@@ -250,12 +276,14 @@
 | DIST-13 | [CQRS & Event Sourcing](01-software-engineering/distributed-systems/13-cqrs-event-sourcing/README.md) | Bài học | ✍️ |
 | DIST-14 | [Distributed lock & fencing token](01-software-engineering/distributed-systems/14-distributed-lock-fencing/README.md) | Bài học | ✍️ |
 | DIST-15 | [Hợp đồng dữ liệu: Avro/Protobuf, Schema Registry, tiến hóa schema](01-software-engineering/distributed-systems/15-data-contracts-schema-evolution/README.md) | Bài học | ✍️ |
+| DIST-16 | [Tìm kiếm với Elasticsearch và đồng bộ từ database](01-software-engineering/distributed-systems/16-search-index-sync/README.md) | Bài học | ✍️ |
 | SEC-01 | [OWASP Top 10 cho backend](01-software-engineering/security/01-owasp-top10-backend/README.md) | Bài học | ✍️ |
 | SEC-02 | [AuthN/AuthZ: OAuth2 & OIDC](01-software-engineering/security/02-authn-authz-oauth2-oidc/README.md) | Bài học | ✍️ |
 | SEC-03 | [JWT pitfalls](01-software-engineering/security/03-jwt-pitfalls/README.md) | Bài học | ✍️ |
 | SEC-04 | [Injection, XSS, CSRF](01-software-engineering/security/04-injection-xss-csrf/README.md) | Bài học | ✍️ |
 | SEC-05 | [Quản lý secret & cấu hình an toàn](01-software-engineering/security/05-secret-handling/README.md) | Bài học | ✍️ |
 | SEC-07 | [Spring Security thực hành: filter chain, resource server, phân quyền](01-software-engineering/security/07-spring-security-in-practice/README.md) | Bài học | ✍️ |
+| SEC-08 | [Audit log và bảo vệ dữ liệu cá nhân](01-software-engineering/security/08-audit-log-data-protection/README.md) | Bài học | ✍️ |
 | AI-02 | [Embeddings cơ bản](01-software-engineering/ai-engineering/02-embeddings-fundamentals/README.md) | Bài học | ✍️ |
 | AI-03 | [Chunking strategies](01-software-engineering/ai-engineering/03-chunking-strategies/README.md) | Bài học | ✍️ |
 | AI-04 | [Vector search với pgvector](01-software-engineering/ai-engineering/04-vector-search-pgvector/README.md) | Bài học | ✍️ |
@@ -266,6 +294,8 @@
 | SD-05 | [Ticket Booking](01-software-engineering/system-design/ticket-booking.md) | System design | ✍️ |
 | SD-06 | [News Feed](01-software-engineering/system-design/news-feed.md) | System design | ✍️ |
 | SD-07 | [Payment System](01-software-engineering/system-design/payment-system.md) | System design | ✍️ |
+| SD-08 | [Hệ thống chat realtime](01-software-engineering/system-design/chat-system.md) | System design | ✍️ |
+| SD-09 | [Sổ cái kế toán kép (ledger)](01-software-engineering/system-design/ledger-system.md) | System design | ✍️ |
 | CD-04 | [Distributed lock: Redis vs Database vs etcd](01-software-engineering/concept-decisions/redis-lock-vs-db-lock.md) | Concept decision | ✍️ |
 | CD-05 | [Kafka vs RabbitMQ](01-software-engineering/concept-decisions/kafka-vs-rabbitmq.md) | Concept decision | ✍️ |
 | CD-06 | [Saga: Orchestration vs Choreography](01-software-engineering/concept-decisions/saga-orchestration-vs-choreography.md) | Concept decision | ✍️ |
@@ -279,6 +309,7 @@
 | AWS-08 | [Deploy Project 1 lên AWS bằng tay (ClickOps)](02-devops-and-cloud/aws-cloud/08-clickops-deploy/README.md) | Bài học | ✍️ |
 | INC-14 | [Kafka consumer rebalance liên tục](03-production-troubleshooting/incident-labs/14-kafka-rebalance-loop/) | Incident lab | ✍️ |
 | INC-15 | [Xử lý trùng message (trừ tiền 2 lần)](03-production-troubleshooting/incident-labs/15-duplicate-message-processing/) | Incident lab | ✍️ |
+| INC-21 | [Cổng thanh toán từ chối mọi kết nối lúc nửa đêm](03-production-troubleshooting/incident-labs/21-expired-certificate/) | Incident lab | ✍️ |
 
 ### Năm 2 · Q1 — 13 mục
 
@@ -361,7 +392,33 @@
 | AI-09 | [Tool calling, Agents & MCP](01-software-engineering/ai-engineering/09-tool-calling-agents-mcp/README.md) | Bài học | ✍️ |
 | CTR-19 | [Operators & CRD](02-devops-and-cloud/containers-k8s/19-operators-crd/README.md) | Bài học | ✍️ |
 
+### Năm 3 · Q2 — 8 mục
+
+| ID | Bài | Loại | Status |
+| :--- | :--- | :--- | :---: |
+| LEAD-01 | [Kiến trúc bắt đầu từ thuộc tính chất lượng](01-software-engineering/tech-leadership/01-architecture-from-quality-attributes/README.md) | Bài học | ✍️ |
+| LEAD-02 | [Ước lượng, dự báo và quản lý rủi ro dự án](01-software-engineering/tech-leadership/02-estimation-and-risk/README.md) | Bài học | ✍️ |
+| LEAD-03 | [Tạo đồng thuận kỹ thuật và ảnh hưởng không cần chức danh](01-software-engineering/tech-leadership/03-technical-consensus/README.md) | Bài học | ✍️ |
+| LEAD-04 | [Code review có chiều sâu và kèm người khác](01-software-engineering/tech-leadership/04-code-review-and-mentoring/README.md) | Bài học | ✍️ |
+| LEAD-05 | [Nợ kỹ thuật và di trú hệ thống lớn](01-software-engineering/tech-leadership/05-tech-debt-and-large-migrations/README.md) | Bài học | ✍️ |
+| LEAD-06 | [Chi phí, ROI và quyết định tự làm hay mua](01-software-engineering/tech-leadership/06-cost-and-build-vs-buy/README.md) | Bài học | ✍️ |
+| LEAD-07 | [Tổ chức, Conway và chiến lược kỹ thuật](01-software-engineering/tech-leadership/07-org-design-and-technical-strategy/README.md) | Bài học | ✍️ |
+| SD-10 | [Hệ thống nhiều region: dự phòng thảm họa và active-active](01-software-engineering/system-design/multi-region-system.md) | System design | ✍️ |
+
 ## 2. Theo chủ đề
+
+### BASE — Nhập môn lập trình Java & Backend · [`00-foundations/programming-basics/`](00-foundations/programming-basics/README.md)
+
+| ID | Bài | Giai đoạn | Status |
+| :--- | :--- | :--- | :---: |
+| BASE-01 | [Chương trình Java đầu tiên: biến, kiểu, điều kiện, vòng lặp, hàm](00-foundations/programming-basics/01-first-java-program/README.md) | Quý 0 · Nhập môn | ✍️ |
+| BASE-02 | [Lập trình hướng đối tượng: class, đóng gói, interface](00-foundations/programming-basics/02-classes-and-objects/README.md) | Quý 0 · Nhập môn | ✍️ |
+| BASE-03 | [Collections và Stream: List, Set, Map](00-foundations/programming-basics/03-collections/README.md) | Quý 0 · Nhập môn | ✍️ |
+| BASE-04 | [Exception, đọc ghi file và debugger](00-foundations/programming-basics/04-exceptions-files-debugging/README.md) | Quý 0 · Nhập môn | ✍️ |
+| BASE-05 | [Maven và bài test đầu tiên](00-foundations/programming-basics/05-maven-and-first-tests/README.md) | Quý 0 · Nhập môn | ✍️ |
+| BASE-06 | [SQL cơ bản: SELECT, JOIN, GROUP BY](00-foundations/programming-basics/06-sql-queries/README.md) | Quý 0 · Nhập môn | ✍️ |
+| BASE-07 | [Thiết kế bảng, transaction và JDBC](00-foundations/programming-basics/07-tables-transactions-jdbc/README.md) | Quý 0 · Nhập môn | ✍️ |
+| BASE-08 | [HTTP và ứng dụng Spring Boot đầu tiên](00-foundations/programming-basics/08-http-and-spring-boot/README.md) | Quý 0 · Nhập môn | ✍️ |
 
 ### GIT — Git nâng cao · [`00-foundations/git-workflow/`](00-foundations/git-workflow/README.md)
 
@@ -406,6 +463,7 @@
 | JVM-08 | [Đọc GC log](01-software-engineering/java-jvm/08-gc-log-analysis/README.md) | Năm 1 · Q1 | ✍️ |
 | JVM-09 | [Heap dump, Eclipse MAT, JFR](01-software-engineering/java-jvm/09-heap-dump-mat-jfr/README.md) | Năm 1 · Q1 | ✍️ |
 | JVM-10 | [Metaspace & ClassLoader leak](01-software-engineering/java-jvm/10-metaspace-classloader-leak/README.md) | Năm 1 · Q1 | ✍️ |
+| JVM-11 | [Nâng cấp hệ thống legacy: Java 7/8 → 21, javax → jakarta](01-software-engineering/java-jvm/11-legacy-upgrade/README.md) | Năm 1 · Q1 | ✍️ |
 
 ### CQ — Code Quality, Refactoring & Testing · [`01-software-engineering/code-quality/`](01-software-engineering/code-quality/README.md)
 
@@ -456,6 +514,7 @@
 | DB-14 | [Connection pool: HikariCP sizing & exhaustion](01-software-engineering/database/14-connection-pool-sizing/README.md) | Năm 1 · Q2 | ✍️ |
 | DB-15 | [Timeout chain: client → app → pool → DB](01-software-engineering/database/15-timeout-chain/README.md) | Năm 1 · Q2 | ✍️ |
 | DB-16 | [Backup, PITR và khôi phục sau thảm họa](01-software-engineering/database/16-backup-pitr/README.md) | Năm 1 · Q2 | ✍️ |
+| DB-17 | [Partition bảng lớn và lưu trữ dữ liệu cũ](01-software-engineering/database/17-table-partitioning-archiving/README.md) | Năm 1 · Q2 | ✍️ |
 
 ### PERF — Performance Optimization · [`01-software-engineering/performance/`](01-software-engineering/performance/README.md)
 
@@ -486,6 +545,8 @@
 | ARCH-12 | [JPA/Hibernate internals: persistence context, flush, fetch, batch](01-software-engineering/backend-architecture/12-jpa-hibernate-internals/README.md) | Năm 1 · Q3 | ✍️ |
 | ARCH-13 | [DDD vừa đủ: bounded context, aggregate, ranh giới transaction](01-software-engineering/backend-architecture/13-ddd-tactical-essentials/README.md) | Năm 1 · Q3 | ✍️ |
 | ARCH-14 | [Xử lý theo lô và đối soát: chunk, chạy lại an toàn, Spring Batch](01-software-engineering/backend-architecture/14-batch-reconciliation/README.md) | Năm 1 · Q3 | ✍️ |
+| ARCH-15 | [Tích hợp hệ thống ngoài: webhook, API đối tác, trao đổi file](01-software-engineering/backend-architecture/15-external-integration/README.md) | Năm 1 · Q3 | ✍️ |
+| ARCH-16 | [Multi-tenancy: một hệ thống, nhiều khách hàng](01-software-engineering/backend-architecture/16-multi-tenancy/README.md) | Năm 1 · Q3 | ✍️ |
 
 ### DIST — Distributed Systems · [`01-software-engineering/distributed-systems/`](01-software-engineering/distributed-systems/README.md)
 
@@ -506,6 +567,7 @@
 | DIST-13 | [CQRS & Event Sourcing](01-software-engineering/distributed-systems/13-cqrs-event-sourcing/README.md) | Năm 1 · Q4 | ✍️ |
 | DIST-14 | [Distributed lock & fencing token](01-software-engineering/distributed-systems/14-distributed-lock-fencing/README.md) | Năm 1 · Q4 | ✍️ |
 | DIST-15 | [Hợp đồng dữ liệu: Avro/Protobuf, Schema Registry, tiến hóa schema](01-software-engineering/distributed-systems/15-data-contracts-schema-evolution/README.md) | Năm 1 · Q4 | ✍️ |
+| DIST-16 | [Tìm kiếm với Elasticsearch và đồng bộ từ database](01-software-engineering/distributed-systems/16-search-index-sync/README.md) | Năm 1 · Q4 | ✍️ |
 
 ### SEC — Application Security · [`01-software-engineering/security/`](01-software-engineering/security/README.md)
 
@@ -518,6 +580,7 @@
 | SEC-05 | [Quản lý secret & cấu hình an toàn](01-software-engineering/security/05-secret-handling/README.md) | Năm 1 · Q4 | ✍️ |
 | SEC-06 | [Threat modeling (STRIDE)](01-software-engineering/security/06-threat-modeling/README.md) | Năm 3 · Q1 | ✍️ |
 | SEC-07 | [Spring Security thực hành: filter chain, resource server, phân quyền](01-software-engineering/security/07-spring-security-in-practice/README.md) | Năm 1 · Q4 | ✍️ |
+| SEC-08 | [Audit log và bảo vệ dữ liệu cá nhân](01-software-engineering/security/08-audit-log-data-protection/README.md) | Năm 1 · Q4 | ✍️ |
 
 ### AI — AI Engineering · [`01-software-engineering/ai-engineering/`](01-software-engineering/ai-engineering/README.md)
 
@@ -544,6 +607,21 @@
 | SD-05 | [Ticket Booking](01-software-engineering/system-design/ticket-booking.md) | Năm 1 · Q4 | ✍️ |
 | SD-06 | [News Feed](01-software-engineering/system-design/news-feed.md) | Năm 1 · Q4 | ✍️ |
 | SD-07 | [Payment System](01-software-engineering/system-design/payment-system.md) | Năm 1 · Q4 | ✍️ |
+| SD-08 | [Hệ thống chat realtime](01-software-engineering/system-design/chat-system.md) | Năm 1 · Q4 | ✍️ |
+| SD-09 | [Sổ cái kế toán kép (ledger)](01-software-engineering/system-design/ledger-system.md) | Năm 1 · Q4 | ✍️ |
+| SD-10 | [Hệ thống nhiều region: dự phòng thảm họa và active-active](01-software-engineering/system-design/multi-region-system.md) | Năm 3 · Q2 | ✍️ |
+
+### LEAD — Technical Leadership & Kiến trúc · [`01-software-engineering/tech-leadership/`](01-software-engineering/tech-leadership/README.md)
+
+| ID | Bài | Giai đoạn | Status |
+| :--- | :--- | :--- | :---: |
+| LEAD-01 | [Kiến trúc bắt đầu từ thuộc tính chất lượng](01-software-engineering/tech-leadership/01-architecture-from-quality-attributes/README.md) | Năm 3 · Q2 | ✍️ |
+| LEAD-02 | [Ước lượng, dự báo và quản lý rủi ro dự án](01-software-engineering/tech-leadership/02-estimation-and-risk/README.md) | Năm 3 · Q2 | ✍️ |
+| LEAD-03 | [Tạo đồng thuận kỹ thuật và ảnh hưởng không cần chức danh](01-software-engineering/tech-leadership/03-technical-consensus/README.md) | Năm 3 · Q2 | ✍️ |
+| LEAD-04 | [Code review có chiều sâu và kèm người khác](01-software-engineering/tech-leadership/04-code-review-and-mentoring/README.md) | Năm 3 · Q2 | ✍️ |
+| LEAD-05 | [Nợ kỹ thuật và di trú hệ thống lớn](01-software-engineering/tech-leadership/05-tech-debt-and-large-migrations/README.md) | Năm 3 · Q2 | ✍️ |
+| LEAD-06 | [Chi phí, ROI và quyết định tự làm hay mua](01-software-engineering/tech-leadership/06-cost-and-build-vs-buy/README.md) | Năm 3 · Q2 | ✍️ |
+| LEAD-07 | [Tổ chức, Conway và chiến lược kỹ thuật](01-software-engineering/tech-leadership/07-org-design-and-technical-strategy/README.md) | Năm 3 · Q2 | ✍️ |
 
 ### PAT — Patterns · [`01-software-engineering/patterns/`](01-software-engineering/patterns/README.md)
 
@@ -715,6 +793,10 @@
 | INC-18 | [p99 latency cao do CPU throttling](03-production-troubleshooting/incident-labs/18-cpu-throttling-latency) | Năm 2 · Q3 | ✍️ |
 | INC-19 | [Backup không khôi phục được](03-production-troubleshooting/incident-labs/19-backup-cannot-restore) | Năm 1 · Q2 | ✍️ |
 | INC-20 | [Job đêm bỏ sót một nửa dữ liệu](03-production-troubleshooting/incident-labs/20-batch-skips-half) | Năm 1 · Q3 | ✍️ |
+| INC-21 | [Cổng thanh toán từ chối mọi kết nối lúc nửa đêm](03-production-troubleshooting/incident-labs/21-expired-certificate) | Năm 1 · Q4 | ✍️ |
+| INC-22 | [Ổ đĩa của database đầy dần rồi dừng hẳn](03-production-troubleshooting/incident-labs/22-wal-disk-full) | Năm 1 · Q2 | ✍️ |
+| INC-23 | [Trang đơn hàng treo ngay sau khi deploy](03-production-troubleshooting/incident-labs/23-migration-freezes-table) | Năm 1 · Q3 | ✍️ |
+| INC-24 | [Báo cáo doanh thu lệch với kế toán](03-production-troubleshooting/incident-labs/24-revenue-wrong-day) | Năm 1 · Q3 | ✍️ |
 
 ## 3. Thêm bài mới
 

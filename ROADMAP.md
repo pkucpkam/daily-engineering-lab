@@ -162,6 +162,8 @@ Ví dụ, thay vì chỉ học Spring Boot, hãy hiểu sâu bản chất:
 
 ### Quý 0 — Bridge Phase (6–8 tuần đầu tiên)
 
+> **Chưa vững Java hoặc SQL cơ bản?** Học [phần nhập môn](./00-foundations/programming-basics/README.md) trước (8 bài, khoảng 8–10 tuần). Có bài kiểm 10 câu để biết có cần không.
+
 > Lấp lỗ hổng nền tảng **trước khi** đi vào nội dung nâng cao. Nhảy thẳng vào Kafka/K8s khi nền yếu là con đường nhanh nhất để học nông.
 
 | Chủ đề | Nội dung cụ thể | Deliverable |
@@ -353,10 +355,10 @@ Ví dụ, thay vì chỉ học Spring Boot, hãy hiểu sâu bản chất:
 > 💡 Kinh nghiệm với hệ thống legacy (Java 7 / JBoss) là lợi thế: hướng **"Legacy → Cloud-Native Modernization"** rất hiếm người làm tốt vì cần hiểu *cả hai đầu*.
 
 **Kỹ năng Staff-level (song song cả năm)**
-- Viết design doc / RFC, dẫn dắt review kiến trúc.
-- Mentoring, code review có chiều sâu.
-- Ước lượng chi phí & ROI kỹ thuật, nói chuyện được với business.
-- Tạo ảnh hưởng không cần chức danh: đề xuất & triển khai cải tiến ở công ty.
+- Viết design doc / RFC, dẫn dắt review kiến trúc: [LEAD-01](./01-software-engineering/tech-leadership/01-architecture-from-quality-attributes/README.md), [LEAD-03](./01-software-engineering/tech-leadership/03-technical-consensus/README.md).
+- Mentoring, code review có chiều sâu: [LEAD-04](./01-software-engineering/tech-leadership/04-code-review-and-mentoring/README.md).
+- Ước lượng, chi phí & ROI kỹ thuật, nói chuyện được với business: [LEAD-02](./01-software-engineering/tech-leadership/02-estimation-and-risk/README.md), [LEAD-06](./01-software-engineering/tech-leadership/06-cost-and-build-vs-buy/README.md).
+- Tạo ảnh hưởng không cần chức danh: đề xuất & triển khai cải tiến ở công ty; di trú hệ lớn, chiến lược kỹ thuật: [LEAD-05](./01-software-engineering/tech-leadership/05-tech-debt-and-large-migrations/README.md), [LEAD-07](./01-software-engineering/tech-leadership/07-org-design-and-technical-strategy/README.md).
 
 **Exit Criteria Năm 3:** 1 design doc cho hệ thống thật, 3 bài chia sẻ công khai (blog/talk), portfolio 3 project hoàn chỉnh.
 

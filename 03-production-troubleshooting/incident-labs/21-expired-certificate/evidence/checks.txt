@@ -1,0 +1,18 @@
+# Chạy lúc 00:50 ngày 30/11 trên máy gateway-1
+
+$ openssl x509 -in /etc/pki/server.pem -noout -serial -dates
+serial=7C41
+notBefore=Oct 31 03:00:00 2027 GMT+7
+notAfter=Jan 29 03:00:00 2028 GMT+7
+
+$ curl -s http://127.0.0.1:8081/health
+{"status":"UP"}
+
+$ openssl s_client -connect payment.example.vn:443 -servername payment.example.vn </dev/null 2>/dev/null \
+    | openssl x509 -noout -serial -dates
+serial=51A0
+notBefore=Sep  1 00:00:00 2027 GMT+7
+notAfter=Nov 30 00:00:00 2027 GMT+7
+
+$ ps -o lstart=,cmd= -C java
+Wed Sep  1 09:12:44 2027  java -jar payment-gateway.jar

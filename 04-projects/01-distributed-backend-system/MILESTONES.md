@@ -29,6 +29,7 @@
 | 2.7 | OpenTelemetry trace xuyên HTTP + Kafka | OBS-06 | Trace đầy đủ 1 đơn hàng |
 | 2.8 | Schema cho event `OrderPlaced`, kiểm tra tương thích trong CI | DIST-15 | PR đổi tên trường bị CI chặn |
 | 2.9 | Đăng nhập (Keycloak), phân quyền theo vai trò và theo từng đơn | SEC-02, SEC-07 | Người A đọc đơn của B nhận 404, có test |
+| 2.10 | Partition bảng `outbox` theo ngày, tự tạo trước và gỡ partition quá hạn | DB-17, INC-22 | Còn dưới 2 ngày partition thì có cảnh báo; `EXPLAIN` của relay chỉ đọc partition cần thiết |
 
 ## Milestone 3 — Kubernetes + GitOps + SLO (Năm 2 · Q3–Q4)
 | # | Task | Bài học liên quan | Done khi |

@@ -35,6 +35,7 @@ Hai câu hỏi đi suốt chủ đề: *dữ liệu này từ đâu tới, ai s�
 1. [SEC-01](./01-owasp-top10-backend/README.md) → [SEC-04](./04-injection-xss-csrf/README.md): lỗ hổng cơ bản.
 2. [SEC-02](./02-authn-authz-oauth2-oidc/README.md) → [SEC-03](./03-jwt-pitfalls/README.md) → [SEC-07](./07-spring-security-in-practice/README.md): danh tính và quyền, từ giao thức tới code.
 3. [SEC-05](./05-secret-handling/README.md) → [SEC-06](./06-threat-modeling/README.md): secret, rồi cách nghĩ hệ thống.
+4. [SEC-08](./08-audit-log-data-protection/README.md) khi hệ giữ tiền hoặc dữ liệu cá nhân.
 
 ### Tự thí nghiệm
 - Chỉ thử tấn công trên lab của bạn hoặc ứng dụng luyện tập như [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/).
@@ -67,6 +68,7 @@ Loại: **Bài học** · Template: [lesson-template.md](../../docs/templates/le
 | SEC-05 | [Quản lý secret & cấu hình an toàn](05-secret-handling/README.md) | Năm 1 · Q4 | ✍️ |
 | SEC-06 | [Threat modeling (STRIDE)](06-threat-modeling/README.md) | Năm 3 · Q1 | ✍️ |
 | SEC-07 | [Spring Security thực hành: filter chain, resource server, phân quyền](07-spring-security-in-practice/README.md) | Năm 1 · Q4 | ✍️ |
+| SEC-08 | [Audit log và bảo vệ dữ liệu cá nhân](08-audit-log-data-protection/README.md) | Năm 1 · Q4 | ✍️ |
 
 **Tài liệu gốc của chủ đề:** OWASP Top 10 · OWASP Cheat Sheet Series · RFC 6749, OIDC Core · Threat Modeling (Shostack)
 

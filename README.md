@@ -37,11 +37,11 @@ flowchart LR
 
 ---
 
-## 📊 Tiến độ hiện tại (2026-12-28)
+## 📊 Tiến độ hiện tại (2026-12-29)
 
-> Xem bảng đầy đủ 243 mục tại [CURRICULUM.md](./CURRICULUM.md). Trạng thái: 🔲 todo · ✍️ draft (đã soạn) · 👀 review (đang học) · ✅ done (qua explain-back).
+> Xem bảng đầy đủ 271 mục tại [CURRICULUM.md](./CURRICULUM.md). Trạng thái: 🔲 todo · ✍️ draft (đã soạn) · 👀 review (đang học) · ✅ done (qua explain-back).
 
-- **Giáo trình đã soạn (`✍️ draft`):** **`243 / 243` (`100%`)** · **Đang học (`👀`):** `0` · **Hoàn thành (`✅`):** `0` · **Chờ soạn (`🔲`):** `0`
+- **Giáo trình đã soạn (`✍️ draft`):** **`271 / 271` (`100%`)** · **Đang học (`👀`):** `0` · **Hoàn thành (`✅`):** `0` · **Chờ soạn (`🔲`):** `0`
 - **"Đã soạn" không có nghĩa là "đã chạy".** Lab nào ghi *Chưa chạy kiểm chứng*, hoặc không ghi gì về việc này, thì số liệu và lệnh trong đó là kỳ vọng; gặp khác biệt thì tin máy của bạn và sửa lại bài.
 - **Bắt đầu từ đâu:** mở [STUDY-PLAN.md](./STUDY-PLAN.md), làm mục "Trước tuần 1", rồi đi theo lịch từng tuần (109 tuần, có tuần đệm).
 
@@ -70,6 +70,7 @@ daily-engineering-lab/
 ├── weekly-log/                                ← Nhật ký tuần (người học tự viết, tiếng Anh)
 │
 ├── 00-foundations/                            ← Nền tảng: Quý 0 & Năm 1 Q1
+│   ├── programming-basics/                    ← Nhập môn: Java, SQL, HTTP, Spring Boot cho người mới
 │   ├── git-workflow/                          ← Git internals, rebase, bisect
 │   ├── code-reading/                          ← Đọc code không cần AI (HikariCP, Caffeine)
 │   └── dsa/                                   ← DSA thực dụng
@@ -85,6 +86,7 @@ daily-engineering-lab/
 │   ├── security/                              ← OWASP, OAuth2/OIDC, JWT, injection, threat modeling
 │   ├── ai-engineering/                        ← AI-assisted dev, embeddings, RAG, LLM prod, agents
 │   ├── system-design/                         ← Phân tích & thiết kế hệ thống phân tán
+│   ├── tech-leadership/                       ← Kiến trúc, ước lượng, đồng thuận, di trú, chi phí, tổ chức
 │   ├── patterns/                              ← Pattern cards (Reliability, Data, Messaging...)
 │   ├── concept-decisions/                     ← Trade-off analyses (A vs B, có số đo)
 │   └── notes/                                 ← Deep-dive notes tự do

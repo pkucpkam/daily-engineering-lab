@@ -1,0 +1,12 @@
+# Mô phỏng cho mục đích học tập. Giờ Việt Nam.
+01/09 09:12  payment-gateway v5.8 khởi động (2 instance). Từ đó chưa deploy lại.
+31/10 03:00  cert-renew.service: renewed payment.example.vn, wrote /etc/pki/server.p12, exit 0
+30/11 00:00:07  đối tác A: "PKIX path validation failed: CertificateExpiredException"
+30/11 00:00-00:20  request/giây vào gateway: 118 -> 74 -> 31 -> 9 -> 2     tỉ lệ 5xx: 0%
+30/11 00:21  cảnh báo "thanh toán thành công < 50%" kêu
+30/11 00:25  vận hành xem dashboard "Chứng chỉ": 60 ngày, xanh
+30/11 00:31  vận hành chạy lại cert-renew: "Certificate not yet due for renewal", exit 0
+30/11 00:46  gọi lập trình viên trực
+
+# Log ứng dụng payment-gateway 00:00-00:46
+(không có dòng WARN hoặc ERROR nào)

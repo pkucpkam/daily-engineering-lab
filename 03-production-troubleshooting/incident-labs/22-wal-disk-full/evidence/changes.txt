@@ -1,0 +1,5 @@
+Thứ Ba   18:00  shop-api v8.2: thêm trường ghi chú đơn hàng
+Thứ Tư   10:30  Đội dữ liệu: gỡ connector "orders-cdc" khỏi Kafka Connect (chuyển sang cách khác), ticket DATA-771 đóng
+Thứ Năm  14:00  Vận hành: vá hệ điều hành máy replica, khởi động lại, đã đồng bộ lại sau 3 phút
+Thứ Sáu  --     không có thay đổi
+CN       01:50  Cảnh báo "disk > 80%" gửi vào kênh chat, không ai trực

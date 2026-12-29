@@ -1,18 +1,18 @@
 # STUDY-PLAN: lịch học theo tuần
 
-> **Mỗi tuần mở file này.** [ROADMAP](./ROADMAP.md) nói học gì và vì sao, [CURRICULUM](./CURRICULUM.md) là danh mục đủ 243 mục, còn file này nói **tuần này làm gì**.
+> **Mỗi tuần mở file này.** [ROADMAP](./ROADMAP.md) nói học gì và vì sao, [CURRICULUM](./CURRICULUM.md) là danh mục đủ 271 mục, còn file này nói **tuần này làm gì**.
 > Khi thứ tự ở đây khác thứ tự trong CURRICULUM thì đi theo file này. Trường `prerequisites` trong các bài hiện chỉ ghi "bài liền trước cùng chủ đề", không phải phụ thuộc bắt buộc.
 
-## 1. Vì sao không học tuần tự 243 mục
+## 1. Vì sao không học tuần tự 271 mục
 
-Quý 0 và Năm 1 trong CURRICULUM có 187 mục. Với nhịp khoảng 2 bài học và 1 lab mỗi tuần, phần đó không thể xong trong một năm, chưa kể Project 1. Vì vậy các mục được chia ba mức:
+Quý 0 và Năm 1 trong CURRICULUM có 207 mục. Với nhịp khoảng 2 bài học và 1 lab mỗi tuần, phần đó không thể xong trong một năm, chưa kể Project 1. Vì vậy các mục được chia ba mức:
 
 | Mức | Số mục | Cách học | Ước tính mỗi mục |
 | :-- | --: | :-- | :-- |
 | **Học kỹ** | 84 | Lý thuyết, bài tập L1–L2, lab, `my-notes.md`, explain-back | 3,5 giờ |
 | **Đọc nhanh** | 123 | Đọc TL;DR và phần cơ chế, làm self-check; bỏ lab | 0,4–1 giờ |
 | **Incident lab** | 19 | Tự điều tra trước, hết cách mới mở `hints.md` | 2,5 giờ |
-| **Khi cần** | 17 | Để dành, xem [mục 5](#5-học-khi-cần) | — |
+| **Khi cần** | 45 | Để dành, xem [mục 5](#5-học-khi-cần) | — |
 
 Tổng cộng 109 tuần, khoảng 679 giờ, trung bình 6.7 giờ mỗi tuần có bài; phần còn lại của quỹ 8–10 giờ/tuần là để bù trễ. Số giờ là **ước tính**: sau 4 tuần, so với cột "Minutes spent" trong weekly-log của bạn rồi chỉnh lại.
 
@@ -34,6 +34,8 @@ Tổng cộng 109 tuần, khoảng 679 giờ, trung bình 6.7 giờ mỗi tuần
 Trễ thì **dời ngày, không học dồn**. Sau tuần 109, đi theo một nhánh ở ROADMAP §5 (Năm 3): Platform, SRE hoặc Architect.
 
 ## 3. Trước tuần 1
+
+> **Chưa vững Java hoặc SQL cơ bản?** Làm [bài kiểm 10 câu](./00-foundations/programming-basics/README.md). Dưới 9 câu thì học các bài `BASE` còn hổng **trước** tuần 1 rồi dời cả lịch đi chừng ấy tuần; học đủ tám bài mất khoảng 8–10 tuần. Số tuần đó chưa nằm trong 109 tuần dưới đây.
 
 - [ ] `java -version` ra 21, `mvn -v` chạy được từ terminal (thêm thư mục `bin` của Maven vào `PATH`).
 - [ ] Docker Desktop bật được, `docker run --rm hello-world` chạy.
@@ -282,6 +284,34 @@ Không có trong lịch. Bỏ qua các bài này không chặn bài nào ở tr�
 | [CICD-02](02-devops-and-cloud/ci-cd-pipelines/02-jenkins-pipeline/README.md) Jenkins pipeline-as-code | Khi công ty dùng Jenkins |
 | [CD-08](01-software-engineering/concept-decisions/jenkins-vs-github-actions.md) Jenkins vs GitHub Actions | Cùng CICD-02 |
 | [CTR-19](02-devops-and-cloud/containers-k8s/19-operators-crd/README.md) Operators & CRD | Khi chọn nhánh Platform |
+| [DB-17](01-software-engineering/database/17-table-partitioning-archiving/README.md) Partition bảng lớn và lưu trữ dữ liệu cũ | Khi một bảng cần xóa dữ liệu cũ định kỳ; trước task 2.10 của Project 1 |
+| [JVM-11](01-software-engineering/java-jvm/11-legacy-upgrade/README.md) Nâng cấp hệ thống legacy: Java 7/8 → 21, javax → jakarta | Khi hệ ở công ty sắp nâng JDK hoặc app server |
+| [ARCH-15](01-software-engineering/backend-architecture/15-external-integration/README.md) Tích hợp hệ thống ngoài: webhook, API đối tác, trao đổi file | Trước khi nối với cổng thanh toán, ngân hàng hoặc nhận webhook |
+| [ARCH-16](01-software-engineering/backend-architecture/16-multi-tenancy/README.md) Multi-tenancy: một hệ thống, nhiều khách hàng | Khi một hệ phục vụ nhiều công ty hoặc nhiều chi nhánh |
+| [SEC-08](01-software-engineering/security/08-audit-log-data-protection/README.md) Audit log và bảo vệ dữ liệu cá nhân | Khi hệ giữ tiền hoặc dữ liệu cá nhân |
+| [DIST-16](01-software-engineering/distributed-systems/16-search-index-sync/README.md) Tìm kiếm với Elasticsearch và đồng bộ từ database | Khi tìm kiếm của PostgreSQL không còn đủ |
+| [SD-08](01-software-engineering/system-design/chat-system.md) Hệ thống chat realtime | Khi ôn phỏng vấn, hoặc cần đẩy dữ liệu realtime |
+| [SD-09](01-software-engineering/system-design/ledger-system.md) Sổ cái kế toán kép (ledger) | Sau SD-07, khi làm hệ có ví, điểm thưởng hoặc công nợ |
+| [INC-21](03-production-troubleshooting/incident-labs/21-expired-certificate/README.md) Cổng thanh toán từ chối mọi kết nối lúc nửa đêm | Cùng ARCH-15 hoặc sau LNX-12 |
+| [INC-22](03-production-troubleshooting/incident-labs/22-wal-disk-full/README.md) Ổ đĩa của database đầy dần rồi dừng hẳn | Sau DB-02; làm trước khi dùng CDC |
+| [INC-23](03-production-troubleshooting/incident-labs/23-migration-freezes-table/README.md) Trang đơn hàng treo ngay sau khi deploy | Sau CICD-10 hoặc DB-12 |
+| [INC-24](03-production-troubleshooting/incident-labs/24-revenue-wrong-day/README.md) Báo cáo doanh thu lệch với kế toán | Sau DIST-07, hoặc khi chuyển job sang container |
+| [BASE-01](00-foundations/programming-basics/01-first-java-program/README.md) Chương trình Java đầu tiên: biến, kiểu, điều kiện, vòng lặp, hàm | Chưa lập trình bao giờ, hoặc sai câu 1–2 của bài kiểm |
+| [BASE-02](00-foundations/programming-basics/02-classes-and-objects/README.md) Lập trình hướng đối tượng: class, đóng gói, interface | Sau BASE-01, hoặc sai câu 3–4 |
+| [BASE-03](00-foundations/programming-basics/03-collections/README.md) Collections và Stream: List, Set, Map | Sau BASE-02, hoặc sai câu 5 |
+| [BASE-04](00-foundations/programming-basics/04-exceptions-files-debugging/README.md) Exception, đọc ghi file và debugger | Sau BASE-03, hoặc sai câu 6 |
+| [BASE-05](00-foundations/programming-basics/05-maven-and-first-tests/README.md) Maven và bài test đầu tiên | Sau BASE-04, hoặc chưa từng tự viết test |
+| [BASE-06](00-foundations/programming-basics/06-sql-queries/README.md) SQL cơ bản: SELECT, JOIN, GROUP BY | Sau BASE-03, hoặc sai câu 7 |
+| [BASE-07](00-foundations/programming-basics/07-tables-transactions-jdbc/README.md) Thiết kế bảng, transaction và JDBC | Sau BASE-05 và BASE-06, hoặc sai câu 8–9 |
+| [BASE-08](00-foundations/programming-basics/08-http-and-spring-boot/README.md) HTTP và ứng dụng Spring Boot đầu tiên | Sau BASE-07, hoặc sai câu 10 |
+| [LEAD-01](01-software-engineering/tech-leadership/01-architecture-from-quality-attributes/README.md) Kiến trúc bắt đầu từ thuộc tính chất lượng | Khi thiết kế hệ cho nhiều đội, hoặc bị hỏi về SLA |
+| [LEAD-02](01-software-engineering/tech-leadership/02-estimation-and-risk/README.md) Ước lượng, dự báo và quản lý rủi ro dự án | Khi bắt đầu phải trả lời "bao lâu?" cho cả một dự án |
+| [LEAD-03](01-software-engineering/tech-leadership/03-technical-consensus/README.md) Tạo đồng thuận kỹ thuật và ảnh hưởng không cần chức danh | Khi một đề xuất của bạn cần đội khác đồng ý |
+| [LEAD-04](01-software-engineering/tech-leadership/04-code-review-and-mentoring/README.md) Code review có chiều sâu và kèm người khác | Khi bắt đầu review code hoặc kèm người mới; đọc được từ Năm 1 |
+| [LEAD-05](01-software-engineering/tech-leadership/05-tech-debt-and-large-migrations/README.md) Nợ kỹ thuật và di trú hệ thống lớn | Khi đội bàn chuyện viết lại hoặc di trú hệ lớn |
+| [LEAD-06](01-software-engineering/tech-leadership/06-cost-and-build-vs-buy/README.md) Chi phí, ROI và quyết định tự làm hay mua | Khi phải chọn tự làm hay mua, hoặc xin ngân sách |
+| [LEAD-07](01-software-engineering/tech-leadership/07-org-design-and-technical-strategy/README.md) Tổ chức, Conway và chiến lược kỹ thuật | Khi vấn đề nằm giữa các đội, không nằm trong code |
+| [SD-10](01-software-engineering/system-design/multi-region-system.md) Hệ thống nhiều region: dự phòng thảm họa và active-active | Khi có yêu cầu dự phòng khác region hoặc người dùng ở châu lục khác |
 
 ## 6. Khi học xong một chủ đề
 
