@@ -24,6 +24,7 @@ flowchart LR
 | Một service | dựng và giữ nó đứng vững? | [backend-architecture](./backend-architecture/README.md), [security](./security/README.md) |
 | Nhiều service | vẫn đúng khi mạng hỏng? | [distributed-systems](./distributed-systems/README.md) |
 | Lựa chọn | vì sao cách này, không phải cách kia? | [patterns](./patterns/README.md), [concept-decisions](./concept-decisions/README.md), [system-design](./system-design/README.md) |
+| Nhiều người | đưa cả đội tới quyết định đúng? | [tech-leadership](./tech-leadership/README.md) |
 | LLM như một thành phần | đo và kiểm soát nó ra sao? | [ai-engineering](./ai-engineering/README.md) |
 
 **Hiểu sâu một máy trước khi học nhiều máy.** Người chưa rõ transaction sẽ không hiểu saga giải quyết điều gì. Mỗi thư mục có phần **Hướng học**: đọc trước bài đầu tiên. Phương pháp chung ở [HOW-TO-LEARN](../docs/HOW-TO-LEARN.md).
@@ -70,5 +71,6 @@ flowchart LR
 | [distributed-systems/](./distributed-systems/README.md) | Replication, consensus, Kafka, Outbox, Saga | Năm 1 Q4 |
 | [security/](./security/README.md) | OWASP, OAuth2/OIDC, JWT, threat modeling | Năm 1 Q4 |
 | [ai-engineering/](./ai-engineering/README.md) | AI-assisted dev, RAG, LLM production, agents | Năm 1 – Năm 3 |
+| [tech-leadership/](./tech-leadership/README.md) | Kiến trúc theo thuộc tính chất lượng, ước lượng, đồng thuận, review, di trú, chi phí, tổ chức | Năm 3 Q2 |
 
 Danh mục đầy đủ có ID & status: [CURRICULUM.md](../CURRICULUM.md).

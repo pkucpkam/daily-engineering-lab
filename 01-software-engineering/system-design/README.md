@@ -34,7 +34,8 @@ Thiết kế hệ thống không phải ghép các hộp Kafka, Redis, Cassandra
 1. [SD-01](./framework-estimation.md) → [SD-02](./url-shortener.md) → [SD-03](./rate-limiter.md): khung làm bài và hai đề nhỏ.
 2. [SD-05](./ticket-booking.md) → [SD-07](./payment-system.md): tính đúng đắn dưới tranh chấp, sát với Project 1 nhất.
 3. [SD-04](./notification-system.md) → [SD-06](./news-feed.md): phát tán số lượng lớn.
-4. Luyện: mỗi tháng một đề trong [30 Advanced System Design Challenges](<./30 Advanced System Design Challenges (Interview-Level).md>).
+4. Khi cần: [SD-08](./chat-system.md) (kết nối giữ lâu), [SD-09](./ledger-system.md) (tiền và tài khoản nóng, học sau SD-07), [SD-10](./multi-region-system.md) (nhiều region, học sau DIST-06 và AWS-09).
+5. Luyện: mỗi tháng một đề trong [30 Advanced System Design Challenges](<./30 Advanced System Design Challenges (Interview-Level).md>).
 
 ### Tự luyện một đề (60 phút)
 Tự làm 45 phút trên giấy, **nói thành tiếng** → so với bài mẫu 10 phút → viết 3 điều bỏ sót. Hai tuần sau làm lại đúng đề đó.
@@ -66,6 +67,9 @@ Loại: **System design** · Template: [system-design-template.md](templates/sys
 | SD-05 | [Ticket Booking](ticket-booking.md) | Năm 1 · Q4 | ✍️ |
 | SD-06 | [News Feed](news-feed.md) | Năm 1 · Q4 | ✍️ |
 | SD-07 | [Payment System](payment-system.md) | Năm 1 · Q4 | ✍️ |
+| SD-08 | [Hệ thống chat realtime](chat-system.md) | Năm 1 · Q4 | ✍️ |
+| SD-09 | [Sổ cái kế toán kép (ledger)](ledger-system.md) | Năm 1 · Q4 | ✍️ |
+| SD-10 | [Hệ thống nhiều region: dự phòng thảm họa và active-active](multi-region-system.md) | Năm 3 · Q2 | ✍️ |
 
 **Tài liệu gốc của chủ đề:** System Design Interview (Alex Xu) vol 1-2 · DDIA · ByteByteGo · High Scalability blog
 

@@ -35,6 +35,7 @@ Hai ý chi phối mọi thứ trong PostgreSQL: **mọi thứ là page 8 KB**, v
 1. **Query nhanh:** [DB-03](./03-btree-index-internals/README.md) → [DB-05](./05-composite-covering-index/README.md) → [DB-06](./06-explain-analyze-planner/README.md) → [DB-07](./07-statistics-bad-plans/README.md), làm [INC-01](../../03-production-troubleshooting/incident-labs/01-n-plus-1-latency-spike/README.md), [INC-06](../../03-production-troubleshooting/incident-labs/06-slow-query-stale-stats/README.md).
 2. **Dữ liệu đúng:** [DB-08](./08-mvcc/README.md) → [DB-10](./10-isolation-levels-anomalies/README.md) → [DB-11](./11-write-skew-serializable/README.md) → [DB-12](./12-row-locks-skip-locked/README.md), làm [INC-03](../../03-production-troubleshooting/incident-labs/03-db-deadlock/README.md), [INC-04](../../03-production-troubleshooting/incident-labs/04-lost-update-race/README.md).
 3. **Vận hành:** [DB-14](./14-connection-pool-sizing/README.md) → [DB-15](./15-timeout-chain/README.md) → [INC-02](../../03-production-troubleshooting/incident-labs/02-db-pool-exhaustion/README.md) → [DB-16](./16-backup-pitr/README.md) → [INC-19](../../03-production-troubleshooting/incident-labs/19-backup-cannot-restore/README.md), cùng [DB-01](./01-storage-page-heap-toast/README.md), [DB-02](./02-wal-durability/README.md), [DB-09](./09-vacuum-bloat/README.md), [DB-04](./04-index-types/README.md). Khi cần: [DB-13](./13-advisory-locks-contention/README.md).
+4. **Khi bảng lớn lên (khi cần):** [DB-17](./17-table-partitioning-archiving/README.md), làm [INC-22](../../03-production-troubleshooting/incident-labs/22-wal-disk-full/README.md).
 
 ### Tự thí nghiệm
 - Mở hai cửa sổ `psql`, chạy hai transaction xen kẽ. Đây là cách học isolation nhanh nhất.
@@ -78,6 +79,7 @@ Loại: **Bài học** · Template: [lesson-template.md](../../docs/templates/le
 | DB-14 | [Connection pool: HikariCP sizing & exhaustion](14-connection-pool-sizing/README.md) | Năm 1 · Q2 | ✍️ |
 | DB-15 | [Timeout chain: client → app → pool → DB](15-timeout-chain/README.md) | Năm 1 · Q2 | ✍️ |
 | DB-16 | [Backup, PITR và khôi phục sau thảm họa](16-backup-pitr/README.md) | Năm 1 · Q2 | ✍️ |
+| DB-17 | [Partition bảng lớn và lưu trữ dữ liệu cũ](17-table-partitioning-archiving/README.md) | Năm 1 · Q2 | ✍️ |
 
 **Tài liệu gốc của chủ đề:** PostgreSQL Docs · Database Internals (Petrov) · Use The Index, Luke (use-the-index-luke.com) · The Internals of PostgreSQL (interdb.jp)
 

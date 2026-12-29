@@ -44,6 +44,7 @@ flowchart TB
 2. **API và sống sót:** [ARCH-04](./04-rest-api-design/README.md) → [ARCH-05](./05-error-model-versioning/README.md) → [ARCH-06](./06-redis-caching-strategies/README.md) → [ARCH-07](./07-cache-stampede-hot-key/README.md) → [ARCH-08](./08-timeout-retry-backoff/README.md) → [ARCH-09](./09-circuit-breaker-bulkhead/README.md), làm [INC-10](../../03-production-troubleshooting/incident-labs/10-cache-stampede/README.md), [INC-11](../../03-production-troubleshooting/incident-labs/11-retry-storm/README.md).
    Rồi phần chạy nền: [ARCH-14](./14-batch-reconciliation/README.md) → [INC-20](../../03-production-troubleshooting/incident-labs/20-batch-skips-half/README.md).
 3. **Kiến trúc:** [ARCH-11](./11-modular-monolith-vs-microservices/README.md) → [ARCH-13](./13-ddd-tactical-essentials/README.md) → [ARCH-10](./10-layered-hexagonal-clean/README.md). Chia đúng trước, xếp lớp sau.
+4. **Theo bài toán (khi cần):** [ARCH-15](./15-external-integration/README.md) khi nối với đối tác, [ARCH-16](./16-multi-tenancy/README.md) khi nhiều khách dùng chung hệ. Làm [INC-23](../../03-production-troubleshooting/incident-labs/23-migration-freezes-table/README.md), [INC-24](../../03-production-troubleshooting/incident-labs/24-revenue-wrong-day/README.md).
 
 ### Tự thí nghiệm
 - In `bean.getClass()` của một service có `@Transactional` và một service không có.
@@ -83,6 +84,8 @@ Loại: **Bài học** · Template: [lesson-template.md](../../docs/templates/le
 | ARCH-12 | [JPA/Hibernate internals: persistence context, flush, fetch, batch](12-jpa-hibernate-internals/README.md) | Năm 1 · Q3 | ✍️ |
 | ARCH-13 | [DDD vừa đủ: bounded context, aggregate, ranh giới transaction](13-ddd-tactical-essentials/README.md) | Năm 1 · Q3 | ✍️ |
 | ARCH-14 | [Xử lý theo lô và đối soát: chunk, chạy lại an toàn, Spring Batch](14-batch-reconciliation/README.md) | Năm 1 · Q3 | ✍️ |
+| ARCH-15 | [Tích hợp hệ thống ngoài: webhook, API đối tác, trao đổi file](15-external-integration/README.md) | Năm 1 · Q3 | ✍️ |
+| ARCH-16 | [Multi-tenancy: một hệ thống, nhiều khách hàng](16-multi-tenancy/README.md) | Năm 1 · Q3 | ✍️ |
 
 **Tài liệu gốc của chủ đề:** Spring Framework Reference · Release It! · Microsoft REST API Guidelines · Resilience4j docs
 

@@ -36,6 +36,7 @@ Mọi khó khăn đến từ một sự thật: gửi đi mà không thấy tr�
 1. **Vì sao khó:** [DIST-01](./01-fallacies/README.md) → [DIST-02](./02-cap-pacelc/README.md) → [DIST-03](./03-replication-models/README.md) → [DIST-04](./04-replication-lag/README.md).
 2. **Phần dùng hằng ngày:** [DIST-08](./08-kafka-architecture/README.md) → [DIST-09](./09-kafka-consumer-groups/README.md) → [DIST-10](./10-delivery-semantics/README.md) → [DIST-15](./15-data-contracts-schema-evolution/README.md) → [DIST-11](./11-outbox-pattern/README.md) → [DIST-12](./12-saga-pattern/README.md), làm [INC-14](../../03-production-troubleshooting/incident-labs/14-kafka-rebalance-loop/README.md), [INC-15](../../03-production-troubleshooting/incident-labs/15-duplicate-message-processing/README.md).
 3. **Nền sâu:** [DIST-14](./14-distributed-lock-fencing/README.md), [DIST-07](./07-time-clocks-ordering/README.md), [DIST-05](./05-partitioning-consistent-hashing/README.md), [DIST-06](./06-raft-consensus/README.md), [DIST-13](./13-cqrs-event-sourcing/README.md).
+4. **Khi cần tìm kiếm:** [DIST-16](./16-search-index-sync/README.md), sau [DIST-11](./11-outbox-pattern/README.md).
 
 ### Tự thí nghiệm
 - Vẽ luồng của bạn, đặt dấu ✂️ vào từng khe giữa hai bước, rồi `kill -9` đúng ở đó.
@@ -77,6 +78,7 @@ Loại: **Bài học** · Template: [lesson-template.md](../../docs/templates/le
 | DIST-13 | [CQRS & Event Sourcing](13-cqrs-event-sourcing/README.md) | Năm 1 · Q4 | ✍️ |
 | DIST-14 | [Distributed lock & fencing token](14-distributed-lock-fencing/README.md) | Năm 1 · Q4 | ✍️ |
 | DIST-15 | [Hợp đồng dữ liệu: Avro/Protobuf, Schema Registry, tiến hóa schema](15-data-contracts-schema-evolution/README.md) | Năm 1 · Q4 | ✍️ |
+| DIST-16 | [Tìm kiếm với Elasticsearch và đồng bộ từ database](16-search-index-sync/README.md) | Năm 1 · Q4 | ✍️ |
 
 **Tài liệu gốc của chủ đề:** Designing Data-Intensive Applications · Kafka: The Definitive Guide · Raft paper (raft.github.io) · Jepsen analyses · microservices.io
 
