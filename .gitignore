@@ -23,3 +23,6 @@ __pycache__/
 website/.vitepress/cache/
 website/.vitepress/dist/
 website/.vitepress/.temp/
+
+# Khóa và chứng chỉ sinh ra khi chạy lab INC-21
+03-production-troubleshooting/incident-labs/21-expired-certificate/**/work/

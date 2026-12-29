@@ -1,0 +1,20 @@
+# Mô phỏng cho mục đích học tập.
+$ df -h /var/lib/postgresql
+Size  Used Avail Use%
+500G  500G     0 100%
+
+$ du -sh /var/lib/postgresql/17/main/{base,pg_wal,log}
+61G   base
+430G  pg_wal
+1.3G  log
+
+Dung lượng đã dùng, 00:00 mỗi ngày:
+  T4 72G   T5 123G   T6 213G   T7 303G   CN 393G   T2 483G
+
+postgresql.log
+Mon 04:51:58  LOG:  checkpoint complete: wrote 4120 buffers; 0 WAL file(s) added, 0 removed, 0 recycled
+Mon 04:52:31  PANIC:  could not write to file "pg_wal/xlogtemp.20114": No space left on device
+Mon 04:52:31  LOG:  database system is shut down
+Mon 04:53:02  FATAL:  could not write lock file "postmaster.pid": No space left on device
+Mon 05:20:44  (người trực xóa log cũ) LOG:  database system is ready to accept connections
+Mon 05:41:10  PANIC:  could not write to file "pg_wal/xlogtemp.311": No space left on device

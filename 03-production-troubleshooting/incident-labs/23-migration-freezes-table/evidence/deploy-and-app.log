@@ -1,0 +1,11 @@
+# Mô phỏng cho mục đích học tập.
+14:02:10 deploy   order-api v8.4: running migrations as user "migrator"
+14:02:10 flyway   Migrating schema "public" to version "41 - add order channel"
+14:02:10 flyway   (V41__add_order_channel.sql)  ALTER TABLE orders ADD COLUMN channel text;
+14:03:02 api      WARN  HikariPool-1 - Connection is not available, request timed out after 30000ms (total=30, active=30, idle=0, waiting=61)
+14:03:40 api      ERROR GET /orders/88123  500  30011 ms
+14:05:12 api      ERROR GET /products/15   500  30004 ms
+14:09:30 deploy   rollback to v8.3 started; migration job still running
+14:12:00 api      (v8.3) ERROR GET /orders/88130  500  30008 ms
+14:21:33 flyway   Successfully applied 1 migration to schema "public", now at version v41 (execution time 19:23.114s)
+14:21:34 api      GET /orders/88123  200  12 ms

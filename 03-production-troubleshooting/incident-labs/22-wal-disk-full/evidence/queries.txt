@@ -1,0 +1,21 @@
+# Chạy lúc 05:30 thứ Hai
+shop=# SELECT name, setting, unit FROM pg_settings WHERE name IN
+       ('wal_level','max_wal_size','wal_keep_size','max_slot_wal_keep_size','checkpoint_timeout');
+ checkpoint_timeout     | 300     | s
+ max_slot_wal_keep_size | -1      | MB
+ max_wal_size           | 4096    | MB
+ wal_keep_size          | 1024    | MB
+ wal_level              | logical |
+
+shop=# SELECT archived_count, failed_count, last_archived_time FROM pg_stat_archiver;
+ 188214 | 0 | Mon 04:51:12
+
+shop=# SELECT slot_name, slot_type, active, wal_status,
+              pg_size_pretty(pg_wal_lsn_diff(pg_current_wal_lsn(), restart_lsn)) AS retained
+       FROM pg_replication_slots;
+ standby1        | physical | t | reserved | 16 MB
+ debezium_orders | logical  | f | extended | 428 GB
+
+shop=# SELECT relname, n_live_tup, n_dead_tup FROM pg_stat_user_tables ORDER BY n_live_tup DESC LIMIT 2;
+ order_line | 214000311 | 1210442
+ orders     |  71020019 |  402210

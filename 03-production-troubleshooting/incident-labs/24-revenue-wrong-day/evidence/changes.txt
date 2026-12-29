@@ -1,0 +1,5 @@
+25/10  marketing: lên lịch flash sale 00:00-03:00 ngày 02/11
+28/10  payment-api v3.1: thêm cổng thanh toán thứ hai
+30/10  hạ tầng: chuyển revenue-report từ VM report-01 sang Kubernetes CronJob (image eclipse-temurin:21-jre)
+01/11  khai trương cửa hàng
+02/11  không có thay đổi
