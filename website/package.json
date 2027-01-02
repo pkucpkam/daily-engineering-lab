@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vitepress dev",
     "build": "vitepress build",
+    "generate:khoa-hoc": "node generate-khoa-hoc.mjs",
     "preview": "vitepress preview --port 4173",
     "test": "node --test \"test/*.test.ts\""
   },

@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import path from 'node:path'
 import { test } from 'node:test'
 import { isExcluded, isSpoiler, loadCards, loadCurriculum, loadPlan, pagePath, resolveLink } from '../.vitepress/content.ts'
 import { githubSlug, looksLikeMath, renderMathInHtml } from '../.vitepress/markdown.ts'
@@ -36,6 +38,18 @@ test('không đưa lên web ghi chú riêng và BRIEF; đáp án bị khóa', ()
   assert.ok(isExcluded('03-production-troubleshooting/incident-labs/01-x/BRIEF.md'))
   assert.ok(!isExcluded('ROADMAP.md'))
   assert.ok(isSpoiler('a/solutions.md') && isSpoiler('a/solution.md') && isSpoiler('a/hints.md') && !isSpoiler('a/exercises.md'))
+})
+
+test('trang khóa học có danh sách và bài đã dựng', () => {
+  const publicRoot = path.resolve(import.meta.dirname, '..', '..', 'public', 'khoa-hoc')
+  const library = JSON.parse(fs.readFileSync(path.join(publicRoot, 'library.json'), 'utf8'))
+  const lessonCount = library.courses.reduce((count: number, course: any) =>
+    count + course.topics.reduce((topicCount: number, topic: any) => topicCount + topic.lessons.length, 0), 0)
+  assert.ok(library.courses.length >= 59)
+  assert.ok(lessonCount >= 2800)
+  assert.ok(fs.existsSync(path.join(publicRoot, 'index.html')))
+  assert.ok(fs.existsSync(path.join(publicRoot, 'app.js')))
+  assert.ok(fs.existsSync(path.join(publicRoot, 'lessons')))
 })
 
 test('đổi đường dẫn và link', () => {
