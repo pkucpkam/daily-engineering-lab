@@ -37,7 +37,7 @@ const htmlTags = new Set([...pageComponents, ...'a b blockquote br center code d
 
 function escapeUnknownTags(html: string): string {
   return html.replace(/<(\/?)([A-Za-z][\w.-]*)([^<>]*)>/g, (tag, slash, name, rest) =>
-    htmlTags.has(name) ? tag : `&lt;${slash}${name}${rest}&gt;`)
+    htmlTags.has(name) || rest.includes('class="task-list-item-checkbox"') ? tag : `&lt;${slash}${name}${rest}&gt;`)
 }
 
 /** Vue coi {{ }} là biểu thức; trong tài liệu này đó luôn là cú pháp của Helm, GitHub Actions hoặc Jinja. */

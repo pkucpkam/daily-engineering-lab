@@ -39,7 +39,7 @@ function sidebar(): DefaultTheme.SidebarMulti {
     { text: 'Tổng quan', items: [
       { text: 'Giới thiệu', link: '/gioi-thieu' }, { text: 'Cách học', link: '/docs/HOW-TO-LEARN' },
       { text: 'Lịch học theo tuần', link: '/STUDY-PLAN' }, { text: 'Lộ trình 3 năm', link: '/ROADMAP' },
-      { text: 'Danh mục đầy đủ', link: '/CURRICULUM' }, { text: 'Project', link: '/04-projects/' },
+      { text: 'Danh mục đầy đủ', link: '/CURRICULUM' }, { text: 'Project', link: '/04-projects/' }, { text: 'Khóa học LearningVN', link: '/docs/LEARNINGVN' },
     ] },
     ...axisNames.map((axis) => ({ text: axis, collapsed: true, items: topics.filter((topic) => topic.axis === axis).map((topic) => ({ text: topic.title, link: topic.url })) })),
   ]
@@ -121,6 +121,7 @@ export default defineConfig({
     nav: [
       { text: 'Tuần này', link: '/' },
       { text: 'Chủ đề', items: [...new Set(topics.map((topic) => topic.axis))].map((axis) => ({ text: axis, items: topics.filter((topic) => topic.axis === axis).map((topic) => ({ text: topic.title, link: topic.url })) })) },
+      { text: 'Khóa LearningVN', link: '/docs/LEARNINGVN' },
       { text: 'Ôn thẻ', link: '/on-tap' },
       { text: 'Tiến độ', link: '/tien-do' },
       { text: 'Cách học', link: '/docs/HOW-TO-LEARN' },

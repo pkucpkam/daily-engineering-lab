@@ -9,7 +9,7 @@ export const githubUrl = 'https://github.com/pkucpkam/daily-engineering-lab'
 /** Không đưa lên web: ghi chú riêng, file cho người soạn, file mẫu, và BRIEF (lộ nguyên nhân sự cố). */
 export const excludedPages = [
   '**/node_modules/**', '**/target/**', '**/my-notes.md', 'weekly-log/**', '**/templates/**',
-  'docs/AGENT-PROMPT.md', '**/incident-labs/*/BRIEF.md', 'website/*.md', 'tools/**',
+  'docs/AGENT-PROMPT.md', '**/incident-labs/*/BRIEF.md', 'website/*.md', 'tools/**', 'course-tracker/**',
 ]
 
 export function isExcluded(file: string): boolean {

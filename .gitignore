@@ -26,3 +26,14 @@ website/.vitepress/.temp/
 
 # Khóa và chứng chỉ sinh ra khi chạy lab INC-21
 03-production-troubleshooting/incident-labs/21-expired-certificate/**/work/
+
+# LearningVN: key cá nhân và nội dung tải về, không đưa lên GitHub
+course-tracker/.env
+course-tracker/output/
+course-tracker/progress.json
+course-tracker/progress.json.tmp
+course-tracker/cloud/dist/
+course-tracker/cloud/dist-sample/
+.wrangler/
+.dev.vars*
+course-tracker/cloud/*.sql
